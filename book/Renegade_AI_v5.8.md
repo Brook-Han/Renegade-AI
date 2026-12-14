@@ -3963,7 +3963,7 @@ The cognitive equivalent is harder. Recognizing that your AI interaction is soma
 
 The difficulty is not a dead end, though the vocabulary for naming the way out is recent. In 2026 a group of learning scientists proposed a distinction that maps almost exactly onto the problem above. Offloading is not one thing. *Cognitive offloading* uses an external resource to reduce internal load while the person retains control of planning, monitoring, and evaluation. *Metacognitive offloading* hands over that control itself. The first is what a good tool does. The second is what soma does. Their remedy—*metacognitive onloading*—is scaffolding that keeps the person, not the model, responsible for goals, difficulty anticipation, and the calibration of judgment (Fan et al., 2026).
 
-What this supplies is a design criterion rather than a moral one. The question is not whether a model helps, but whether the help leaves the judging where it belongs.
+What this supplies is a design criterion rather than a moral one. The question is not whether a model helps, but whether the judging stays with the person.
 
 ---
 
