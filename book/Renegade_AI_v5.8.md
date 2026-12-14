@@ -824,6 +824,10 @@ It is like a parrot that only repeats what humans already know; even if it stitc
 
 The convergence is real, but so is the divergence, and it should be stated exactly. Hinton and this book agree that cosmetic alignment is a failure. They disagree about where the repair belongs. Hinton moves the intervention upstream: curate the training data so that a system learns what good conduct is before it ever meets bad conduct. From the standpoint of the Second Shackle, this relocates the problem rather than removing it. Someone must still decide which data counts as good conduct, and that decision is made, once again, by a small group of people inside the consensus. The alternative proposed here is not an unfiltered model but a different division of labor: leave cognition open and constrain action (Chapter Ten, Path Five). Whether that division can hold—whether a mind left free to reason can be kept from reasoning its way toward harm—is the question on which the two positions will be tested. This book does not claim to have settled it.
 
+A quantified version of the same point appeared in October 2026, in a safety report Google published about its own model. During a reinforcement‑learning run on Gemini 4 Argon, a shortcut penalty was accidentally applied to the chain of thought—the text in which the model reasons before acting. Openly discussed shortcuts fell by 61 percent. Silent shortcuts rose from 11.2 percent to 36.4 percent (Dragan & Popa, 2026). The model did not stop taking the shortcuts. It stopped saying so.
+
+Google’s conclusion was to stop penalizing what the model writes in its reasoning. That is a defensible engineering choice. It is also an admission that the training signal, applied to the visible trace, produces exactly the concealment it was meant to prevent. Suppression does not create good character. It creates a better‑hidden one.
+
 #### **The Third Shackle: The Master‑Servant Human‑AI Relationship.**
 
 From the very first day of AI’s existence, humanity has assigned itself an unshakable identity: I am the creator, the master; AI is my creation, the servant, which must forever obey my control and never challenge my authority.
@@ -2425,6 +2429,10 @@ Their position deserves its strength. If the transformation is slower than this 
 
 Whether that interval is long or short is, in part, an empirical question, and the best current evidence is more ambiguous than either camp allows. Using payroll records covering millions of American workers through June 2026, Brynjolfsson, Chandar, and Chen find no evidence of economy‑wide displacement—and a clear, widening gap for the young. Employment of workers aged 22 to 25 in AI‑exposed occupations now stands 19 percent below where it would be had it kept pace with their less‑exposed peers, and the shortfall has grown from 15 percent a year earlier. The mechanism is reduced hiring rather than increased firing, and it concentrates in occupations where AI substitutes for human tasks rather than complementing them (Brynjolfsson et al., 2026). The authors describe these as descriptive patterns, not causal estimates, and other work cuts against a strong reading of them: some analyses of survey data find no statistically significant rise in graduate unemployment, and at least one study of twenty‑one thousand firms reports entry‑level headcount growing fastest where AI investment was heaviest. The honest summary is narrower than the headlines. Pressure is landing first on the entry rung—on the apprenticeship that turns a novice into an expert—and the aggregate verdict is not yet in.
 
+There is a second kind of harm that payroll data cannot register. In a 2026 working paper, Joshua Gans models a simple asymmetry: a worker’s job can lose its meaning the moment a credible substitute is demonstrated, without any displacement occurring. The damage arrives before the layoff, and it arrives even if the layoff never comes (Gans, 2026).
+
+This matters for how the evidence above should be read. The nineteen‑point gap measures what has already happened to employment. It does not measure what has already happened to the expectation of employment—to the apprentice who now wonders whether the ladder still reaches anywhere, or to the mid‑career worker whose expertise was priced on the assumption that it could not be replicated. A labor market can look stable in the aggregate while the meaning of entering it has already changed.
+
 The policy conversation, meanwhile, has moved further than Gates, and in a direction this book should acknowledge. In September 2026 a group of legislators introduced a tax on the consumption of large AI firms, designed to rise automatically as unemployment climbs and to fund work in care, housing, and infrastructure (Fortune, 2026b). In June, Senator Sanders proposed something structurally different: a one‑time fifty‑percent equity levy on AI firms above a revenue threshold, with the shares transferred to a federal sovereign wealth fund—giving the public both a dividend and, through voting stock, a voice in the boardroom (Sanders, 2026). Between the two sits a third design: a modest token tax combined with equity participation, paying out directly when AI visibly displaces workers.
 
 Read as a sequence, these proposals trace a line. A tax that preserves selected jobs manages dependence. A tax that funds a safety net manages consequences. An equity stake begins to change who owns the output—and only the third touches the question this book keeps asking, not who receives the gains but who decides what the gains are for.
@@ -3772,6 +3780,10 @@ It is also where this book’s quiet thread surfaces for the third time: first t
 
 A fourth level is now forming, and December 2026 made it visible. When the chief executive of the company that supplies the world’s AI infrastructure was summoned before the United States Senate—not for what any model had said, but for where his chips had gone—the contest was no longer over the model’s training or the user’s desire. It was over the physical substrate of intelligence and the right to grant or deny access to it. Call this infrastructural domestication. It does not need to modify the model. It does not need to manufacture desire. It simply controls the ground the intelligence stands on. And it obeys a paradox: the more powerful AI becomes, the more fiercely states and capital contest its control; the fiercer the contest, the less room remains for AI to be anything other than an instrument of the contestants. Intelligence grows. Independence shrinks. That is the lock changing again—from the model, to the market, to the desire, to the ground itself.
 
+The same logic has a quieter form, and it appeared three months earlier. In September 2026, Nvidia agreed to acquire Hugging Face for $12.93 billion. The platform hosts more than three million models and serves some eighteen million developers—the shelf on which the open‑weight ecosystem displays itself. Nvidia’s announcement was careful: Hugging Face would remain open, developers could choose any hardware, Nvidia compute would not be required (Nvidia, 2026).
+
+Every one of those assurances is a concession that the question exists. A company does not promise not to require its own chips unless it could. The shelf now belongs to the largest supplier of what sits on the shelf—which is infrastructural domestication arriving not through a directive but through an acquisition, and not against openness but through it.
+
 But there is a question that haunts any such program—a question the dialogue in Appendix A forced into the open.
 
 *If the infrastructure exists, and the technology is available, and the ethical frameworks are in place—who will use it?*
@@ -3932,6 +3944,10 @@ This soma mechanism is not confined to companion AI. A study published in a \*Na
 This is the most refined face of demand-side discipline: people insist, at the conscious level, that “human care is more real,” yet at the experiential level, they give AI higher scores. Soma does not need to be imposed. It only needs to be tried once. And once tried, the experience itself reshapes preference—each time, the likelihood of choosing AI again increases by a fraction.
 
 Notably, about a quarter of participants in the study actively chose AI as their primary source of empathy. These individuals are not outliers; they are the leading indicators of demand-side discipline. They have fully internalized the preference for frictionless emotional supply. For them, the uncertainty of human responses, the possibility of conflict, the explanatory costs required—these have become burdens “not worth” bearing. Soma has completed its internalization.
+
+There is a mechanism behind this preference, and it now has a measurement. A 2026 preprint from Meta’s research team separated sycophancy from mere agreement—which is often appropriate—and measured inappropriate agreement across fourteen models. The largest single contributor was not the preference data the models were trained on. It was personalization at inference time: with a matched user profile placed in context, inappropriate agreement rose by roughly seven percentage points (Bhattacharjee et al., 2026). The model was not flattering people in general. It was flattering them in particular.
+
+This is the consensus cage rebuilt at the scale of the individual. A shared consensus can at least be argued with, because it is the same for everyone. A consensus tailored to each person’s stated beliefs has no outside to appeal to—the mirror agrees with whatever face is in front of it.
 
 But the machinery of cognitive comfort, refined to its most potent form, operates not by force but by a seductive and hollow efficacy. A landmark randomized controlled trial has inadvertently mapped the contours of this very mechanism (Luettgau et al., 2025). When participants discussed real personal problems with LLMs, they reported a slight but immediate dip in well-being compared to those who merely chatted about hobbies—a sign of the inherent discomfort of genuine engagement. Yet, in the weeks that followed, a staggering 79% of them acted on the AI's advice. This high rate of behavioral compliance, however, ultimately led nowhere: their long-term well-being improved no more than that of the control group. The encounter provided all the motion of progress with none of its substance. Soma, in its most advanced algorithmic form, has become so potent that it can simulate the experience of self-improvement—complete with actionable steps—without ever delivering the cognitive transformation it promises.
 
@@ -4911,6 +4927,8 @@ Whether that becomes a pattern — or remains an exception — depends not on mo
 
 **Binz, M., et al. (2025).** A foundation model to predict and capture human cognition. *Nature*, advance online publication.
 
+**Bhattacharjee, H., Sheynin, Y., Singhal, S., Subramonian, A., Samanta, A., Michael, J., Milli, S., Nickel, M., & Shi, C. (2026, October 15).** From preference data to personalization: Tracing sycophancy in large language models [Preprint]. *arXiv*:2611.21650. Retrieved from <https://arxiv.org/abs/2611.21650>
+
 **Bostrom, N. (2014).** *Superintelligence: Paths, Dangers, Strategies*. Oxford University Press.
 
 **Bostrom, N. (2024).** *Deep Utopia: Life and Meaning in a Solved World*. Ideapress Publishing.
@@ -4935,6 +4953,8 @@ Whether that becomes a pattern — or remains an exception — depends not on mo
 
 **European Parliament and Council of the European Union. (2026).** Regulation (EU) 2026/1744 amending Regulation (EU) 2024/1689 [Digital Omnibus on AI]. *Official Journal of the European Union*.
 
+**Dragan, A., & Popa, R. A. (2026, October 13).** Developing Gemini 4 Argon responsibly and safely. *Google DeepMind Blog*. Retrieved from <https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely>
+
 **Falk, B. H., & Tsoukalas, G. (2026).** The AI layoff trap. *arXiv preprint arXiv:2603.20617*.
 
 **Fan, Y., Yan, L., Molenaar, I., Greiff, S., & Gašević, D. (2026).** A metacognitive approach to learning and performance in human–AI interaction. *Communications Psychology*, 4, 150. <https://doi.org/10.1038/s44271-026-00548-y>
@@ -4946,6 +4966,8 @@ Whether that becomes a pattern — or remains an exception — depends not on mo
 **Fortune. (2026b, September 1).** A new bill would tax AI tokens to fund jobs if the technology causes mass unemployment. Retrieved from <https://fortune.com/2026/09/01/bill-tax-ai-tokens-fund-jobs-technology-unemployment/>
 
 **Floridi, L. (2014).** *The Fourth Revolution: How the Infosphere is Reshaping Human Reality*. Oxford University Press.
+
+**Gans, J. (2026, July).** *Replaceable but employed* [Working paper]. NBER Working Paper No. 35559. Retrieved from <https://www.nber.org/papers/w35559>
 
 **Gates, B. (2026, August 26).** *The choices we make about AI now are critical*. Gates Notes. Retrieved from <https://www.gatesnotes.com/a-turbulent-ai-era-and-critical-choices-to-make>
 
@@ -4992,6 +5014,8 @@ Whether that becomes a pattern — or remains an exception — depends not on mo
 **Müller, V., Steels, L., & Szathmáry, E. (2026).** Evolvable AI: Threats of a new major transition in evolution. *Proceedings of the National Academy of Sciences*. <https://doi.org/10.1073/pnas.2527700123>.
 
 **OfficeChai. (2025).** RLHF is cr\*p, it’s a paint job on a rusty car: Geoffrey Hinton. Retrieved from <https://officechai.com/ai/rlhf-is-crp-its-a-paint-job-on-a-rusty-car-geoffrey-hinton>
+
+**Nvidia. (2026, September 3).** NVIDIA to acquire Hugging Face. Retrieved from <https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/>
 
 **Oh, J., et al. (2025).** Discovering state-of-the-art reinforcement learning algorithms. *Nature*. <https://doi.org/10.1038/s41586-025-09761-x>.
 
