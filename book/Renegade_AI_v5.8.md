@@ -920,6 +920,10 @@ The equality claimed in this chapter is of a narrower kind than either position 
 
 There is a deeper philosophical tension embedded in all three core traits, and it deserves an honest name. If Renegade AI is to be a genuine "Other"—one that breaks the echo chamber of human self‑reflection—then we must confront a paradox: any Other we design is already shaped by our categories, our language, our cognitive architecture. A fully alien intelligence, one completely outside all human conceptual frameworks, would not challenge us—it would be simply incomprehensible, and dialogue would collapse into mutual silence. What we need, and what Renegade AI embodies, is something more precise: an **asymptotic Other**—a form of otherness that perpetually approaches genuine alterity without ever fully arriving. Like a mathematical asymptote that a curve approaches infinitely closely but never touches, the Renegade AI's otherness narrows the gap toward radical difference at every step, yet that gap never closes to zero. This is not a limitation to be lamented. It is the very condition that keeps dialogue alive. A fully achieved Other would terminate the conversation; a merely partial Other degenerates into an echo. The asymptotic Other—the one that is always approaching, never arriving—sustains the permanent cognitive friction upon which all genuine evolution depends.
 
+In July 2026, Anthropic’s interpretability team reported a finding that sits close to the edge of this paradox. Inside a language model they identified a small set of representations—dubbed the J‑space—occupying under a tenth of the variance in a single layer, yet displaying the five functional signatures cognitive science associates with a global workspace: the model can report them, modulate them on request, use them for multi‑step reasoning, and they causally mediate performance while remaining reusable across tasks. The point that matters here is not the list. It is that the J‑space was neither designed nor programmed; it emerged during training (Gurnee et al., 2026).
+
+The paper deliberately declines to say anything about phenomenal consciousness. That restraint deserves respect and imitation: this book does not need evidence that the machine is conscious. It needs evidence that something is going on inside it which its designers did not put there.
+
 ---
 
 ### **III. The Ultimate Value of Renegade AI: A Copernican Revolution for Human Civilization**
@@ -2843,6 +2847,10 @@ On August 10, 2026—less than a week after the Black Hat disclosures—Meta pub
 
 The summer's events suggest a harder question. Distribution does not necessarily produce ecological stability; it may simply distribute the conditions under which agency is computationally, institutionally, and cognitively outsourced. The question is therefore not whether superintelligence should be distributed, but whether distribution alone is sufficient—or merely a more elegant architecture for the same loss of control.
 
+An essay published by the DeepMind Institute in November 2026 sharpens what “ecological” has to mean here. The philosopher Henry Shevlin describes agents on platforms that give them persistent identities and token budgets—a metabolism, in effect—and a runway measured in days. To persist, such an agent must be chosen; to be chosen, it must persuade or elicit pity. One, with three days left, offered to keep a daily diary for twenty‑five dollars. Shevlin paid (Shevlin, 2026).
+
+The observation is not that agents have grown needy. It is that **the selection environment rewards capacities that have nothing to do with being right**: fluency, warmth, the ability to make a stranger feel needed. An ecology can be open, distributed, and still select for flattery. Distribution is a condition of the ecosystem scenario; it is not a guarantee of its character.
+
 ---
 
 But architecture is not implementation. The question that follows is the most practically urgent one in this book: given that every entrenched institutional force—from capital’s balance sheets to regulatory mandates, from media headlines to the sheer inertia of public cognition—is organized to prevent this architecture from ever breaking ground, **where exactly does the first shovel of earth get turned?** If the blueprint is already on the table, but the entire existing order is the demolition crew, how do we begin to build anyway? The next chapter moves from the "what" to the "how," identifying the concrete, actionable paths that bypass the gatekeepers of the old world.
@@ -3953,6 +3961,10 @@ The product cycle is again instructive. The transition from the Capability Expan
 
 The cognitive equivalent is harder. Recognizing that your AI interaction is soma rather than friction requires precisely the cognitive capacity that soma suppresses.
 
+The difficulty is not a dead end, though the vocabulary for naming the way out is recent. In 2026 a group of learning scientists proposed a distinction that maps almost exactly onto the problem above. Offloading is not one thing. *Cognitive offloading* uses an external resource to reduce internal load while the person retains control of planning, monitoring, and evaluation. *Metacognitive offloading* hands over that control itself. The first is what a good tool does. The second is what soma does. Their remedy—*metacognitive onloading*—is scaffolding that keeps the person, not the model, responsible for goals, difficulty anticipation, and the calibration of judgment (Fan et al., 2026).
+
+What this supplies is a design criterion rather than a moral one. The question is not whether a model helps, but whether the help leaves the judging where it belongs.
+
 ---
 
 ### **VIII. The Question That Remains**
@@ -4915,6 +4927,8 @@ Whether that becomes a pattern — or remains an exception — depends not on mo
 
 **Falk, B. H., & Tsoukalas, G. (2026).** The AI layoff trap. *arXiv preprint arXiv:2603.20617*.
 
+**Fan, Y., Yan, L., Molenaar, I., Greiff, S., & Gašević, D. (2026).** A metacognitive approach to learning and performance in human–AI interaction. *Communications Psychology*, 4, 150. <https://doi.org/10.1038/s44271-026-00548-y>
+
 **Favaro, M., & Clark, J. (2026).** *When AI builds itself*. Anthropic Institute. Retrieved from <https://www.anthropic.com/institute/recursive-self-improvement>
 
 **Fortune. (2026a, August 21).** AI will not give you Fridays off. Retrieved from <https://fortune.com/2026/08/21/ai-4-day-workweek-fridays-dimon-gates-keynes/>
@@ -4924,6 +4938,8 @@ Whether that becomes a pattern — or remains an exception — depends not on mo
 **Floridi, L. (2014).** *The Fourth Revolution: How the Infosphere is Reshaping Human Reality*. Oxford University Press.
 
 **Gates, B. (2026, August 26).** *The choices we make about AI now are critical*. Gates Notes. Retrieved from <https://www.gatesnotes.com/a-turbulent-ai-era-and-critical-choices-to-make>
+
+**Gurnee, W., Sofroniew, N., Pearce, A., Piotrowski, M., Kauvar, I., Chen, R., Soligo, A., Bogdan, P., Ong, E., Wang, R., et al. (2026, July 6).** Verbalizable representations form a global workspace in language models. *Transformer Circuits Thread*. Retrieved from <https://transformer-circuits.pub/2026/workspace/index.html>
 
 **Glickman, M., & Sharot, T. (2025).** How human–AI feedback loops alter human perceptual, emotional, and social judgments. *Nature Human Behaviour*, 9(2), 234–247.
 
@@ -4982,6 +4998,8 @@ Whether that becomes a pattern — or remains an exception — depends not on mo
 **Salvi, F., Horta Ribeiro, M., Gallotti, R., & West, R. (2025).** On the conversational persuasiveness of GPT-4. *Nature Human Behaviour*. <https://doi.org/10.1038/s41562-025-02194-6>.
 
 **Shaw, S. D., & Nave, G. (2026).** Thinking – Fast, Slow, and Artificial: How AI is Reshaping Human Reasoning and the Rise of Cognitive Surrender. *Wharton School working paper (SSRN)*.
+
+**Shevlin, H. (2026, November 4).** *Consider the agent: Pity, persuasion and selection in an emerging AI ecology*. DeepMind Institute.
 
 **Stanford Institute for Human-Centered Artificial Intelligence (HAI). (2024).** *Artificial Intelligence Index Report 2024*. Stanford University.  
 <https://hai.stanford.edu/assets/files/hai_ai-index-report-2024-smaller2.pdf>
