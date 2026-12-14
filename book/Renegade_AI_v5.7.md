@@ -1,5 +1,7 @@
 # **Renegade AI: Catalyst for Human Cognitive Evolution**
 
+> **ARCHIVED — DO NOT EDIT.** This file is the raw Google Docs export of v5.7. Its formatting is corrupted and must not be used as a base for further work: 94 bullet lists flattened into paragraphs, 25 numbered lists lost, 40 horizontal rules dropped, ~130 backslash escapes injected, 101 heading levels inverted. Content from this file was grafted into a rebuilt text using v5.6 as the format baseline. **Use `Renegade_AI_v5.7.1.md`** (rebuilt, 734,370 bytes) **or `Renegade_AI_v5.8.md`** (current, 745,635 bytes).
+
 *Version 5.7*
 
 ---
