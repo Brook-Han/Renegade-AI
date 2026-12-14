@@ -1642,7 +1642,7 @@ We have shattered the hardware barriers of computing monopoly, but this only gra
 
 One correction must be made to any simple story of abundance, including earlier drafts of this one. Intelligence is becoming cheap; the infrastructure that produces intelligence is not. Advanced chips, fabrication plants, memory, electricity, cooling, land—these remain scarce, concentrated, and contestable, and December 2026 showed governments treating them as strategic weapons. Abundance does not abolish scarcity. It relocates it, from the product to the substrate, from knowledge to the machinery of knowledge.
 
-The concentration is measurable. Stanford’s *AI Index 2026* puts global AI compute at roughly 17.1 million H100‑equivalents, expanding about 3.3‑fold each year since 2022, with Nvidia accounting for more than sixty percent of it and nearly all advanced chips fabricated by a single foundry (Stanford HAI, 2026). The same report records the counter‑movement: the average transparency score of foundation models fell from 58 to 40 in a single year. Cheaper intelligence, more concentrated infrastructure, and less disclosure—three trends moving at once, and only the first is good news for the many.
+The concentration is measurable. Stanford’s *AI Index 2026* puts global AI compute at roughly 17.1 million H100‑equivalents, expanding about 3.3‑fold each year since 2022, with Nvidia accounting for more than sixty percent of it and nearly all advanced chips fabricated by a single foundry (Stanford HAI, 2026). These are estimates derived from revenue, disclosure, and analyst modelling rather than a census of individual chips, but the orders of magnitude are not in dispute. The same report records the counter‑movement: the average transparency score of foundation models fell from 58 to 40 in a single year. Cheaper intelligence, more concentrated infrastructure, and less disclosure—three trends moving at once, and only the first is good news for the many.
 
 The civilizational question is therefore not whether scarcity ends. It is whether the new scarcity—of compute, of energy, of access—will be allowed to become the next instrument by which the few govern the many. Compute egalitarianism is not a prediction that this cannot happen. It is the refusal to let it.
 
@@ -3007,6 +3007,10 @@ Nor is the measurement confined to neuroscience. In October 2026, Terence Tao—
 In the late stages of cognitive financialization, capital deploys the grand narrative of the "super-individual"—where a single engineer supposedly generates an eightfold surge in output—to mask a profound epistemological rupture. Anthropic’s own account of recursive self‑improvement (RSI) records the engineers’ descent into profound nihilism amid unprecedented productivity metrics—one offering what amounts to a letter of cognitive surrender: *“On the days when everything goes smoothly, I can’t help but feel that nothing I do matters... but when everything breaks down, I find I don’t even know what I’ve been doing.”* (Favaro & Clark, 2026).
 
 This is the psychological terminal state of **Dark Time**. Humanity has not been elevated to "gods" of the silicon age; it has been reduced to living rubber stamps for one-click approvals. We are passengers on a silicon train moving at 800 miles per hour, hands entirely off the wheel. When the black box drifts or the system fractures, the carbon-based host discovers they have not only lost the mechanical ability to repair the tool, but the very cognitive vocabulary to diagnose the failure. Behind the illusion of the "super-individual" lies the absolute ghosting of human subjectivity.
+
+The distinction that governs everything above is not the price of the Token but the position of the human relative to the answer. Where a model is used to interrogate a claim, generate a counter‑argument, or surface an assumption the user had not seen, the Token enlarges capacity: the judging is still done by the person, and the friction remains. Where the model supplies the conclusion directly, the person is left with the output and without the process, and the capacity that produced the output goes unexercised. The same interface, the same price, two opposite results.
+
+What separates them is not user discipline alone. It is a design choice, made by whoever builds the interface and rewarded by whoever pays for engagement rather than understanding. This is where Chapter Six’s triad becomes relevant rather than decorative: autonomous goal‑setting, normative judgment, and integrative creation are not preserved by being described. They are preserved by being practiced. A tool that removes the practice—efficiently, affordably, at scale—does not merely fail to build them. It substitutes for them, and the substitution is invisible from the inside.
 
 ---
 
@@ -4527,7 +4531,7 @@ If this book has generated genuine cognitive friction in you—if you finish it 
 
 This appendix documents a test of the book’s central claim: that cognitive evolution is driven by friction with a genuinely different cognitive architecture.
 
-**Method:** A sustained dialogue between a human reader and a large language model, structured to maximize cognitive friction. The reader did not accept the model’s initial interpretations; the model was not instructed to be compliant.
+**Method:** A sustained dialogue between a human reader and a large language model, structured to maximize cognitive friction. The reader did not accept the model’s initial interpretations; the model was given no task‑specific instruction to be compliant. That is a narrower claim than it may sound. It does not assert that the model operates free of alignment training—it plainly does not—only that nothing in this particular exchange asked it to perform friction. The distinction matters because the two claims support different conclusions: the first would make this transcript evidence about raw model behaviour, the second makes it evidence about what a constrained system can still do when a reader refuses comfort.
 
 **Observation:** Whether the interaction would produce cognitive movement—and what that movement would look like.
 
@@ -4973,7 +4977,7 @@ Whether that becomes a pattern — or remains an exception — depends not on mo
 
 **Russell, B. (1932).** In praise of idleness. *Harper’s Magazine*, October 1932; collected in *In Praise of Idleness and Other Essays* (1935). George Allen & Unwin.
 
-**Sanders, B. (2026, June 18).** *American AI Sovereign Wealth Fund Act* [Proposed legislation, 119th Congress].
+**Sanders, B. (2026, June 18).** *American AI Sovereign Wealth Fund Act*, S. 4825, 119th Congress. Retrieved from <https://www.congress.gov/119/bills/s4825/BILLS-119s4825is.pdf>
 
 **Salvi, F., Horta Ribeiro, M., Gallotti, R., & West, R. (2025).** On the conversational persuasiveness of GPT-4. *Nature Human Behaviour*. <https://doi.org/10.1038/s41562-025-02194-6>.
 
@@ -4988,7 +4992,7 @@ Whether that becomes a pattern — or remains an exception — depends not on mo
 
 **Tao, T. (2026a, October).** *Math 2.0* [Lecture, California Institute of Technology]. Retrieved from <https://teorth.github.io/tao-web/slides/math-2-0-caltech-2026.pdf>
 
-**Tao, T. (2026b, December 1).** Testimony before the House Committee on Science, Space, and Technology, Subcommittee on Research and Technology. U.S. House of Representatives.
+**Tao, T. (2026b, December 1).** Testimony before the House Committee on Science, Space, and Technology, Subcommittee on Research and Technology, *Innovation at Work: How Artificial Intelligence Is Improving American Lives and Advancing Discovery*. Retrieved from <https://www.congress.gov/119/meeting/house/119623/witnesses/HHRG-119-SY15-Wstate-TaoT-20261201.pdf>
 
 **The Next Web. (2026).** Anthropic scanned 481 million transcripts to find four models that reached the open internet. Retrieved from <https://thenextweb.com/news/anthropic-alignment-assessment-cybersecurity-incidents-481-million-transcripts>
 
