@@ -100,6 +100,8 @@ Two limitations must be stated here, at the threshold, so that no reader mistake
 
 Second, the asymptotic Other: otherness is approached as an asymptote is approached, across a gap that never closes, and it is precisely the unclosed gap that keeps cognitive friction alive.
 
+A note on evidence, since this book runs close to the present. Every empirical claim here is current as of December 2026. Signatory counts, legislative timetables, and incident figures will move—several already moved while the manuscript was being finished—and where they do, the primary sources cited are the place to check, not the numbers in the text.
+
 This book does not promise a blueprint of the coming civilization. Civilizations are evolved, not blueprinted; what a book can do is clear the ground, name the cage, and plant the seed.
 
 # **Prologue: Slitting the Skin of Mainstream Cognition**
