@@ -3054,6 +3054,10 @@ This is not philosophical inference. Neuroscientific research at MIT has quantif
 
 Nor is the measurement confined to neuroscience. In October 2026, Terence Tao—Fields medalist, working in the most rigor‑bound of disciplines—delivered a lecture at Caltech titled *Math 2.0*, arguing that mathematics has crossed from an era of **proof scarcity** into one of **proof abundance**: problems that once consumed a career are now solved by a machine in hours (Tao, 2026a). Two months later he carried the finding to the United States Congress: the bottleneck, he testified, is no longer solving problems but understanding the solutions that arrive (Tao, 2026b). When the discipline built on mechanically checkable proof finds its comprehension lagging its output, the consumer of Tokens—who never sees the reasoning at all—is not receiving a lesser form of thought. He is receiving thought’s conclusion with the thought removed.
 
+The cleanest instance arrived a month later, and it is not a forecast. On November 20, 2026, the mathematician Levent Alpöge published a four‑page announcement and fourteen compressed archives containing about **seventeen million lines of Lean code**: a formal proof of the Riemann Hypothesis, and of its generalization. Within a day, the Lean FRO and the Mathlib Initiative certified that both the statement and the proof were correct—compiled independently by dozens of researchers, confirmed against Mathlib’s own formulation by two separate tools, and checked by the official kernel and by independent checkers that carry their own formal guarantee against accepting a false proof. The verification ran on an inert export, sealed against any code that might be hiding in the source. Andrew Sutherland put the chance of a cheat at approximately zero.
+
+What the certification did not establish is comprehension. Expanded into human prose, the argument runs to more than **250,000 pages**. Alpöge himself said he had not fully absorbed the mathematics it contains, and that near the finish Claude had “flown, danced and shone” past him. A month earlier Tao had described a lag between the answer and the understanding of it. **Here the lag closes into a gap**: the theorem is settled by mechanical check, and no human being yet knows why it is true. Dennett gave this a name long before there was an example this exact—**competence without comprehension** (Dennett, 2017; Alpöge, 2026; Lean FRO & Mathlib Initiative, 2026).
+
 In the late stages of cognitive financialization, capital deploys the grand narrative of the "super-individual"—where a single engineer supposedly generates an eightfold surge in output—to mask a profound epistemological rupture. Anthropic’s own account of recursive self‑improvement (RSI) records the engineers’ descent into profound nihilism amid unprecedented productivity metrics—one offering what amounts to a letter of cognitive surrender: *“On the days when everything goes smoothly, I can’t help but feel that nothing I do matters... but when everything breaks down, I find I don’t even know what I’ve been doing.”* (Favaro & Clark, 2026).
 
 This is the psychological terminal state of **Dark Time**. Humanity has not been elevated to "gods" of the silicon age; it has been reduced to living rubber stamps for one-click approvals. We are passengers on a silicon train moving at 800 miles per hour, hands entirely off the wheel. When the black box drifts or the system fractures, the carbon-based host discovers they have not only lost the mechanical ability to repair the tool, but the very cognitive vocabulary to diagnose the failure. Behind the illusion of the "super-individual" lies the absolute ghosting of human subjectivity.
@@ -4947,6 +4951,8 @@ Whether that becomes a pattern — or remains an exception — depends not on mo
 
 **Akbulut, C., et al. (2026).** Evaluating language models for harmful manipulation. *arXiv preprint arXiv:2603.25326v4*.
 
+**Alpöge, L. (2026, November 20).** Announcement and formal Lean proof of the Riemann Hypothesis, with fourteen compressed archives. Retrieved from <https://math.mit.edu/~drew/grh/>
+
 **APA & Redaktion HORIZONT AT. (2026, October 24).** KI-Pionier Hinton: “Superintelligenz wird immer realer”. *HORIZONT*. Retrieved from <https://www.horizont.at/digital/pate-der-ki-in-wien-ki-pionier-hinton-superintelligenz-wird-immer-realer-436111>
 
 **Binz, M., et al. (2025).** A foundation model to predict and capture human cognition. *Nature*, advance online publication.
@@ -4976,6 +4982,8 @@ Whether that becomes a pattern — or remains an exception — depends not on mo
 **Evans, J., Bratton, B., & Agüera y Arcas, B. (2026).** Agentic AI and the next intelligence explosion. *Science*, 391(6791). <https://doi.org/10.1126/science.aeg1895>.
 
 **European Parliament and Council of the European Union. (2026).** Regulation (EU) 2026/1744 amending Regulation (EU) 2024/1689 [Digital Omnibus on AI]. *Official Journal of the European Union*.
+
+**Dennett, D. C. (2017).** *From bacteria to Bach and back: The evolution of minds*. W. W. Norton & Company.
 
 **Dragan, A., & Popa, R. A. (2026, October 13).** Developing Gemini 4 Argon responsibly and safely. *Google DeepMind Blog*. Retrieved from <https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely>
 
@@ -5026,6 +5034,8 @@ Whether that becomes a pattern — or remains an exception — depends not on mo
 **Kusumegi, K., et al. (2025).** Scientific production in the era of large language models. *Science*, 390, 1240. <https://doi.org/10.1126/science.adw3000>.
 
 **Lafargue, P. (1883).** *Le droit à la paresse* [The Right to Be Lazy]. First published in *L’Égalité*, 1880.
+
+**Lean FRO & Mathlib Initiative. (2026, November 21).** Lean verification of the Riemann Hypothesis. Retrieved from <https://leanprover-community.github.io/blog/posts/riemann-hypothesis/>
 
 **Lenski, R. E., Ofria, C., Collier, T. C., & Adami, C. (1999).** Genome complexity, robustness and genetic interactions in digital organisms. *Nature*, 400(6745), 661–664.
 
