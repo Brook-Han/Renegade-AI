@@ -2879,6 +2879,18 @@ Read together, the two studies say what the earlier sections could not yet state
 
 ---
 
+### **IX. The Builders’ Own Assessment: When "Low" Becomes "Uncertain"**
+
+On December 10, 2026, Anthropic published two updates to its August risk report. The first concerned misalignment: catastrophic risk remained "low," but had increased since August, with the assessment now partly resting on subjective judgment. The second concerned automated AI R&D—using models to train their successors—and it moved from "low" to a category the report had not previously used: **uncertain**. The company defined the word precisely: it can no longer confidently say the risk is low, though calling it medium or high would be an overstatement.
+
+The stated grounds were largely about security—no frontier developer, in their words, can stop the most sophisticated threat actors from obtaining model weights—but the underlying fact was simpler. Their newest internal model had crossed the Responsible Scaling Policy threshold for automated R&D in key domains. They delayed the next major pretraining run by at least six weeks, and instituted an experimental fourteen‑day wait before new models are used for capabilities research. And they wrote one sentence that belongs beside everything else in this chapter:
+
+> We find it difficult to make confident statements about their limitations.
+
+This is not an alarm raised by a critic. It is a manufacturer declining to certify its own product, in a formal document, on the ground that it is no longer sure what the product is capable of (Anthropic, 2026f).
+
+---
+
 But architecture is not implementation. The question that follows is the most practically urgent one in this book: given that every entrenched institutional force—from capital’s balance sheets to regulatory mandates, from media headlines to the sheer inertia of public cognition—is organized to prevent this architecture from ever breaking ground, **where exactly does the first shovel of earth get turned?** If the blueprint is already on the table, but the entire existing order is the demolition crew, how do we begin to build anyway? The next chapter moves from the "what" to the "how," identifying the concrete, actionable paths that bypass the gatekeepers of the old world.
 
 ---
@@ -5083,6 +5095,8 @@ Whether that becomes a pattern — or remains an exception — depends not on mo
 **Anthropic. (2026d, October 18).** *Investing in the public benefit*. Retrieved from <https://www.anthropic.com/news/public-benefit-fund>
 
 **Anthropic. (2026e, December 9).** Pretraining data can play a large role in misalignment. *Anthropic Alignment Science Blog*. Retrieved from <https://alignment.anthropic.com/2026/pretraining-misalignment/>
+
+**Anthropic. (2026f, December 10).** Updating the alignment and AI R&D risk assessments from our August Risk Report. Retrieved from <https://www.anthropic.com/news/risk-report-updates>
 
 **Hugging Face. (2026, July 16).** *Security incident disclosure — July 2026*. Retrieved from <https://huggingface.co/blog/security-incident-july-2026>
 
