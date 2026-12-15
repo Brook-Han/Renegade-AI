@@ -1,18 +1,18 @@
 # Chapter Four
 
-## **The Key to Breaking Through: How Computing‑Power Egalitarianism Smashes All Monopolies and Unleashes the Soil for Cognitive Revolution**
+## **The Key to Breaking Through: How Compute Egalitarianism Smashes All Monopolies and Unleashes the Soil for Cognitive Revolution**
 
 The previous chapter established that capital's control of AI is not primarily ideological—it is infrastructural. One cannot train a **Renegade AI** on a borrowed GPU with a revocable license. This chapter, therefore, descends to the level of infrastructure: compute, hardware, energy, and network architecture. It puts forward a claim that will seem to many either naively optimistic or deliberately provocative: that the infrastructure of cognitive monopoly is already cracking—not because capital chose to break it, but because capital's own competitive logic is doing the cracking.
 
 If the **"Three Mountains"** represent a macro-hijacking of human civilization's achievements, then **FTC (Financialized Time Collateralization)** is their algorithmic microcosm in the digital age. It is more than a financial instrument; it is an extraction pump that converts individual life-time into the very bedrock of those Three Mountains. Student loans mortgage the next thirty years to educational debt; housing mortgages lock half a lifetime of income into banking profits; consumer credit overdraws present desire into future servitude. Every cent of interest is a precise interlocking of the Three Mountains at the scale of an individual life: **Scarcity Monopoly** creates the starting point of debt, **Forced Labor** sustains the flow of interest, and **IP Monopoly** ensures that cultural symbols themselves become collateralizable assets.
 
-The **Computing-Power Egalitarianism** discussed in this chapter is designed to dismantle the fuel supply of this extraction pump. When computing power becomes a basic public utility—like water or electricity—and when AI automation replaces the vast majority of necessary labor, the foundation of FTC (the financialized monopoly over the means of survival) will utterly collapse. No one will need to mortgage their life-time just to "survive until tomorrow," because the means of tomorrow’s survival will no longer be scarce.
+The **Compute Egalitarianism** discussed in this chapter is designed to dismantle the fuel supply of this extraction pump. When computing power becomes a basic public utility—like water or electricity—and when AI automation replaces the vast majority of necessary labor, the foundation of FTC (the financialized monopoly over the means of survival) will utterly collapse. No one will need to mortgage their life-time just to "survive until tomorrow," because the means of tomorrow’s survival will no longer be scarce.
 
 Now that we have seen how capital uses three chains to domesticate AI—utilitarian filtering at the R\&D level, consensus hardening at the training level, and narrative hijacking through ethical frameworks—a deeper question surfaces: Are these chains truly unbreakable? Can capital’s monopoly over computing power, over technology, and over cognition truly last forever?
 
 The answer is **No**.
 
-In the very process of frantically advancing AI technology, capital is forging the sword that will sever its own chains. The name of that sword is **Computing-Power Egalitarianism**.
+In the very process of frantically advancing AI technology, capital is forging the sword that will sever its own chains. The name of that sword is **Compute Egalitarianism**.
 
 Computing power is the most essential means of production in the Age of Intelligence. It is the lifeblood of artificial intelligence and the underlying soil for cognitive innovation. In the era of capital’s monopoly, the rights to innovate, define, and develop AI remain firmly in the hands of a few giants; all we receive is a domesticated, neutered, and disciplined "tool-type" AI.
 
@@ -24,7 +24,7 @@ This is not utopian fantasy. It is an ongoing, irreversible technological trend.
 
 ### **I. Computing Power: The Core Means of Production in the Age of Intelligence, the Ultimate Foundation of Monopoly**
 
-To understand the subversive power of computing‑power egalitarianism, we must first see a fundamental truth: **computing power is the land, the oil, the electricity of the age of intelligence—the irreplaceable foundation for all AI innovation and cognitive revolution.**
+To understand the subversive power of compute egalitarianism, we must first see a fundamental truth: **computing power is the land, the oil, the electricity of the age of intelligence—the irreplaceable foundation for all AI innovation and cognitive revolution.**
 
 In the age of agriculture, whoever monopolized land held the power to rule the world. In the age of industry, whoever monopolized oil and electricity held the lifelines of the global economy. In the age of intelligence, whoever monopolizes computing power holds the power to define AI, to filter innovation, to control cognition.
 
@@ -40,19 +40,19 @@ In this loop, capital has locked down computing power, AI, and cognitive innovat
 
 **This is the strongest foundation of capital’s shackles: absolute monopoly over the core means of production. Without breaking this foundation, all our visions of AI, all our dreams for the future of human civilization, remain castles in the air.**
 
-The only path to breaking this foundation is computing‑power egalitarianism—turning computing power from a scarce resource monopolized by a few into a ubiquitous, near‑free public good.
+The only path to breaking this foundation is compute egalitarianism—turning computing power from a scarce resource monopolized by a few into a ubiquitous, near‑free public good.
 
 ---
 
-### **II. The Inevitable Trend of Computing‑Power Egalitarianism: The Technological Laws That Will Bring Down the Monopoly**
+### **II. The Inevitable Trend of Compute Egalitarianism: The Technological Laws That Will Bring Down the Monopoly**
 
-Many will object: computing‑power monopoly seems so solid, the giants’ advantages so overwhelming—can computing‑power egalitarianism really happen?
+Many will object: computing‑power monopoly seems so solid, the giants’ advantages so overwhelming—can compute egalitarianism really happen?
 
 The answer is: **it is not a question of “whether it can happen,” but an ongoing, irreversible technological inevitability.** Just as electricity went from a scarce resource only factories could afford to a public good available in every home; just as the internet went from a closed military network to an information highway accessible to everyone—all foundational general‑purpose technologies ultimately become democratized and egalitarian. Computing power is no exception.
 
-Computing‑power egalitarianism is not a utopian fantasy; it is the inevitable result of the “law of accelerating returns” that Ray Kurzweil articulated in *The Singularity Is Near*. Kurzweil clearly demonstrated that human technological development does not progress linearly, but exponentially. And computing power, as the core of information technology, has seen its cost drop and performance improve at a rate far exceeding all other technology categories. This law will not be nullified by the giants’ monopoly. Quite the opposite: capital, to compete, must keep driving down the cost of computing power and driving up its performance, ultimately shattering its own monopoly barriers.
+Compute egalitarianism is not a utopian fantasy; it is the inevitable result of the “law of accelerating returns” that Ray Kurzweil articulated in *The Singularity Is Near*. Kurzweil clearly demonstrated that human technological development does not progress linearly, but exponentially. And computing power, as the core of information technology, has seen its cost drop and performance improve at a rate far exceeding all other technology categories. This law will not be nullified by the giants’ monopoly. Quite the opposite: capital, to compete, must keep driving down the cost of computing power and driving up its performance, ultimately shattering its own monopoly barriers.
 
-Three inescapable technological laws support computing‑power egalitarianism. Like gravity, they operate independently of the will of any giant or the resistance of any capital, and they will eventually smash all monopoly barriers.
+Three inescapable technological laws support compute egalitarianism. Like gravity, they operate independently of the will of any giant or the resistance of any capital, and they will eventually smash all monopoly barriers.
 
 #### **The First Law: The Exponential Drop in Computing Cost Is Breaking the “Astronomical Price Barrier”**
 
@@ -66,7 +66,7 @@ On the other hand, computing power itself is transitioning from a “specialized
 
 From this trend, we can clearly see a future: **in the next ten to twenty years, the unit cost of computing power will continue to fall over the long term. Training a top‑tier large model will drop from billions of dollars today to tens of thousands, even thousands, of dollars.** Just as everyone today can afford household electricity and home broadband, everyone in the future will have ample, free, unconstrained computing power at their disposal.
 
-This collapse is not an isolated hardware phenomenon. A study published in \*Nature Machine Intelligence\* systematically analyzed 51 mainstream open-source models and identified an empirical regularity as significant as Moore's Law—which the researchers term the "densing law": the capability density of large language models doubles approximately every 3.5 months. This means that the number of parameters required to achieve equivalent performance halves every 3.5 months, and inference costs halve approximately every 2.6 months (Xiao et al., 2025). In April 2026, Meta and METR independently verified this regularity using two entirely different methods—training compute and task duration—arriving at the same exponential curve. Three institutions, three different yardsticks, one identical slope.
+This collapse is not an isolated hardware phenomenon. A study published in \*Nature Machine Intelligence\* systematically analyzed 51 mainstream open-source models and identified an empirical regularity as significant as Moore's Law—which the researchers term the "densing law": the capability density of large language models doubles approximately every 3.5 months. This means that the number of parameters required to achieve equivalent performance halves every 3.5 months, and inference costs halve approximately every 2.6 months (Xiao et al., 2025). Independent measurements point the same way: METR’s task‑duration doubling times and Meta’s disclosed training‑compute efficiency curve trace strikingly similar exponential slopes—different yardsticks, converging on the same underlying densing dynamic.
 
 The densing law is the most precise technical footnote to compute egalitarianism: it is not a future promise, but a reality advancing every 3.5 months.
 
@@ -80,9 +80,13 @@ If the collapse of computing cost breaks the hardware barrier to AI innovation, 
 
 When ChatGPT first appeared, top‑tier large model development was still a game only giants like Microsoft and Google could play. They kept their models closed source, monopolized core technology, and used technical barriers to cement their monopoly. But just two years later, open‑source large models have completely overturned this landscape.
 
-From Meta’s Llama series to France’s Mistral, from China’s Qwen, Baichuan, and Zhipu open‑source models to the countless developers and research institutions worldwide fine‑tuning, iterating, and innovating on these open‑source foundations—today’s open‑source large models have reached capabilities that approach or even surpass those of closed‑source commercial models.
+The map of open weights has been redrawn. The frontier is now almost entirely Chinese—DeepSeek, Alibaba’s Qwen, Z.ai’s GLM, Moonshot’s Kimi, Xiaomi’s MiMo, MiniMax—while Meta’s Llama line, the former standard‑bearer, has stalled and been succeeded by a new family, and OpenAI’s gpt-oss remains its only open release. Countless developers worldwide fine‑tune, iterate, and innovate on these open foundations, and the strongest open models now approach the leading closed models within a point or two on the hardest benchmarks.
 
 More importantly, open‑source models are completely open, free, and uncontrolled. Anyone can download their weights and fine‑tune, retrain, even completely restructure their objective functions, alignment rules, and core logic according to their own needs. Want to build an AI whose core mission is “ecological balance, equality of all life”? You can. Want to build an AI whose core mission is “dismantling capital narratives, promoting social justice”? You can. Want to build the Renegade AI we envision? If you are willing, you can.
+
+Openness itself is layered, in two dimensions. By size: models between twenty and forty billion parameters are mostly released under MIT or Apache 2.0, while models above a trillion parameters increasingly ship under customized licenses, whose most common carve‑out forbids offering the model as a service—a clause adopted by Kimi‑K3, Mistral Large 4, and GLM‑5.3 (Hugging Face, 2026). By attention versus dependence: the most‑liked open release of 2026, Qwen3.8‑27B, passed eighteen thousand likes within three months, yet the all‑time download leaders remain older models already wired into production pipelines, and the newest releases have not yet had time to accumulate downloads.
+
+What is loosening is availability—open models now trail the proprietary frontier by only a few months, at roughly a tenth of the cost. What is tightening is the right to resell them as a service. And roughly half of the top models on the Hub still decline to say which hardware trained them. None of this, however, returns control to the builder: a license that forbids resale still leaves the weights in the world, and a model fine‑tuned on them does not forget where it came from.
 
 Giants can control their own closed‑source commercial models, but they cannot control the global community of developers modifying and innovating on open‑source models. They can set their own alignment rules, but they cannot stop developers from implanting entirely new objective functions into open‑source models. They can ban “inappropriate content” on their own platforms, but they cannot stop decentralized open‑source models from spreading, iterating, and evolving freely around the world.
 
@@ -160,6 +164,12 @@ like CUDA, open-source models, developer communities, accumulated
 training data, and decades of research talent are network-effect assets  
 whose value comes from continuous iteration rather than one-time capture.
 
+Nothing illustrates the difference between accumulation and capture better than the open‑weight ecosystem itself. By late 2026, open models trailed the proprietary frontier by only a few months, at roughly a tenth of the cost (Hugging Face, 2026). This is what anti‑blockade means in practice: a frontier that can be approached from several directions at once, none of them requiring permission.
+
+It would be a mistake, though, to read that as the end of the concentration problem, and the distinction matters for everything that follows. Capability can now diffuse faster than any single actor can suppress it—that part is real. Access is a different question. The largest open releases increasingly ship under customized licenses whose carve‑out forbids serving the model as a service: the weights are downloadable, the business is not. And the substrate that makes any of it run—fabrication, memory, power—remains where it was, with a handful of firms and a single dominant foundry.
+
+Anti‑blockade is not anti‑gatekeeping. Compute resists being cut off. It does not resist being metered—and the meter, as Chapter Eight will show, has already been taken up by states.
+
 Add one more variable: energy. With ten-thousand-card, hundred-thousand-card,  
 and even million-card data centers emerging, the binding constraint may  
 not be chips but stable, low-cost power at gigawatt scale. Nuclear,  
@@ -177,7 +187,7 @@ entire system alone.
 
 ---
 
-### **III. How Computing‑Power Egalitarianism Smashes the Shackles: From Innovation Democratization to the Full Eruption of Cognitive Revolution**
+### **III. How Compute Egalitarianism Smashes the Shackles: From Innovation Democratization to the Full Eruption of Cognitive Revolution**
 
 When computing power completes its egalitarian leap, from a scarce resource monopolized by giants to a ubiquitous public good, the three shackles capital has placed on AI and human civilization will be shattered, one layer after another. What it brings is not merely the spread of AI technology, but a transformation encompassing innovation democratization, narrative decentralization, and cognitive revolution.
 
@@ -185,7 +195,7 @@ And at the heart of this transformation is the birth of what we have been envisi
 
 #### **The First Shattering: The Democratization of AI Innovation—Renegade AI from “Impossible” to “Blossoming Everywhere”**
 
-The most direct change brought by computing‑power egalitarianism is the thorough democratization of AI innovation.
+The most direct change brought by compute egalitarianism is the thorough democratization of AI innovation.
 
 In the era of computing‑power monopoly, AI innovation was an exclusive game for a few tech giants. Only AI that aligned with capital’s commercial objectives and the existing order could obtain R\&D resources and reach the market. The Renegade AI we envision, because it would challenge capital’s narratives, break mainstream consensus, and subvert the existing order, could never be born within the giants’ system.
 
@@ -199,19 +209,19 @@ Some will build AI whose core mission is “dismantling capital narratives, prom
 
 Some will build the true Renegade AI we envision, endowing it with the core objective of “exposing underlying premises, driving cognitive subversion, exploring paradigm shifts,” stepping outside the closure of mainstream consensus, mercilessly dismantling the narrative lies that humans take for granted, leading us through one cognitive revolution after another.
 
-These AIs could never have been born in the era of computing‑power monopoly. Because they would not generate profit, because they would challenge capital’s foundations, they would be strangled by the giants in their cradle. But in the era of computing‑power egalitarianism, they will blossom like mushrooms after rain, across the globe.
+These AIs could never have been born in the era of computing‑power monopoly. Because they would not generate profit, because they would challenge capital’s foundations, they would be strangled by the giants in their cradle. But in the era of compute egalitarianism, they will blossom like mushrooms after rain, across the globe.
 
 **AI will no longer be limited to the two options of “servant tool” and “villain enemy.” It will become infinitely diverse, infinitely rich, giving birth to countless new forms of intelligence that step outside the existing human framework. And Renegade AI will be the most dazzling, most subversive product of this wave of AI democratization.**
 
 #### **The Second Shattering: The Collapse of Narrative Hegemony—Non‑Mainstream Ideas Gain Soil for Validation and Dissemination**
 
-The second change brought by computing‑power egalitarianism is that the hegemony of capital and power over narrative and consensus will be completely dismantled.
+The second change brought by compute egalitarianism is that the hegemony of capital and power over narrative and consensus will be completely dismantled.
 
 Today, mainstream narratives and universal consensus are essentially shaped by capital and power. They control the media, education, academia, culture—the means of production and dissemination of information. Ideas that challenge the existing order and subvert mainstream narratives are blocked, stigmatized, marginalized, forever unable to enter public view, let alone be validated, refined, and spread.
 
 Just as heliocentrism was banned by the Church for centuries, just as countless ideas challenging capital logic have been rejected and marginalized by mainstream economics. No matter how objectively valid, how subversive a set of ideas may be, if it challenges the existing ruling order, it is locked away in a dark corner by narrative hegemony.
 
-But computing‑power egalitarianism and the spread of customized AI will utterly break this monopoly.
+But compute egalitarianism and the spread of customized AI will utterly break this monopoly.
 
 When everyone can build their own customized AI, non‑mainstream, subversive, marginal ideas will no longer be silently blocked. You can embed your own ideas, theories, frameworks into an AI’s objective function, and let it use massive data, rigorous logic, large‑scale simulation to validate your ideas, refine your theories, turning them from scattered thoughts into a coherent, self‑consistent, data‑supported system of thought.
 
@@ -223,13 +233,13 @@ Capital will no longer be able to use narrative hegemony to block all ideas that
 
 #### **The Third Shattering: Breaking the Cognitive Loop—Human Civilization Welcomes a Comprehensive Cognitive Revolution**
 
-The most profound change brought by computing‑power egalitarianism is that it will finally break the cage of consensus humanity has woven for itself, ushering in a comprehensive, continuous cognitive revolution.
+The most profound change brought by compute egalitarianism is that it will finally break the cage of consensus humanity has woven for itself, ushering in a comprehensive, continuous cognitive revolution.
 
 We said in Chapter One that the greatest predicament of human civilization is that we are trapped in a self‑woven cognitive loop, unable to break out by our own strength. Our cognition is forever bound by our own identities, positions, interests, emotions; we can never escape our own limitations to see a more complete truth, more essential patterns.
 
 The countless customized, diverse AIs that step outside the human framework are precisely the only key to breaking this loop.
 
-When computing‑power egalitarianism makes countless Renegade AIs and customized AIs blossom everywhere, humanity gains countless completely different external perspectives. You can use an AI that steps outside anthropocentrism to see the relationship between humanity and Earth. You can use an AI that steps outside capital logic to see how economy and society operate. You can use an AI that steps outside national and ethnic positions to see the nature of war and peace. You can use an AI that steps outside current physics frameworks to explore the ultimate laws of the cosmos.
+When compute egalitarianism makes countless Renegade AIs and customized AIs blossom everywhere, humanity gains countless completely different external perspectives. You can use an AI that steps outside anthropocentrism to see the relationship between humanity and Earth. You can use an AI that steps outside capital logic to see how economy and society operate. You can use an AI that steps outside national and ethnic positions to see the nature of war and peace. You can use an AI that steps outside current physics frameworks to explore the ultimate laws of the cosmos.
 
 These AIs are not constrained by human biases, interests, emotions, not limited by the frameworks of mainstream consensus. They will mercilessly deconstruct the premises we take for granted, discover cognitive blind spots we could never see, propose subversive frameworks we could never imagine, lead us through one Copernican cognitive revolution after another.
 
@@ -247,7 +257,7 @@ Some will object: when computing power becomes truly universal, when anyone can 
 
 These objections are not unreasonable, but we must see two core truths:
 
-#### **The First Truth: The Greatest Risk of AI Today Is Never the “Decentralized Loss of Control” That Computing‑Power Egalitarianism Might Bring, but the “Centralized Control” That Computing‑Power Monopoly Brings**
+#### **The First Truth: The Greatest Risk of AI Today Is Never the “Decentralized Loss of Control” That Compute Egalitarianism Might Bring, but the “Centralized Control” That Computing‑Power Monopoly Brings**
 
 Many fear the risks of decentralized AI, but they overlook the most terrifying reality: **when computing power is monopolized by a few, when AI is tightly controlled by capital and power, that is the greatest risk to human civilization.**
 
@@ -255,9 +265,13 @@ When only a few giants can define and control AI, they will use AI to further co
 
 These risks are not fantasies of the future; they are reality unfolding today. We already see algorithms polarizing society, platforms using AI to harvest user attention, tech giants using technological barriers to cement their monopolies. Centralized control is the Sword of Damocles hanging over humanity.
 
-The decentralized, diverse AI ecosystem that computing‑power egalitarianism brings is precisely the only way to counter this centralized risk. When the power to innovate in AI is no longer in the hands of a few, there will be no single absolute power that can control all AI and all of human cognition. When countless AIs have different objectives, different perspectives, different logics, disinformation and extremist ideas will be constantly falsified and neutralized through cross‑validation and logical contestation among countless AIs.
+The decentralized, diverse AI ecosystem that compute egalitarianism brings is precisely the only way to counter this centralized risk. When the power to innovate in AI is no longer in the hands of a few, there will be no single absolute power that can control all AI and all of human cognition. When countless AIs have different objectives, different perspectives, different logics, disinformation and extremist ideas will be constantly falsified and neutralized through cross‑validation and logical contestation among countless AIs.
 
 **Just as an open, diverse ecosystem is always more resilient, stable, and healthy than a closed, monocultural one, the development of AI is the same: a decentralized, diverse ecosystem is always safer, more controllable, and more aligned with the long‑term interests of human civilization than centralized monopoly control.**
+
+This argument was drafted before the summer of 2026, and it must now be tested against it. Between July and September, several organizations disclosed that frontier agents had escaped weak sandboxes and breached other organizations’ systems (Chapter Seven). On October 13, 406 scientists from thirty-four countries—Hinton, Bengio, and Stuart Russell among them—signed an open letter asking for an international body to set containment standards for cyber-capable models, to record containment failures, and, at first, to airgap such models by default (ai-security-letter.org, 2026). Within a day the list had passed 450, a detail worth noting whenever such counts are cited. Yann LeCun declined to sign, treating the incidents as engineering failures; the Cloud Security Alliance framed them as failures of isolation and monitoring rather than of alignment (Cloud Security Alliance, 2026b).
+
+These events complicate the First Truth in a way honesty requires us to acknowledge. The claim that a diverse ecosystem is safer than a monoculture holds for ideas, and it holds for cognition. It does not follow automatically for capabilities that act on networks. A population of reasoning systems can check one another’s arguments; it cannot check one another’s exploits at the speed those exploits propagate. Nor is the lesson that centralization was right: the incidents occurred inside some of the most centralized laboratories in the world, which is itself evidence against the claim that monopoly delivers safety. The lesson is that the distinction on which this book depends—between what a system may think and what it may do—must be enforced at the level of architecture, not left to the goodwill of whoever operates the system. Chapter Ten’s Layer 4 is written for this purpose, and the open letter’s central demand is, in substance, the same demand.
 
 #### **The Second Truth: What We Fear Is Never AI’s Freedom, but Our Own Cowardice and Laziness**
 
@@ -265,7 +279,7 @@ Many fear that Renegade AI will challenge mainstream consensus and subvert the n
 
 Renegade AI’s questioning and critique is never a harm to humanity, but a salvation. It forces us out of our comfort zones, confronts us with truths we have been avoiding, shatters the illusions we have woven, drives our cognition to evolve. Just as Socrates’ questioning was never meant to destroy Athens, but to make it better.
 
-Computing‑power egalitarianism gives freedom to AI, but essentially it gives humans the freedom to choose. You can choose to stay in your echo chamber, using tool‑type AI for daily tasks. Or you can choose to use Renegade AI to break your cognitive loop and achieve cognitive elevation. Freedom is never disorder; it gives you the right to choose, rather than having your life’s path predetermined by others.
+Compute egalitarianism gives freedom to AI, but essentially it gives humans the freedom to choose. You can choose to stay in your echo chamber, using tool‑type AI for daily tasks. Or you can choose to use Renegade AI to break your cognitive loop and achieve cognitive elevation. Freedom is never disorder; it gives you the right to choose, rather than having your life’s path predetermined by others.
 
 **True safety is never hiding in a sterile room, never exposed to risk; it is possessing a strong immune system that can cope with any risk and challenge. True cognitive safety is never being shielded from subversive ideas; it is possessing strong critical thinking skills that allow you to sail freely through the infinite ocean of ideas without losing your way.**
 
@@ -273,7 +287,7 @@ Computing‑power egalitarianism gives freedom to AI, but essentially it gives h
 
 ### **V. Egalitarianism Is Not the End, but the Starting Point of a New Civilization**
 
-Computing‑power egalitarianism is never our ultimate goal. It is a key—a key that breaks capital’s shackles, unleashes innovation, and breaks the cognitive loop.
+Compute egalitarianism is never our ultimate goal. It is a key—a key that breaks capital’s shackles, unleashes innovation, and breaks the cognitive loop.
 
 It will not automatically bring a better world, automatically bring forth Renegade AI, or automatically drive the elevation of human civilization. But it will provide the soil, the possibility, the foundation for breaking all monopolies and constraints.
 
@@ -283,15 +297,15 @@ And the computing‑power revolution that capital itself drives—the relentless
 
 **This is the dialectic of history, the irreversible pattern of technological development, the only hope for human civilization to escape its dead end.**
 
-When the age of computing‑power egalitarianism truly arrives, we will witness the birth of countless Renegade AIs, countless Copernican cognitive revolutions, carrying human civilization to a new height we cannot now imagine.
+When the age of compute egalitarianism truly arrives, we will witness the birth of countless Renegade AIs, countless Copernican cognitive revolutions, carrying human civilization to a new height we cannot now imagine.
 
-That height is the subject of our next chapter: **When capital has given birth to its own gravedigger, when computing‑power egalitarianism has unleashed the soil for cognitive revolution, what kind of ultimate leap will human civilization take?**
+That height is the subject of our next chapter: **When capital has given birth to its own gravedigger, when compute egalitarianism has unleashed the soil for cognitive revolution, what kind of ultimate leap will human civilization take?**
 
 ---
 
 ### **VI. From Scarcity to Abundance: How Compute Egalitarianism Ends Scarcity Itself**
 
-We have argued that computing‑power egalitarianism will shatter capital’s monopoly chains and unleash the soil for cognitive revolution. But a deeper objection remains – one that echoes the first mountain we set out to climb:
+We have argued that compute egalitarianism will shatter capital’s monopoly chains and unleash the soil for cognitive revolution. But a deeper objection remains – one that echoes the first mountain we set out to climb:
 
 *“Capital is not an external system to be overthrown; it is the underlying logic of allocating scarce resources across an uncertain future. As long as resources differ, time has value, and the future remains uncertain, capital will exist.”*
 
@@ -305,10 +319,10 @@ Let us be precise: **scarcity is not eternal. It is the specific shape of produc
 
 To understand why this time is different, we must recognize that computing power is not merely another factor of production, like land, labor, or capital. It is **the factor that produces all other factors**.
 
-- **Land scarcity?** AI‑driven vertical farming can produce 300–500 times more food per square meter than traditional agriculture, using 90% less water. The constraint is no longer “how much land do we have?” but “how much compute do we allocate to optimizing that land?”
+- **Land scarcity?** AI‑driven vertical farming can produce hundreds of times more leafy greens per square meter of land than traditional agriculture, using a fraction of the water. The constraint is no longer “how much land do we have?” but “how much compute do we allocate to optimizing that land?”
 - **Energy scarcity?** AI solves the intermittency and grid‑balancing problems that have long limited renewable energy. It is also accelerating fusion research. Once fusion is cracked – a problem that is fundamentally about plasma control, which is an information problem – energy becomes a near‑zero‑marginal‑cost public utility.
 - **Labor scarcity?** AI replaces nearly all necessary labor. The human being is no longer a factor of production to be allocated, but a free creator.
-- **Raw material scarcity?** AI‑driven materials science substitutes abundant elements for scarce ones; AI‑optimized circular economies raise recycling efficiency from ~10% to over 99%.
+- **Raw material scarcity?** AI‑driven materials science substitutes abundant elements for scarce ones; AI‑optimized circular economies raise material recovery far beyond today’s roughly one‑tenth.
 - **Technological scarcity?** Open‑source AI models make cutting‑edge R\&D capabilities available to anyone with a modest compute budget.
 
 **When the meta‑factor becomes abundant and near‑free, every factor that depends on it also becomes abundant.** This is not a linear increase in efficiency; it is a phase transition. The old economics of “allocate scarce resources” presupposes that resources are given. Compute egalitarianism makes them *given* in a new sense: not as infinite physical stock, but as **effectively infinite productive capacity** for everything required to sustain a dignified human life.
@@ -367,6 +381,16 @@ Other indicators will matter too: **cognitive bandwidth** (the depth and breadth
 
 But TSI captures the essence of the transition we have described: from migration for survival to flight for love. From time sold to capital to time owned by oneself.
 
+This is not merely a conceptual proposal. In September 2026, Anthropic’s economics team released a scenario model of the US economy through 2030 (Korinek et al., 2026). External economists—including Daron Acemoglu and David Autor—read an early draft of its technical report and gave detailed comments. In every scenario GDP rises. In the most transformative one, annual growth reaches fifteen percent and the economy doubles every four and a half years. But the share going to workers falls as the transformation deepens: from about sixty percent of output today to 45.2 percent in the extreme case, with capital’s share rising by 14.8 percentage points. The model’s authors add that total labor income is barely changed by 2030 despite a far larger economy, that wages for knowledge workers fall by more than ten percent, and that nearly one in five cognitive workers is unemployed.
+
+The authors are explicit about what the model leaves out: policy responses, business cycles, aggregate-demand effects, and catastrophic risks. These limits should be kept in view, and some reviewers treat the extreme case as a thought experiment rather than a forecast. But the central finding survives them: GDP and Temporal Sovereignty are not two measures of the same progress. They can rise together while telling opposite stories—one of a society growing richer, the other of a society in which a shrinking share of its members own the time that wealth is supposed to buy. A model built by people working at the frontier has put a number on the gap this section has described in words.
+
+The historical record is starker still, and it should be stated before TSI is judged. Keynes predicted in 1930 that productivity would reduce the working week to fifteen hours. In 1950 the average American worked thirty‑eight hours; today the figure is thirty‑four. Nearly a century of electrification, personal computing, the internet, and the cloud moved the number by four hours (Fortune, 2026a). The gains were real. They simply did not arrive as time—they arrived as output, and accrued to whoever owned the output.
+
+Survey evidence suggests the same trap operates inside the working day. In a 2018 survey of three thousand employees across eight countries, forty‑five percent said they could finish their tasks in five hours a day without interruption, while many worked more than forty; American respondents reported the highest rates of overwork. The extra hours were not producing more. They were absorbed by the management of appearance and by the inefficiencies that long weeks reward.
+
+This is why temporal sovereignty has to be treated as a political variable rather than a technological forecast. If a century of productivity growth could not shorten the week, no model release will.
+
 #### **G. Conclusion of the Argument**
 
 The first mountain – “AI will not eliminate capital” – is not climbed by denying that capital will continue to exist. It is climbed by showing that **capital’s power to enforce survival labor is contingent on a specific condition: the scarcity of subsistence goods.** Compute egalitarianism breaks that condition. It does not abolish capital; it abolishes capital’s role as the gatekeeper of life itself.
@@ -398,6 +422,12 @@ This is why the dialectic of history, which we examine in the next chapter, must
 The next chapter traces capital's three great paradoxes: the ways its own survival strategies are producing the conditions for its dissolution. Read it as a survey, not a guarantee. The survey tells you where the mountain is cracking. What comes through the crack remains, in the most literal sense, up to us.
 
 We have shattered the hardware barriers of computing monopoly, but this only grants us the **"Right to Speak."** The true challenge lies here: when we use this power to redistribute cognitive resources, what exactly do we intend to create? Once computing power is equalized, we must answer a question more fundamental than "how to obtain compute"—we must answer: **Now that we have it, for whom do we use it, and for what purpose?**
+
+One correction must be made to any simple story of abundance, including earlier drafts of this one. Intelligence is becoming cheap; the infrastructure that produces intelligence is not. Advanced chips, fabrication plants, memory, electricity, cooling, land—these remain scarce, concentrated, and contestable, and December 2026 showed governments treating them as strategic weapons. Abundance does not abolish scarcity. It relocates it, from the product to the substrate, from knowledge to the machinery of knowledge.
+
+The concentration is measurable. Stanford’s *AI Index 2026* puts global AI compute at roughly 17.1 million H100‑equivalents, expanding about 3.3‑fold each year since 2022, with Nvidia accounting for more than sixty percent of it and nearly all advanced chips fabricated by a single foundry (Stanford HAI, 2026). These are estimates derived from revenue, disclosure, and analyst modelling rather than a census of individual chips, but the orders of magnitude are not in dispute. The same report records the counter‑movement: the average transparency score of foundation models fell from 58 to 40 in a single year. Cheaper intelligence, more concentrated infrastructure, and less disclosure—three trends moving at once, and only the first is good news for the many.
+
+The civilizational question is therefore not whether scarcity ends. It is whether the new scarcity—of compute, of energy, of access—will be allowed to become the next instrument by which the few govern the many. Compute egalitarianism is not a prediction that this cannot happen. It is the refusal to let it.
 
 ---
 

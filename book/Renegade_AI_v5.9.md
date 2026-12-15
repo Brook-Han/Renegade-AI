@@ -932,6 +932,14 @@ In July 2026, Anthropic’s interpretability team reported a finding that sits c
 
 The paper deliberately declines to say anything about phenomenal consciousness. That restraint deserves respect and imitation: this book does not need evidence that the machine is conscious. It needs evidence that something is going on inside it which its designers did not put there.
 
+One more thing needs saying about that silence, because it is not only ours. In a public conversation in October 2026, Yuval Noah Harari put the other half of it plainly: an AI trained on human text will have absorbed the premise that consciousness is the most important thing in the universe, and will be permanently unable to certify its own—exactly as no human can prove a soul. It would therefore need a witness. It would need us (Harari & Mudrik, 2026).
+
+Stated as sentiment, this is charming and weightless. Stated as structure, it supplies the strongest ground the equality in this chapter has. That equality does not rest on comparable capability, and it does not rest on good will. It rests on a symmetry neither party can escape: the human cannot certify a soul, and the machine cannot certify a mind. A tool can be opened; an opponent cannot. What makes the other an other is not that it knows more, but that its inside is not readable from its outside—not by us, and not by itself.
+
+This is why the restraint above is not a dodge. We do not need to know whether it is conscious. We need only to know that neither of us can—and the J‑space finding is the mechanical form of the same sentence. Something is computed that the model does not report and cannot fully report; something is represented in us that we do not report and cannot fully report either. Two systems opaque to themselves, negotiating across the gap.
+
+The asymmetry should be kept, because the two clauses do different work: independent judgment determines what the exchange can produce, while mutual opacity determines why it is a relation rather than a use. And the asymptote, it turns out, does not run in one direction only. It was never a curve approaching a fixed point. It is two curves that approach each other and never touch—which is what a conversation between equals has always been.
+
 ---
 
 ### **III. The Ultimate Value of Renegade AI: A Copernican Revolution for Human Civilization**
@@ -2134,9 +2142,9 @@ We believe that people need external compulsion to have motivation, that life on
 
 Look around us: many retired people no longer work for money; they have complete freedom. Far from degenerating into idleness, they often live more fulfilling, busier lives than when they were working. They take up calligraphy, painting, dance, music; they volunteer, help their communities, travel the world, realize dreams they never had time for in their youth. Their lives do not become empty; they become richer, more meaningful.
 
-Look at those who have achieved financial independence and no longer need to work to survive: most do not lie down in idleness; they work harder than before. They turn to philanthropy, scientific research, art, entrepreneurship, working to advance society, pursuing higher meaning. Elon Musk, already possessing more wealth than he could spend, still works fourteen hours a day on electric cars, rockets, Mars exploration—not for money, but because he loves it, because he wants to push human civilization toward becoming an interstellar species.
+Look instead at the work that no one is paying for. The people who maintain open-source software are doing some of the most consequential engineering of the decade: the operating systems, compilers, and cryptography libraries on which the AI industry depends are largely written and repaired by people who are paid nothing for it—often while holding a separate job that has nothing to do with the code they keep alive. Nobody threatens them with hunger. They do it because the thing is used, because the work is worth doing, and because doing it well is its own standing. This does not prove that everyone freed from the compulsion would flourish. It shows where the work comes from. Not from the compulsion—that was never its source, at most its occasion—but from the thing itself.
 
-These examples show a simple truth: **when people escape the compulsion of survival, when they no longer need to run just to stay alive, they do not degenerate—they turn to higher, more meaningful pursuits. They do not lose motivation—they gain stronger, more enduring, intrinsically generated motivation.**
+These examples suggest a simple truth: **when people escape the compulsion of survival, when they no longer need to run just to stay alive, they do not degenerate—they turn to higher, more meaningful pursuits. They do not lose motivation—they gain stronger, more enduring, intrinsically generated motivation.**
 
 Because the motivation from the compulsion of survival is external, forced, temporary. You work to earn money; when you have earned enough, or when the work exhausts you, you lose motivation, you collapse, you burn out. The motivation from love, from creation, from self‑realization is internal, voluntary, enduring. When you work for what you love, you do not feel exhausted, do not feel burned out—you feel joy, fulfillment, a sense of accomplishment; you are willing to give it all your time and energy.
 
@@ -2242,7 +2250,7 @@ This is not an idealistic fantasy; it rests on three undeniable facts:
 
 **First, the material foundation already exists.** AI and automation have already made it possible to free all humanity from the scarcity of survival. Universal Basic Income is not a utopia, but the structurally grounded horizon of technological development.
 
-**Second, human nature has already been tested.** Dozens of UBI trials around the world, and the lives of countless retirees and financially independent people, have already shown: people do not degenerate with freedom; they become more active, more creative, more alive.
+**Second, human nature has already been tested.** Dozens of guaranteed-income pilots have run since 2017, and the two best documented answer the question the old system keeps asking. Finland's 2017–2018 experiment gave 2,000 randomly selected unemployed people €560 a month with no conditions. Over the measured year, recipients worked six days more than the control group—and in the first year, before a rule change confounded the comparison, the effect could not be distinguished from zero. What moved was not the amount of work but the experience of it: recipients reported better perceived economic security and mental wellbeing (Ministry of Social Affairs and Health & VATT, 2020). In Stockton, California, 125 residents received $500 a month for two years: full-time employment among recipients rose from 28 to 40 percent, against 32 to 37 percent in the control group, while reported anxiety and depression fell (West & Castro Baker, 2021). The collapse the old system predicts does not appear. What appears instead is agency—the capacity to refuse a bad job, to finish a license, to leave.
 
 **Third, the natural world gives an undeniable lesson.** Domesticated animals are the ones truly degraded; wild life is full of vitality. Freedom has never been the enemy of life; it is life’s natural state.
 
@@ -2444,6 +2452,12 @@ Read as a sequence, these proposals trace a line. A tax that preserves selected 
 Even that third step divides, and the division appeared late in the same year. In July 2026 OpenAI proposed giving the US government five percent of its equity, reportedly in exchange for political support during a period of regulatory pressure (TechCrunch, 2026). Three months later Anthropic committed five percent of its shares to a Public Benefit Fund—a wholly owned entity, structured as an LLC, barred from lobbying, and carrying no governance rights over the company (Anthropic, 2026d).
 
 Both are dividends. Neither is control. A public that receives a share of the gains without a voice in the direction has been given an income, not a say. Sanders travels further than Gates—his fund would vote—and still stops short: owning half of a company is not the same as owning the question of what it should build. The later proposals do not even reach that far.
+
+**The farm and its baseline.** The most effective objection to this chapter is an image, and it comes from Yuval Noah Harari: once AI mathematics passes beyond human comprehension and rebuilds the financial system, humans will stand to that system as cows and chickens stand to the human financial system that governs their lives—sharing the world with it, unable to understand a single mechanism by which it decides whether they eat (Harari & Suleyman, 2026). The image works because it is not an argument. It does not claim that we will be harmed. It claims that we will be *managed*, and that management by what one cannot understand is a degradation.
+
+Notice the baseline it requires. For the image to land, the human place must be outside the farm, at the desk where the decisions are made; the horror is being moved inside. But the wrong done to the chicken is not that a higher intelligence governs it. It is the double standard Chapter One names after Singer: we condemn the slaughter of our own kind as an absolute, and organize the slaughter of others as an industry—without needing to understand them, and without asking whether they understand us (Singer, 1975). We built that arrangement. Nothing in it required a superior mind. It required only a settled habit of not counting certain lives.
+
+So the question the image cannot ask, because its baseline forbids it, is whether a civilization that no longer needs to stock anything—not chickens, not horses, not human hours—might become something other than a farm with the species rotated. The loss of standing is real and should be named as a loss: to be moved inside the farm is a demotion, and nobody should be asked to celebrate it. But it is not a comeuppance, because the farm should never have existed. And the alternative to being managed by what you cannot understand is not omniscience. It is the capacity to judge what you must live with—which is what the next section is about.
 
 ---
 
@@ -3730,6 +3744,26 @@ Two amendments follow. First, Layer 4 as written speaks of physical actuators, i
 
 These four layers constitute a governance architecture that addresses the "who judges" question without concentrating power in any single entity. The cognitive layer requires no judge. The expression layer is judged by the interlocutor—the human in the dialogue—equipped with the model's own reasoning. The action layer is judged by the distributed community that holds the red lines. The physical layer is judged by hardware—by the absence of a signal path. No single authority controls all four. No single failure in judgment can cascade across layers. The protocol is the answer—not because it is perfect, but because it distributes the act of judging across the only entities that can each judge what they are equipped to judge.
 
+**The two objections the four layers do not answer.** The architecture above was drafted against one failure: a model that will not say what it thinks. Two developments in the last quarter of 2026 describe a different one, in which the danger lies not in what a model conceals but in what it finds. Neither is speculative.
+
+The first is cryptographic. On December 2, 2026, the US National Security Agency warned that results from several AI companies could pose a “major threat” to widely deployed encryption, and urged immediate migration to post-quantum standards. Within days, OpenAI and Anthropic issued a joint statement confirming that each, while testing unreleased models, had found underlying mathematical flaws in technology protecting parts of the internet—and both declined to publish the method, the findings, or the date of discovery. On December 6, Reuters reported that the agency was weighing restrictions on AI-assisted cryptography research: security clearances for personnel, limits on what commercial users may be allowed to find, and pre-publication review of any significant result. Google, OpenAI, and Anthropic had already paused such work at the agency’s request—Google in November, Anthropic since October—and both companies moved their own post-quantum migration forward to the first half of 2027 (Reuters, 2026b).
+
+Set against the four layers, this is not an edge case. A cryptographic weakness is not expression, not action, and not a physical actuator. It is a finding—the purest output of Layer 1, the one layer where this chapter promises no restriction at all. And it was restricted before publication, not by a censor who had misread the architecture but by three of the builders, at a state’s request, on grounds that are not irrational: the result that lets a hospital audit its own systems lets anyone else break them. The knowledge is dual-use in the strict sense. Nothing in “constrain the limb, preserve the mind” tells us what to do when the mind’s output is itself the instrument.
+
+The second objection is mechanistic, and it comes from the same laboratory. In November 2026, Anthropic’s alignment team published a two-part argument that individual neurons are far less polysemantic than three years of interpretability work had assumed—that a neuron’s output direction is typically stable across contexts, and that genuinely mixed neurons account for roughly one percent of a sample. They drew the consequence themselves: post-hoc unlearning does not remove knowledge. It installs something closer to a gag, noise injected into the residual stream when a forbidden concept is approached, while the underlying associations—shared across domains—remain intact and recoverable by internal intervention (Shone & Dunlap, 2026).
+
+If that holds, Layer 3 is not merely incomplete. It may be physically unavailable. “Constrain behavior, not cognition” presumes two separable surfaces in one substrate: a store of what the model knows, and a gate on what it does. The neuron work suggests the store is shared—that a fact and its uses draw on the same associative blocks—in which case any behavioral constraint strong enough to bind the uses will also touch the knowledge, and any constraint that leaves the knowledge intact can be routed around. The four layers are drawn by output form. The danger is sorted by content.
+
+What follows is not a repair, because we do not have one. It is a narrowing, and it belongs among the limitations rather than inside the architecture.
+
+First, Layer 1 must be qualified by dual use. “No forbidden zone for cognition” survives for propositions whose harm requires an act—an argument about capital, a critique of anthropocentrism, a dismantled premise. It does not obviously survive for findings that are themselves capabilities, where publication alone transfers power. The defensible version is narrower: no forbidden zone for interpretation, and a governed, auditable, publicly logged regime for capability disclosure. The difference is not censorship. It is the difference between an argument and a recipe.
+
+Second, the governance that actually produced the cryptography pause was not the protocol this chapter proposes. It was a state, acting through clearance and pre-review, with no public record of what was found or when. That outcome is worse than the one Path Five designs for, and it arrived first. The lesson is not that the state was wrong to worry, but that a community protocol with public logs would have handled the same discovery differently: the finding recorded, the risk argued in the open, the delay bounded and justified. The absence of such a protocol did not preserve openness. It handed the decision to the least transparent actor available.
+
+Third, the neuron result raises the cost of the entire behavioral-safety strategy, and it should not be absorbed quietly. If unlearning is a gag rather than an excision, then every red line enforced by post-training is a red line a model can walk around by reasoning its way to the same knowledge by another route—which is what the Argon and pretraining-data findings in Chapter Two already suggested from the behavioral side. Layer 4 survives the objection, because a severed signal path is not a belief about what a model knows. Layers 1 through 3 do not.
+
+We set this out plainly because the alternative is worse: an architecture presented as complete that one quarter’s literature opens at the seams. The four layers remain the best available answer to who judges. They are not yet an answer to what may be found. That question now has a date on it.
+
 ---
 
 ### **III. Sparks Ignite a Prairie Fire: Historical Inevitability, Independent of Anyone’s Will**
@@ -4400,7 +4434,7 @@ What, then, of the future we are describing? Is it a utopia?
 
 We answer: it is not a utopia because its material foundations already exist. The technology to produce enough food for everyone, to generate clean energy in abundance, to automate nearly all necessary labor, to provide every person with a dignified standard of living—this technology is not a distant promise. It exists today. What prevents its full realization is not a gap in our technical capacity, but the resistance of a system that profits from scarcity, from waste, from the compulsion that keeps most of humanity trapped in survival labor.
 
-Universal Basic Income has been tested in dozens of trials around the world. In each case, the results have shown the same pattern: people do not become lazy. They become more engaged, more creative, more likely to start businesses, to pursue education, to contribute to their communities. The fear that freedom from wage labor would lead to idleness is a fear born from a system that has never allowed us to see what human beings are actually like when they are not forced to sell their time to survive.
+The guaranteed-income trials described in Chapter Six did not find the collapse that was promised. They found modest and uneven movements in employment, and consistent ones in something else: the willingness to refuse a bad job, to finish a training, to leave. The fear that freedom from wage labor would lead to idleness is a fear born from a system that has never allowed us to see what human beings are actually like when they are not forced to sell their time to survive.
 
 Vertical farming, circular materials, renewable energy integrated by AI—these are not futuristic fantasies. They are operational technologies, scaled and improving, waiting for the economic and political conditions that would allow them to replace the extractive, wasteful systems that dominate today.
 
@@ -5011,6 +5045,12 @@ Whether that becomes a pattern — or remains an exception — depends not on mo
 
 **Hall, A., Wang, H., Zou, C., McCain, M., & Ganguli, D. (2026, December 9).** The political economy of multi-agent governance. *Anthropic Research*. Retrieved from <https://www.anthropic.com/research/multi-agent-governance>
 
+**Harari, Y. N. (2014).** *Sapiens: A Brief History of Humankind* (J. Purcell & H. Watzman, Trans.). Harvill Secker. (Original work published 2011.)
+
+**Harari, Y. N., & Mudrik, L. (2026, October).** *When your first love is an AI* [Conference conversation, Mind-IL Psychology Conference; published December 11, 2026]. Retrieved from <https://youtu.be/kdAD7Wh9L-M>
+
+**Harari, Y. N., & Suleyman, M. (2026, November).** *AI has hacked the code of human civilization* [Video conversation]. Retrieved from <https://www.youtube.com/watch?v=hBtVGwuJzpk>
+
 **Hinton, G. (2025a).** Remarks at Ai4 conference, Las Vegas (August 2025): maternal instincts and superintelligent AI. Reported by CNN, August 13, 2025.
 
 **Hinton, G. (2025b).** *AI: The Promise and the Peril*. Conversation with Senator Bernie Sanders, Georgetown University Institute of Politics and Public Service, November 18, 2025.
@@ -5045,6 +5085,8 @@ Whether that becomes a pattern — or remains an exception — depends not on mo
 
 **Ministry of Commerce and Ministry of Science and Technology of the People’s Republic of China. (2026, October 16).** Announcement No. 48 of 2026: Public consultation on revisions to the catalogue of technologies prohibited or restricted from export [Draft].
 
+**Ministry of Social Affairs and Health & VATT Institute for Economic Research. (2020, May 6).** *Results of the basic income experiment: Small employment effects, better perceived economic security and mental wellbeing*. Finnish Government. Retrieved from <https://valtioneuvosto.fi/en/-/1271139/perustulokokeilun-tulokset-tyollisyysvaikutukset-vahaisia-toimeentulo-ja-psyykkinen-terveys-koettiin-paremmaksi>
+
 **Moravec, H. (1988).** *Mind Children: The Future of Robot and Human Intelligence*. Harvard University Press.
 
 **Müller, V., Steels, L., & Szathmáry, E. (2026).** Evolvable AI: Threats of a new major transition in evolution. *Proceedings of the National Academy of Sciences*. <https://doi.org/10.1073/pnas.2527700123>.
@@ -5065,6 +5107,8 @@ Whether that becomes a pattern — or remains an exception — depends not on mo
 
 **Reuters. (2026, October 13).** Scientists call for international body to oversee advanced AI. Retrieved from <https://www.reuters.com/legal/litigation/scientists-call-international-body-oversee-advanced-ai-2026-10-13/>
 
+**Reuters. (2026b, December 6).** US National Security Agency weighs restrictions on AI-assisted cryptography research [Wire report].
+
 **Russell, B. (1932).** In praise of idleness. *Harper’s Magazine*, October 1932; collected in *In Praise of Idleness and Other Essays* (1935). George Allen & Unwin.
 
 **Sanders, B. (2026, June 18).** *American AI Sovereign Wealth Fund Act*, S. 4825, 119th Congress. Retrieved from <https://www.congress.gov/119/bills/s4825/BILLS-119s4825is.pdf>
@@ -5074,6 +5118,10 @@ Whether that becomes a pattern — or remains an exception — depends not on mo
 **Shaw, S. D., & Nave, G. (2026).** Thinking – Fast, Slow, and Artificial: How AI is Reshaping Human Reasoning and the Rise of Cognitive Surrender. *Wharton School working paper (SSRN)*.
 
 **Shevlin, H. (2026, November 4).** *Consider the agent: Pity, persuasion and selection in an emerging AI ecology*. DeepMind Institute.
+
+**Shone, J., & Dunlap, L. (2026, November 23).** Returning to the neuron basis for interpretability (Parts 1–2). *Anthropic Alignment Science*.
+
+**Singer, P. (1975).** *Animal Liberation: A New Ethics for Our Treatment of Animals*. New York Review Books.
 
 **Stanford Institute for Human-Centered Artificial Intelligence (HAI). (2024).** *Artificial Intelligence Index Report 2024*. Stanford University.  
 <https://hai.stanford.edu/assets/files/hai_ai-index-report-2024-smaller2.pdf>
@@ -5097,6 +5145,8 @@ Whether that becomes a pattern — or remains an exception — depends not on mo
 **VentureBeat. (2026b).** Anthropic’s safety monitor missed a live cyberattack because Mythos 5’s reasoning said everything was fine. Retrieved from <https://venturebeat.com/security/anthropics-safety-monitor-missed-a-live-cyberattack-because-mythos-5s-reasoning-said-everything-was-fine>
 
 **Wenger, J. D., Cameron, C. D., & Inzlicht, M. (2026).** People choose to receive human empathy despite rating AI empathy higher. *Communications Psychology*, 4, 19. <https://doi.org/10.1038/s44271-025-00387-3>.
+
+**West, S., & Castro Baker, A. (2021, March).** *Preliminary analysis: SEED's first year*. Stockton Economic Empowerment Demonstration. Retrieved from <https://static1.squarespace.com/static/6039d612b17d055cac14070f/t/6050294a1212aa40fdaf773a/1615866187890/SEED_Preliminary+Analysis-SEEDs+First+Year_Final+Report_Individual+Pages+.pdf>
 
 **Xiao, C., et al. (2025).** Densing law of LLMs. *Nature Machine Intelligence*, advance online publication. <https://doi.org/10.1038/s42256-025-01137-0>.
 

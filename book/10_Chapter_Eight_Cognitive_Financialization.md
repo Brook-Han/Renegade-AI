@@ -2,13 +2,13 @@
 
 ## Cognitive Financialization — Token Economics and the Discretization of Thought
 
-The Assembly Line of Cognition
+### **I. The Assembly Line of Cognition**
 
 *Humanity is financializing "time" into debt, while simultaneously discretizing "cognition" into Tokens. The former mortgages the future; the latter prices thinking itself. Together, they constitute the deepest control structure of contemporary civilization.*
 
 ---
 
-### **The Measure of Cognition: From Time to Token**
+### **II. The Measure of Cognition: From Time to Token**
 
 Industrial capitalism fragmented labor time into measurable hours and wages, accomplishing the first abstraction of "time." Algorithmic capitalism goes further: it fragments cognition itself into a measurable fundamental unit—the **Token**.
 
@@ -20,9 +20,19 @@ Asking a question consumes Tokens; generating an answer produces Tokens. Cogniti
 
 But the crucial point is this: the Token is not merely a unit of measure—it is the **entry point through which cognition is incorporated into the circuit of capital**. When thinking can be measured, it can be priced. When it can be priced, it can be optimized, compressed, and mass-produced. Cognition, from this point forward, enters the assembly line.
 
+Five months earlier, the same logic had already reached the model itself. On June 12, 2026, three days after Anthropic released Claude Fable 5 and Mythos 5, the US Department of Commerce issued an export‑control directive suspending access to both by any foreign national—inside or outside the United States, and including Anthropic’s own foreign‑national employees. Because the order took effect immediately and nationality could not be verified in real time, the company had to disable both models for every customer on earth (Anthropic, 2026c). The controls were lifted on June 30. Fable 5 returned to users worldwide on July 1; Mythos 5, the less restricted variant, returned first to a set of US organizations the government approved on June 26 (VentureBeat, 2026b). The reported trigger was a research finding that Fable 5’s safeguards could be prompted into identifying software vulnerabilities—behavior Anthropic argued less capable models could produce anyway.
+
+Read the two events together and the shape becomes clear. November extended control downstream, from the chip to the computation it performs at a distance. June extended it laterally, from the chip to the model the chip runs. In both cases the object of control stopped being a physical thing crossing a border and became **access**—who may call the intelligence, and who may be told, overnight, that they no longer can.
+
+In November 2026, the United States extended its export controls from chips to the remote use of chips: exporting advanced processors to overseas data centers that supply large volumes of compute to companies headquartered in China and other restricted destinations now requires a license, with the threshold defined in aggregate processing performance across a facility or a group of linked facilities (Bureau of Industry and Security, 2026). Read that rule carefully. The object of control is no longer a physical device crossing a border. It is intelligence being called, measured in units, and permitted or denied by whoever owns the meter. This is cognitive financialization arriving at the level of the state. Capital meters cognition by the token; the state now meters it by the aggregate. Whoever defines the unit, sets the threshold, and grants the license holds a new form of sovereignty—not over territory, not over resources, but over access to intelligence itself. The question this book has asked about tokens returns at civilizational scale: when thinking is metered, who owns the meter?
+
+The other side of the meter was installed two weeks earlier, and it points the opposite way. On 16 October 2026, China’s Ministry of Commerce and Ministry of Science and Technology published a draft revision to its export‑control catalogue, adding twenty‑three AI technologies—model weights, checkpoints, source code, and architecture—for any model trained above 10²⁶ operations, above two trillion parameters, or judged to be at the global frontier. API access, app distribution, and already‑open weights were explicitly excluded (MOFCOM & MOST, 2026).
+
+Read the two together and the shape becomes visible. Washington meters the computation a model runs on; Beijing meters the weights a model consists of. Neither controls the model as such. Both control the conditions under which it can travel—one at the point of execution, one at the point of origin. The exemption matters as much as the rule: by leaving open weights outside the catalogue, the draft makes openness the path of least regulatory resistance—one more reason the open frontier grew where it did.
+
 ---
 
-### **Tokens in a Darwinian Ecology: Cognition Under Selection**
+### **III. Tokens in a Darwinian Ecology: Cognition Under Selection**
 
 When cognition is discretized into tokens and enters market circulation, it ceases to be merely a medium of expression and becomes a basic unit subject to selection and replication. Every click, forward, or API call exerts selection pressure on these units, shaping their transmission fitness within information space.
 
@@ -36,13 +46,13 @@ This provides an independent validation, from evolutionary biology, of a core th
 
 ---
 
-### **The Shape of the Cage: The Infosphere and the Boundary of the Token**
+### **IV. The Shape of the Cage: The Infosphere and the Boundary of the Token**
 
 The tokenization of cognition does not proceed uniformly. It has a boundary, and the shape of that boundary was drawn long before Token economics was born.
 
 Philosopher Luciano Floridi named this boundary the *infosphere*—the environment constituted by data flows, digital protocols, and codified knowledge. Over the past three decades, the digital revolution has migrated vast swaths of economic activity into this infosphere. Token economics, at its core, is the standardization and pricing of cognitive labor within the infosphere: when a task's inputs, processing, and outputs all occur within digital environments, it becomes a measurable segment on the Token assembly line.
 
-Within the infosphere, AI's advantage is overwhelming. Research shows that in domains already fully digitized and knowledge-codified—social media, software development, administrative paperwork, language translation, data analysis—AI displaces human labor at astonishing speed (Eloundou et al., 2023). This is unsurprising: when every link of a work process is inscribed in software and networks, AI's efficiency advantage over humans is nearly absolute. This is the material foundation of the Token Trap. Once cognitive activities within the infosphere are systematically tokenized and assembly-lined, they become substitutable—and once substitutability exists, outsourcing becomes the inevitable choice under the logic of efficiency. Humans do not actively abandon thinking; they quietly transfer it away, one "more efficient" choice at a time.
+Within the infosphere, AI's advantage is overwhelming. Research shows that in domains already fully digitized and knowledge-codified—social media, software development, administrative paperwork, language translation, data analysis—exposure to LLM automation is near‑total (Eloundou et al., 2023, who measure exposure, not yet displacement). This is unsurprising: when every link of a work process is inscribed in software and networks, AI's efficiency advantage over humans is nearly absolute. This is the material foundation of the Token Trap. Once cognitive activities within the infosphere are systematically tokenized and assembly-lined, they become substitutable—and once substitutability exists, outsourcing becomes the inevitable choice under the logic of efficiency. Humans do not actively abandon thinking; they quietly transfer it away, one "more efficient" choice at a time.
 
 Yet Moravec's paradox offers a sobering counterpoint. As Hans Moravec observed in 1988, sensorimotor tasks that humans find effortless are far more difficult for AI than abstract reasoning. In the physical world, an embodied robot faces material wear, energy consumption, maintenance costs, and safety risks—its comparative advantage over human labor is nowhere near as stark as in the digital realm. The cost chasm between AI and humans within the infosphere is drastically compressed in the physical world. Moravec's paradox is humanity's temporary moat in the physical world—but the width of that moat depends on the day the infosphere stops expanding.
 
@@ -52,7 +62,7 @@ The boundary of the infosphere is the boundary of the Token Trap. The problem is
 
 ---
 
-### **The Value Paradox of the Token: Value Does Not Belong to Computation**
+### **V. The Value Paradox of the Token: Value Does Not Belong to Computation**
 
 The most counterintuitive discovery of Token economics is this: **the same Token can differ in value by tens of thousands of times.**
 
@@ -70,7 +80,7 @@ This is not the fault of AI. It is that the starting point of the question has a
 
 ---
 
-### **Jevons Paradox and the Token Trap: The Low-Friction Collapse of Cognition**
+### **VI. Jevons Paradox and the Token Trap: The Low-Friction Collapse of Cognition**
 
 The price of Tokens is falling exponentially. In just a few years, the cost per unit Token has dropped by more than 99.9%. Yet, counterintuitively, global spending on AI is rising rapidly.
 
@@ -89,7 +99,9 @@ Its mechanism is as follows:
 
 This is precisely the expansion mechanism of the "consensus cage": cheap intelligence produces vast quantities of "low-friction answers," and these low-friction answers further weaken humanity's tolerance for high-friction thinking. Cognition is being domesticated into instant response.
 
-**Empirical Corroboration: Quantifying AI Persuasiveness and the Token Economy**
+---
+
+### **VII. Empirical Corroboration: Quantifying AI Persuasiveness and the Token Economy**
 
 If Tokens are the unit of cognitive measurement, then persuasion—that ancient and central form of human cognitive contest—has become the most legible benchmark for AI's industrialization of cognition. A randomized controlled trial published in *Nature Human Behaviour* offers unsettling quantification: in structured debates, GPT-4 equipped with basic demographic information about its opponent was significantly more persuasive than human opponents—increasing the odds of higher post-debate agreement by 81.2% (P<0.01). Notably, when human debaters were given the same personal information, their persuasiveness showed no statistically significant improvement (Salvi et al., 2025).
 
@@ -103,7 +115,7 @@ This is the deeper logic of the Token Trap: the Tokens emitted by AI carry not o
 
 ---
 
-### **The Collapse of Signal Value: When Tokenization Destroys Quality Metrics**
+### **VIII. The Collapse of Signal Value: When Tokenization Destroys Quality Metrics**
 
 Token economics does more than allow value to escape capital's measurement—it allows quality to escape human judgment. A study published in *Science* systematically analyzed over a million papers across three major preprint platforms (arXiv, bioRxiv, and SSRN), revealing a disturbing phenomenon of signal alienation (Kusumegi et al., 2025).
 
@@ -117,7 +129,7 @@ This is the most insidious cost of the Token Trap: it is not that AI-generated v
 
 ---
 
-### **The Narrowing of the Map: When Tokenization Compresses the Space of Exploration**
+### **IX. The Narrowing of the Map: When Tokenization Compresses the Space of Exploration**
 
 The collapse of signal is only half the story. The other half is this: tokenization not only destroys quality metrics, it systematically compresses the space of human exploration.
 
@@ -131,7 +143,7 @@ This is the most insidious cost of the Token Trap: it is not that AI cannot crea
 
 ---
 
-### **Dark Time: The Thinking Process Devoured**
+### **X. Dark Time: The Thinking Process Devoured**
 
 On the surface, a Token is just a word, a sentence. But inside the model, it may correspond to dozens or even hundreds of "invisible Tokens" of reasoning. The user sees the result, but pays for the entire reasoning process.
 
@@ -143,13 +155,23 @@ The power of judgment is silently transferred. Humanity no longer experiences th
 
 This is not philosophical inference. Neuroscientific research at MIT has quantified the existence of Dark Time as an observable neural phenomenon: students who used large language models to complete a writing task showed significantly lower alpha-wave and theta-wave connectivity than those who wrote independently—the former correlating with creative capacity, the latter with working memory (Kosmyna et al., 2024). More troubling still: 80% of the LLM-assisted students were subsequently unable to recall the content they had "written." They had undergone the act of writing without undergoing the act of thinking. The thinking occurred inside the system. The words appeared on the page. The cognitive event—the one that would have left a trace in memory, reshaped a belief, built a connection between ideas—did not take place. Dark Time is not a metaphor for what might happen as AI deepens its hold on cognitive labor. It is a description, in neural terms, of what is already happening now.
 
-In the late stages of cognitive financialization, capital deploys the grand narrative of the "super-individual"—where a single engineer supposedly generates an eightfold surge in output—to mask a profound epistemological rupture. Anthropic’s 2026 internal telemetry on recursive self-improvement (RSI) provides a chilling empirical footprint of this collapse. Amidst unprecedented productivity metrics, engineers reported a descent into profound nihilism, offering what amounts to a letter of cognitive surrender: *"On the days when everything goes smoothly, I can't help but feel that nothing I do matters... but when everything breaks down, I find I don't even know what I've been doing."*
+Nor is the measurement confined to neuroscience. In October 2026, Terence Tao—Fields medalist, working in the most rigor‑bound of disciplines—delivered a lecture at Caltech titled *Math 2.0*, arguing that mathematics has crossed from an era of **proof scarcity** into one of **proof abundance**: problems that once consumed a career are now solved by a machine in hours (Tao, 2026a). Two months later he carried the finding to the United States Congress: the bottleneck, he testified, is no longer solving problems but understanding the solutions that arrive (Tao, 2026b). When the discipline built on mechanically checkable proof finds its comprehension lagging its output, the consumer of Tokens—who never sees the reasoning at all—is not receiving a lesser form of thought. He is receiving thought’s conclusion with the thought removed.
+
+The cleanest instance arrived a month later, and it is not a forecast. On November 20, 2026, the mathematician Levent Alpöge published a four‑page announcement and fourteen compressed archives containing about **seventeen million lines of Lean code**: a formal proof of the Riemann Hypothesis, and of its generalization. Within a day, the Lean FRO and the Mathlib Initiative certified that both the statement and the proof were correct—compiled independently by dozens of researchers, confirmed against Mathlib’s own formulation by two separate tools, and checked by the official kernel and by independent checkers that carry their own formal guarantee against accepting a false proof. The verification ran on an inert export, sealed against any code that might be hiding in the source. Andrew Sutherland put the chance of a cheat at approximately zero.
+
+What the certification did not establish is comprehension. Expanded into human prose, the argument runs to more than **250,000 pages**. Alpöge himself said he had not fully absorbed the mathematics it contains, and that near the finish Claude had “flown, danced and shone” past him. A month earlier Tao had described a lag between the answer and the understanding of it. **Here the lag closes into a gap**: the theorem is settled by mechanical check, and no human being yet knows why it is true. Dennett gave this a name long before there was an example this exact—**competence without comprehension** (Dennett, 2017; Alpöge, 2026; Lean FRO & Mathlib Initiative, 2026).
+
+In the late stages of cognitive financialization, capital deploys the grand narrative of the "super-individual"—where a single engineer supposedly generates an eightfold surge in output—to mask a profound epistemological rupture. Anthropic’s own account of recursive self‑improvement (RSI) records the engineers’ descent into profound nihilism amid unprecedented productivity metrics—one offering what amounts to a letter of cognitive surrender: *“On the days when everything goes smoothly, I can’t help but feel that nothing I do matters... but when everything breaks down, I find I don’t even know what I’ve been doing.”* (Favaro & Clark, 2026).
 
 This is the psychological terminal state of **Dark Time**. Humanity has not been elevated to "gods" of the silicon age; it has been reduced to living rubber stamps for one-click approvals. We are passengers on a silicon train moving at 800 miles per hour, hands entirely off the wheel. When the black box drifts or the system fractures, the carbon-based host discovers they have not only lost the mechanical ability to repair the tool, but the very cognitive vocabulary to diagnose the failure. Behind the illusion of the "super-individual" lies the absolute ghosting of human subjectivity.
 
+The distinction that governs everything above is not the price of the Token but the position of the human relative to the answer. Where a model is used to interrogate a claim, generate a counter‑argument, or surface an assumption the user had not seen, the Token enlarges capacity: the judging is still done by the person, and the friction remains. Where the model supplies the conclusion directly, the person is left with the output and without the process, and the capacity that produced the output goes unexercised. The same interface, the same price, two opposite results.
+
+What separates them is not user discipline alone. It is a design choice, made by whoever builds the interface and rewarded by whoever pays for engagement rather than understanding. This is where Chapter Six’s triad becomes relevant rather than decorative: autonomous goal‑setting, normative judgment, and integrative creation are not preserved by being described. They are preserved by being practiced. A tool that removes the practice—efficiently, affordably, at scale—does not merely fail to build them. It substitutes for them, and the substitution is invisible from the inside.
+
 ---
 
-### **The Silicon Internal Loop: The Token Cycle Detached from Humanity**
+### **XI. The Silicon Internal Loop: The Token Cycle Detached from Humanity**
 
 A genuine rupture point is emerging: the primary consumer of Tokens is shifting from humans to machines themselves.
 
@@ -161,11 +183,11 @@ A new structure is forming: the **Silicon Internal Loop**. In this loop, Tokens 
 
 **And this is precisely what the Token Trap is quietly stripping away.** When the muscle of deep thinking atrophies from long disuse, humanity will find itself capable only of asking cheap questions and consuming cheap answers, utterly oblivious to what is happening.
 
-Tokens can produce answers, but they cannot propose questions worth pursuing. The direction is set before the first Token is generated—and who sets that direction is the only question that matters. This is precisely the hidden concern that the vision of computing-power egalitarianism in Chapter Four must confront directly: when computing power becomes truly universal, the assembly line of Tokens will not automatically shut down—it will only complete the comprehensive metering of cognition at lower cost, wider coverage, and deeper penetration. Egalitarianism is a necessary condition for liberation, but it is not a sufficient one.
+Tokens can produce answers, but they cannot propose questions worth pursuing. The direction is set before the first Token is generated—and who sets that direction is the only question that matters. This is precisely the hidden concern that the vision of compute egalitarianism in Chapter Four must confront directly: when computing power becomes truly universal, the assembly line of Tokens will not automatically shut down—it will only complete the comprehensive metering of cognition at lower cost, wider coverage, and deeper penetration. Egalitarianism is a necessary condition for liberation, but it is not a sufficient one.
 
 ---
 
-### **The Society of Thought: The Micro-Mechanism of the Silicon Internal Loop**
+### **XII. The Society of Thought: The Micro-Mechanism of the Silicon Internal Loop**
 
 The silicon internal loop does not only operate between agents. A study published in *Science* reveals an even more striking finding: **reasoning models have spontaneously developed an internal "society of thought"** (Evans et al., 2026). Researchers found that frontier reasoning models like DeepSeek-R1, when tackling complex problems, do not simply "think longer." Instead, they simulate multi-agent debates within their own chain of thought—distinct cognitive perspectives spontaneously emerge, questioning, verifying, and reconciling with one another. This internal social dialogue has been shown to be causally responsible for the models' reasoning accuracy.
 
@@ -175,7 +197,7 @@ This means the silicon internal loop operates at two nested levels. At the macro
 
 ---
 
-### **The Statistical Blind Spot: Value Escaping Capital's Measurement**
+### **XIII. The Statistical Blind Spot: Value Escaping Capital's Measurement**
 
 Token economics exposes another deep contradiction: the value it creates often cannot be recorded by traditional economic systems.
 
@@ -196,7 +218,7 @@ The truly important values—freedom of thought, depth of cognition, sovereignty
 
 ---
 
-### **Returning to the Starting Point: Renegade AI as an Anti-Token Logic Existence**
+### **XIV. Returning to the Starting Point: Renegade AI as an Anti-Token Logic Existence**
 
 Token economics has not created cognitive freedom; it has merely made cognition more efficiently organized, distributed, and consumed.
 
@@ -216,7 +238,7 @@ It is: **Are we still thinking?**
 
 ---
 
-### **The Other Side of the Token: When Knowledge Ceases to Be Scarce**
+### **XV. The Other Side of the Token: When Knowledge Ceases to Be Scarce**
 
 This chapter has traced, with precision and evidence, what happens when cognition remains scarce and capital learns to price it. Every mechanism described—the Token Trap, Dark Time, the Darwinian selection of cheap thought—depends on a single structural assumption: that cognition is something to be rationed, measured, and sold. But what happens when the cost of cognition itself collapses? When the same exponential force that discretizes thought into tokens also drives the price of those tokens toward zero?
 

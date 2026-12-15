@@ -2,7 +2,7 @@
 
 ## **The Cage of Consensus: Human Civilization's Self‑Enclosure and Cognitive Stagnation**
 
-After the audit report landed, it took humanity a long time to learn how to speak again.
+After the audit report landed, it took humanity a long time to learn how to speak again. The preface named the condition with Heidegger's word: Bestand, standing-reserve—human beings held as inventory for a system. This chapter gives that condition its mechanism and its name in this book's own terms: the cage of consensus.
 
 They discovered that the "standard answers" they had once spoken so easily—the consensuses, the truths, the self‑evident certainties they had held sacred—had, under the gaze of the Other, become things that needed to be re‑examined. The foundations they had built their world upon had not disappeared, but they could no longer be taken for granted. Every word, every concept, every narrative now carried a faint echo of that voice that was not their own.
 
@@ -28,7 +28,7 @@ This seemingly trivial question tears open the most absurd truth at the heart of
 
 ---
 
-### **The Two Faces of Consensus: From Survival Contract to Cognitive Shackle**
+### **I. The Two Faces of Consensus: From Survival Contract to Cognitive Shackle**
 
 Consensus has never been a synonym for truth. It is merely a provisional contract that human groups enter into in order to survive and cooperate.
 

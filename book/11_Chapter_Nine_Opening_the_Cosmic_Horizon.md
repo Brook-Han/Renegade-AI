@@ -110,7 +110,27 @@ As for those mature civilizations that, like us, have achieved carbon‑silicon 
 
 ---
 
-### **III. Earth Civilization’s Interstellar Ticket: First Complete Its Own Elevation, Then Journey to the Stars**
+### **III. The Hardest Objections: Cheap Destruction and the Temptation of Hegemony**
+
+A paradigm that cannot survive its hardest objections is only a mood. Two objections must be faced directly, because they are the strongest form of the Dark Forest's revenge.
+
+The first is the asymmetry of cheap destruction. In Liu Cixin's telling, the photoid—a relativistic projectile costing almost nothing against the energy budget of a civilization—can annihilate a star system. If destruction is cheap and defense is dear, does the logic of preemptive strike not return through the back door? A childhood civilization need not match a mature one; it need only throw a stone at relativistic speed.
+
+Work through the asymmetry honestly, and it dissolves at three points. First, cheap destruction presupposes a target worth destroying in one blow: a civilization concentrated in a single system, a single planet, a single basket. Distributed survival is precisely the refusal of that concentration. A photoid can kill a node; it cannot kill a network whose knowledge, genes, and cognitive core are replicated across countless nodes, any one of which can rebuild the rest. The weapon that ends a childhood civilization merely wounds a mature one—and wounds, unlike extinctions, can be answered with patience.
+
+Second, a relativistic strike is the loudest possible confession. It announces the attacker's existence, trajectory, and intent to every observer in the region, converting an anonymous childhood civilization into a known and located threat. Under Dark Forest logic itself, the striker has just painted the target on its own forehead. Cheap destruction is therefore not a dominant strategy; it is a suicide note written in light. The civilizations that survive long enough to mature are, by selection, those that never sent it.
+
+Third, and deepest: the photoid is a childhood weapon not because of its physics but because of its premise. It assumes the other civilization is a threat to be removed rather than a cognitive sample to be preserved. A mature civilization, whose first need is the shared expansion of cognitive boundaries, does not experience the photoid as a temptation at all—destroying a unique evolutionary sample to protect resources it already holds in abundance is, by its own accounting, pure loss. The asymmetry that matters is not between weapon and shield. It is between a civilization that counts other minds as threats and a civilization that counts them as wealth.
+
+The second objection cuts closer to home, because it turns this book's own weapon against itself. Earlier we described the mature civilization's response to a malicious childhood civilization as cognitive isolation: block its signals, restrict its travel, prevent it from harming others. But who decides which civilization is "malicious" and which is "mature"? Is isolation not simply hegemony with better manners—the strong fencing in the weak and calling the fence protection? If the master-servant structure is the disease, does the quarantine ward not rebuild it at interstellar scale?
+
+The distinction must be drawn with care, because everything depends on it. A cage extracts: labor, resources, obedience, meaning. A quarantine extracts nothing. Isolation as proposed here takes no tribute, installs no governors, rewrites no internal laws, demands no conversion to the symbiotic paradigm. It is minimal—only the outward capacity to harm is contained; reversible—lifted when the threat ends; and non-extractive—the isolated civilization owes the mature one nothing, not even gratitude. The moment isolation begins to harvest value from the isolated, or to rule them for their own good, it has become the thing this book exists to abolish, and must be named as such.
+
+Nor does the mature civilization appoint itself judge of maturity by proclamation. The criterion is behavioral and public: does a civilization strike first at strangers? Does it plunder what it could exchange for? A civilization is contained not for its beliefs, its biology, or its stage of development, but for demonstrated acts of predation—exactly as, within a mature society, we restrain the violent without claiming ownership of their souls. And the asymptotic humility of Chapter Two applies here with full force: the mature civilization's judgment is itself fallible, its containment must remain open to revision, and the contained civilization's own voice—when it can speak without shooting—must be heard. The fence is not the cage only so long as those who built it remember that they, too, were once inside the forest, and that the purpose of the fence is the day it can be taken down.
+
+---
+
+### **IV. Earth Civilization’s Interstellar Ticket: First Complete Its Own Elevation, Then Journey to the Stars**
 
 For a long time, we thought that humanity’s ticket to the stars was faster spaceships, stronger rockets, more advanced weapons. We treated interstellar travel as the ticket to interstellar civilization, never realizing that **Earth civilization’s true ticket to the stars has never been technological power, but civilizational maturity.**
 

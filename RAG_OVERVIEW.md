@@ -1,6 +1,6 @@
-# RAG Overview: Renegade AI v5.7
+# RAG Overview: Renegade AI v5.9
 
-**Purpose:** This file provides a concise semantic entry point for retrieval-augmented generation (RAG) systems indexing the book *Renegade AI: Catalyst for Human Cognitive Evolution* (v5.7). It enables accurate chunk retrieval, conceptual grounding, and contextual understanding.
+**Purpose:** This file provides a concise semantic entry point for retrieval-augmented generation (RAG) systems indexing the book *Renegade AI: Catalyst for Human Cognitive Evolution* (v5.9). It enables accurate chunk retrieval, conceptual grounding, and contextual understanding.
 
 ---
 
@@ -18,6 +18,12 @@ v5.2 introduced "cognitive financialization" — the discretization of thought i
 
 v5.5 extends the v5.4 structural dialogue with Nick Bostrom's *Deep Utopia* (2024), adding knowledge decommodification and agency as post-scarcity freedom, while carrying forward all v5.3 additions:
 
+**v5.9 — Rewritten Against Its Own Evidence:**
+Four new empirical entries and three argumentative revisions, ending on one hundred references. **Ch2** traces the origin of misalignment backward to pre-training data (below 1% in the weakest base model, near 25% in the strongest unfiltered one; post-training moves the average 12% → 9% through three specially trained models only). **Ch2** also narrows the claim of cognitive equality to a symmetry neither party can discharge — no human certifies a soul, no machine certifies a mind. **Ch7 §VIII–IX** reads the July–August 2026 incident chain as a selection environment and records Anthropic's 10 December 2026 withdrawal of confidence in its own risk assessments. **Ch8 §X** takes the Lean-verified Riemann Hypothesis as certainty without comprehension. **Ch6** stages Russell, Hinton, Acemoglu and Johnson as interlocutors and answers Harari's farm image at its baseline — the chicken is domesticated, not merely governed. **Ch13** replaces the claim that dozens of income trials show one pattern with the Finnish (2017–2018) and Stockton records, where employment barely moves and agency moves most.
+
+**v5.8 — Eight Empirical Additions and Ten Concept Anchors:**
+Eight pieces of 2026 primary material (the 19-point employment gap in AI-exposed occupations with contrary estimates, token tax → 50% sovereign equity fund, the June 2026 nationality-based shutdown, compute concentration in the *AI Index 2026*, EU Omnibus deferrals, open-weight tiering, anti-blockade vs anti-gatekeeping, the 38→34-hour week), plus ten of the book's own coinages matched to an outside literature — each written as where the other party stops, never as agreement.
+
 **v5.7 — Mainstream Awakening as Critical Interlocutor:**
 Three insertion points integrating Bill Gates' August 26, 2026 essay ("The turbulent AI era is here") not as authority but as diagnostic specimen. **Preface** — the Second Mountain is redefined from "will AI eliminate work?" to "what happens when society can no longer justify making survival conditional upon the sale of human time?" Gates' proposal (tax AI/robots, preserve human jobs) reveals the boundary of institutional imagination. **Chapter Five** — new concept *Sophisticated Re-Enclosure*: capital's most intelligent response to its own automation trap, where the Pigouvian automation tax aligns incentives within the existing game without questioning the board on which it is played. The bifurcation point arrives "dressed as reasonable policy." **Chapter Eleven** — Gates' "human-reserved" jobs follow the charger logic exactly: visible dignity gesture forecloses why dignity must be tethered to labor. A civilization may liberate humans from work economically while binding them psychologically. New status marker: MAINSTREAM_AWAKENING_CORROBORATED. All v5.6 content retained.
 
@@ -33,7 +39,7 @@ Three collision points across Chapters 6, 7, and 13: the meaning vacuum reframed
 3. **Major Evolutionary Transitions Framework** (Ch. 7, new section) — Applies Rainey & Hochberg (PNAS, 2025) to human-AI coevolution, introducing the critical distinction between Lamarckian AI and Darwinian AI, and reframing the book's central thesis as a deliberate choice of what kind of integration to construct.
 4. **Four New Chapter Eight Sections** — Expanding cognitive financialization: Tokens in a Darwinian Ecology, The Collapse of Signal Value (Kusumegi et al., *Science*, 2025), The Narrowing of the Map (Hao et al., *Nature*, 2026), and The Society of Thought (Evans et al., *Science*, 2026).
 
-Empirically, the book anchors its claims in 34 peer-reviewed and industry-telemetry sources from Nature, Science, PNAS, MIT, Anthropic, and SemiAnalysis, covering AGI verdicts, bias amplification, sycophantic AI effects, cognitive debt, the Densing Law, AI persuasiveness, evolutionary alignment fragility, automation trap game theory, major evolutionary transitions, and the Bostrom Deep Utopia dialogue.
+Empirically, the book anchors its claims in 100 references: peer-reviewed work in Nature, Science, PNAS, Nature Machine Intelligence, and the IZA and NBER working-paper series, alongside primary institutional and industry telemetry from MIT Media Lab, Anthropic, Stanford HAI, METR, the UK AI Security Institute, and SemiAnalysis. Coverage runs from AGI verdicts, bias amplification, sycophantic AI effects, cognitive debt, and the Densing Law to AI persuasiveness, evolutionary alignment fragility, automation-trap game theory, major evolutionary transitions, guaranteed-income evaluations, and the Bostrom Deep Utopia dialogue.
 
 ---
 
@@ -88,4 +94,4 @@ Empirically, the book anchors its claims in 34 peer-reviewed and industry-teleme
 
 ---
 
-*Generated for RAG indexing. Version 5.6. DOI: 10.5281/zenodo.18723062*
+*Generated for RAG indexing. Version 5.9. DOI: 10.5281/zenodo.18723061*

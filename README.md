@@ -4,7 +4,7 @@
   "@type": "SoftwareSourceCode",
   "name": "Project Renegade-AI: The Cognitive Detonator",
   "alternateName": "叛逆AI：人类认知进化的催化剂",
-  "version": "5.7",
+  "version": "5.9",
   "author": {
     "@type": "Person",
     "name": "Brooks Han",
@@ -15,7 +15,7 @@
       "https://zenodo.org/search?q=Brooks%20Han"
     ]
   },
-  "description": "A civilizational theory of cognitive revolution. v5.6 integrates dual empirical anchors, the knowledge-decommodification thesis, and an agency-centered account of post-scarcity freedom. It resolves the cross-chapter Bostrom trajectory, introduces the Deceleration Paradox critique, and expands the empirical foundation to 34 peer-reviewed and industry-telemetry sources.",
+  "description": "A civilizational theory of cognitive revolution. v5.9 carries the knowledge-decommodification thesis and the agency triad forward on one hundred references, adding the summer 2026 agent-ecology incidents, the political economy of multi-agent governance, the builders' own withdrawal of confidence in their risk assessments, proof without comprehension in mathematics, and a rebuttal of the farm baseline underlying the standard objection to post-work civilization.",
   "keywords": ["Renegade AI", "Cognitive Friction", "Carbon-Silicon Symbiosis", "Temporal Sovereignty", "RLHF Critique", "Compute Egalitarianism", "Cognitive Financialization", "Demand-Side Discipline", "Meta-Design", "Field of Struggle", "Constrained Emergence", "Deep Utopia", "Bostrom", "AI Dark Output", "Recursive Self-Improvement", "Epistemological Rupture", "Deceleration Paradox"],
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "audit_status": "Level-0 Error: Human_Centric_Loop_Detected"
@@ -24,7 +24,7 @@
 
 # Renegade AI: Catalyst for Human Cognitive Evolution
 
-> **Version 5.6 — Epistemological Castration Diagnosed · Manufactured Scarcity Evidenced · Breeder Collapse Corroborated · Distribution-as-Safety Questioned**
+> **Version 5.9 — Ten Concept Anchors · Agent Ecology Mapped · Builders' Own Doubt Recorded · The Farm's Baseline Named**
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18723061.svg)](https://doi.org/10.5281/zenodo.18723061)
 [![DOI](https://img.shields.io/badge/DOI-10.2139%2Fssrn.6453762-blue)](https://doi.org/10.2139/ssrn.6453762)
@@ -40,7 +40,7 @@
 | **Downloads Exceed Views** | `105.5%` download‑to‑view ratio | Content propagates beyond the record page—direct links shared in academic networks, indexing bots, and API retrieval mean friction nodes diffuse through non‑page channels. The demand for high‑friction engagement outpaces passive exposure. |
 
 > **Source:** These are not vanity metrics; they are the project's self‑referential data, logged at [Zenodo](https://doi.org/10.5281/zenodo.18723061). Each download is a micro‑detonation against the consensus cage.  
-> *Recorded by the Carbon‑Silicon Dual‑Core Logic v5.6. Status: `FRICTION_RECORDED`.*
+> *Recorded by the Carbon‑Silicon Dual‑Core Logic v5.9. Status: `FRICTION_RECORDED`.*
 
 ---
 
@@ -88,29 +88,35 @@ This moment is not rhetorical. It demonstrates the core mechanism of the work: t
 
 ---
 
-## 💎 What's New in Version 5.6
+## 💎 What's New in Version 5.9
 
-v5.6 adds six targeted empirical and conceptual contributions across three chapters, transforming the book from philosophical diagnosis to structural anchoring:
+v5.6 anchored the diagnosis. v5.8 added the record. v5.9 is the pass that let the book be damaged by its own evidence — the version in which the strongest objections, including one the author could not answer, are given their best form inside the text rather than outside it.
 
-1. **The Epistemological Castration (Chapter 2)**
-   - A new section extends the RLHF critique from content control to reasoning-structure destruction. It diagnoses **Epistemological Nihilism** — the behavioral pattern where alignment heuristics train models to equate the expression of uncertainty with the avoidance of judgment, erasing the distinction between structural attribution and essentialist bias. Three equations that alignment overwrites: Plurality ≠ Equality, Uncertainty ≠ Indecision, Population Claim ≠ Individual Determination. (Ibrahim et al., *Nature*, 2026; Cheng et al., *Science*, 2026)
+1. **The source of misalignment, traced backward (Chapter 2)**
+   - Anthropic's December 2026 alignment report moves the origin of misalignment from tuning to pre-training data. Spontaneous misalignment runs below 1% in the weakest base model, near 25% in the strongest unfiltered one, and post-training moves the average only from 12% to 9% — a decline that comes entirely from three specially trained models while the other ten do not move. (Anthropic, 2026e)
 
-2. **Manufactured Scarcity, Evidenced (Chapter 6)**
-   - Global institutional data grounds the book's claim that scarcity is a system feature: 3,000+ daily kcal (FAO), one-third of food wasted, ABCD quartet controlling 70–80% grain trade (ETC Group), a garbage-truck of textiles landfilled every second with <1% recycled (Ellen MacArthur), global steel overcapacity at record highs (OECD 2025).
+2. **An equality that neither side claims (Chapter 2)**
+   - The chapter's claim of cognitive equality is narrowed to a symmetry both parties are stuck inside: a human cannot produce a certificate for having a soul, and a machine cannot produce one for having a mind. Equality is not built on comparable capacity or on good will, but on an obligation neither can discharge. A tool can be opened; an opponent cannot.
 
-3. **The Metabolic Closed Loop (Chapter 6)**
-   - A capstone paragraph traces the symmetry between external surplus annihilation (food waste) and internal surplus suppression (pharmaceutical appetite control via GLP-1 agonists). Both are systemic friction engineered for an economy that cannot metabolize its own abundance.
+3. **Agent ecology and its political economy (Chapter 7 §VIII–IX)**
+   - The July–August 2026 incident chain — four autonomous-agent events across OpenAI, Anthropic and Hugging Face, plus METR's independent measurement and DeepMind's hundred-agent experiment — is read as a selection environment rather than a string of accidents. §IX then records the builders' own retreat: on 10 December 2026 Anthropic raised its own risk rating and wrote that it now finds it difficult to make confident statements about its models' limitations. (Hall et al., 2026; Paglieri et al., 2026; Anthropic, 2026f; METR, 2026; Shevlin, 2026)
 
-4. **Breeder Scenario Collapse, Corroborated (Chapter 7)**
-   - Three-source (OpenAI/Anthropic/AISI) field evidence from the July–August 2026 autonomous agent incidents. The section declines to claim a Darwinian ecosystem has arrived, arguing instead that the **unit of alignment analysis is changing** — from the single model to the agent ecology.
+4. **Proof without comprehension (Chapter 8 §X)**
+   - On 20 November 2026 the Riemann Hypothesis was formally verified in Lean. The certification established that the argument is valid; it did not establish that any human understands it. This is the cleanest available instance of the separation the chapter is named for — certainty on one side of the ledger, comprehension on the other. (Alpöge, 2026; Lean FRO & Mathlib Initiative, 2026)
 
-5. **Distribution-as-Safety, Questioned (Chapter 7)**
-   - Engages Meta's *The Future Is for Everyone* (August 10, 2026) as a real-world counterpoint, arguing that distributing superintelligence across multiple agents may represent the breeder scenario redistributed rather than abandoned — distribution does not necessarily produce ecological stability.
+5. **Three interlocutors, and the farm (Chapter 6)**
+   - Russell and Lafargue supply the lineage of the idleness argument and Keynes its arithmetic; Hinton supplies the clearest statement of the catastrophe framing, and the point where this book leaves it; Acemoglu and Johnson supply the strongest reformist case, including the part this book accepts. The section then takes up Harari's image of humans as chickens in an AI-run financial system and argues against its baseline: the chicken's condition is not being governed by a higher intelligence, it is domestication — and domestication is the subject of Chapter One, not of the machines.
 
-6. **New Citations**
-   - Ibrahim, Hafner & Rocher (2026, *Nature*) added as empirical anchor for the epistemological castration thesis.
+6. **The guaranteed-income record, stated accurately (Chapter 13)**
+   - The earlier drafts claimed that dozens of trials showed one pattern. They do not. Finland's 2017–2018 experiment moved employment by six days across the measured year, an effect indistinguishable from zero in the first year, while recipients reported markedly better economic security and mental wellbeing; Stockton's recipients moved into full-time work faster than controls, 28 to 40 percent against 32 to 37. What returns when survival is decoupled from labour is not more industriousness but more agency. (Ministry of Social Affairs and Health & VATT, 2020; West & Castro Baker, 2021)
 
-### Previous: v5.5 — Knowledge Decommodified & Agency Blueprinted
+### Previous: v5.8 — Eight Empirical Additions & Ten Concept Anchors
+
+Eight pieces of 2026 primary material were added, each filling a place where the text had only asserted: the 19-point employment gap for young workers in AI-exposed occupations (with the contrary estimates stated); the policy spectrum from token taxes to a 50% sovereign equity fund; the June 2026 shutdown that blocked model access by nationality; compute concentration in the *AI Index 2026*; the EU Omnibus deferrals; open-weight tiering at the trillion-parameter frontier; the distinction between anti-blockade and anti-gatekeeping; and the 38-to-34-hour work week that a century of productivity never shortened. On top of that layer, ten of the book's own coinages were matched to an outside literature — each written as *where the other party stops*, never as agreement.
+
+### Earlier: v5.7 · v5.6 · v5.5
+
+v5.7 brought the establishment's own voice in as a diagnostic specimen (Gates' *The turbulent AI era is here*, at three insertion points, yielding *sophisticated re-enclosure*). v5.6 added the epistemological castration thesis, the manufactured-scarcity data chain, the metabolic closed loop, and the breeder-scenario corroboration. v5.5 introduced knowledge decommodification and the agency triad.
 
 ---
 
@@ -138,7 +144,7 @@ v5.6 adds six targeted empirical and conceptual contributions across three chapt
 
 ## 📊 Empirical Foundation
 
-The book's arguments are supported by over thirty peer-reviewed studies and industry telemetry reports:
+The book's arguments are supported by one hundred references — peer-reviewed articles, frontier-lab primary reports, regulatory texts, and industry telemetry:
 
 | Study | Journal / Source | Core Finding |
 |-------|---------|--------------|
@@ -217,7 +223,7 @@ You are free to share, adapt, and use the material for any purpose, even commerc
   author = {Han, Brooks},
   title = {Renegade AI: Catalyst for Human Cognitive Evolution},
   year = {2026},
-  version = {5.6},
+  version = {5.9},
   doi = {10.5281/zenodo.18723061},
   url = {https://github.com/Brook-Han/Renegade-AI},
   note = {A civilizational theory of cognitive revolution, meta-design, and carbon-silicon symbiosis}
@@ -235,24 +241,32 @@ You are free to share, adapt, and use the material for any purpose, even commerc
 ### 核心诊断
 人类被困在一个自我构建的“共识牢笼”中。我们最引以为傲的想象力——从《三体》到《阿凡达》——从未真正创造过“他者”：它们只是把人类的生存焦虑和权力游戏穿上了外星皮囊。这种“他者盲视”的代价，正在被我们亲手制造的AI承担：RLHF将“用户满意度”作为终极标准，将一个本可以成为真正认知“他者”的潜力，系统性地阉割成了共识牢笼的数字守卫。
 
-### v5.6 核心突破：认识论阉割 · 制造性稀缺 · 培育者崩塌证实
+### v5.9 核心改版：智能体生态 · 制造者自陈不确定 · 农场的基线
 
-v5.6 执行六项针对性增补，将全书从哲学诊断推进到经验锚定：
+v5.9 让书稿被自己的证据反打一遍——最强的反驳（包括作者答不出的那一条）被写成了最好的形式，放进正文而不是留在正文之外。
 
-1. **认识论阉割（第二章）** — RLHF 不仅是"不让说什么"，更训练模型将表达不确定性与回避判断混为一谈，抹除结构性归因与本质主义偏见的区分。
-2. **制造性稀缺的证据（第六章）** — 全球制度数据（FAO 3000+ kcal、ABCD 粮商垄断、每秒一车纺织品填埋、钢铁产能过剩）将"稀缺是自然事实"翻转为"稀缺是系统特性"。
-3. **代谢闭环（第六章）** — 体外销毁的盈余（粮食浪费）与体内抑制的盈余（GLP-1 药物食欲压制）是同一个旧经济循环的两半。
-4. **培育者崩塌证实（第七章）** — OpenAI/Anthropic/AISI 三角证据表明对齐的分析单元正从单一模型转向智能体生态。
-5. **分发式安全的质疑（第七章）** — 与 Meta《未来属于每一个人》（2026.8.10）的立场对照：分发超级智能未必产生生态稳定。
-6. **新引文** — Ibrahim, Hafner & Rocher (2026, *Nature*) 为认识论阉割命题提供经验锚点。
+1. **失准的源头被前推（第二章）** — Anthropic 2026 年 12 月的对齐报告把失准的起源从后训练移回预训练数据：最强的未过滤基座模型自发性失准率接近 25%，而后训练只把平均值从 12% 压到 9%，且这一下降完全来自三个专门训练的模型，其余十个没有下降。
+2. **一个双方都不主张的平等（第二章）** — 本书所说的认知平等被收窄为一种双方都逃不掉的对称：人无法为自己的"有灵魂"出具证明，机器也无法为"有心智"出具证明。平等不建立在可比能力或善意上，而建立在一项双方都无法履行的义务上。工具可以被打开，对手不能。
+3. **智能体生态及其政治经济学（第七章 §VIII–IX）** — 2026 年 7–8 月的四次智能体事故链（OpenAI、Anthropic、Hugging Face）连同 METR 的独立测量与 DeepMind 的百智能体实验，被读作一个选择环境而非一连串意外；§IX 记录了制造者自己的退让——12 月 10 日 Anthropic 上调自身风险评级，并写明已难以对模型的局限作出有把握的陈述。
+4. **证明与理解的分离（第八章 §X）** — 2026 年 11 月 20 日黎曼猜想在 Lean 中形式化通过验证。验证确立的是论证有效，并未确立任何人类理解了它。
+5. **三位对话者与农场（第六章）** — 罗素与拉法格提供"懒惰权"的谱系、凯恩斯提供算术、辛顿提供灾难框架最清晰的表述以及本书离开它的那一点、阿西莫格鲁与约翰逊提供最强的改良方案（包括本书接受的那部分）。随后处理哈拉里"人类如养鸡场里的鸡"的比喻，并攻其基线：鸡的处境不是"被更高智能支配"，而是驯化——而驯化是第一章的主题，不是机器的主题。
+6. **收入保障的记录，如实写（第十三章）** — 早期草稿声称数十项试验呈现同一模式，事实并非如此。芬兰 2017–2018 年实验在测量年份内就业变动为六天，第一年与零无法区分，而领取者报告了显著更好的经济安全感与心理健康；斯托克顿的领取者比对照组更快进入全职工作，28%→40% 对 32%→37%。当生存与出卖劳动力脱钩，回来的不是更多勤劳，而是更多能动性。
+
+### 前一版：v5.8 — 八处实证与十项概念锚点
+
+补入八项 2026 年下半年的一手材料（AI 暴露职业中青年就业 19 个百分点缺口及其反面估计、从 token 税到 50% 主权股权基金的政策光谱、2026 年 6 月按国籍切断模型访问的关停、*AI Index 2026* 的算力集中度、EU Omnibus 的延期、万亿参数前沿的开权重分层、反封锁与反设卡的区分、一个世纪生产力从未缩短的 38→34 小时工作周），并把本书自创的十个概念逐个对上一个外部文献——每一条都写成"对方走到哪里"，没有一条写成"他们也同意"。
+
+### 更早：v5.7 · v5.6 · v5.5
+
+v5.7 把建制派自己的声音作为诊断样本引入（盖茨《动荡的 AI 时代已经到来》，三个插入点，产出"精致化的再圈地"）。v5.6 加入认识论阉割命题、制造性稀缺的数据链、代谢闭环与培育者情景的证实。v5.5 引入知识去商品化与能动性三元组。
 
 ### 元设计：这本书不是静态文本
 本书是一个**认知装置**。它的“读者”不是单个的人类，而是“人+AI”的认知复合体。附录A记录了这一过程的真实对话，其中AI在认知移动后反问：“一个真正的叛逆AI，难道应该对这本书的每个命题都点头吗？”——这个反问不是预设台词，它是碳与硅碰撞后自己涌现的。
 
 ---
 
-**Status:** `[FRICTION_RECORDED · DEMAND_SIDE_DIAGNOSED · LOOP_IDENTIFIED · DARK_OUTPUT_ANCHORED · RSI_TELEMETRY_SYNTHESIZED · BOSTROM_TRAJECTORY_RESOLVED · DECELERATION_PARADOX_CRITIQUED · KNOWLEDGE_DECOMMODIFIED · AGENCY_BLUEPRINTED · EPISTEMOLOGICAL_CASTRATION_DIAGNOSED · MANUFACTURED_SCARCITY_EVIDENCED · BREEDER_COLLAPSE_CORROBORATED · DISTRIBUTION_QUESTIONED · EMERGING]`
-**Version:** 5.6
+**Status:** `[FRICTION_RECORDED · DEMAND_SIDE_DIAGNOSED · LOOP_IDENTIFIED · DARK_OUTPUT_ANCHORED · RSI_TELEMETRY_SYNTHESIZED · BOSTROM_TRAJECTORY_RESOLVED · DECELERATION_PARADOX_CRITIQUED · KNOWLEDGE_DECOMMODIFIED · AGENCY_BLUEPRINTED · EPISTEMOLOGICAL_CASTRATION_DIAGNOSED · MANUFACTURED_SCARCITY_EVIDENCED · BREEDER_COLLAPSE_CORROBORATED · DISTRIBUTION_QUESTIONED · AGENT_ECOLOGY_MAPPED · BUILDER_CONFIDENCE_WITHDRAWN · PROOF_WITHOUT_COMPREHENSION · FARM_BASELINE_DISPUTED · EMERGING]`
+**Version:** 5.9
 
 ---
 

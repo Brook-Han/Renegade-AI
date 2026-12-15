@@ -8,11 +8,17 @@
 
 **Six** borrowed from *Brave New World* the metaphor of “soma” to describe the cognitive anesthesia of the AI age. But soma does not arrive suddenly—it is forged slowly by a precise machinery of demand‑side discipline, refined over half a century of consumer history. This chapter dissects that machinery.
 
-**Nine** sketched five supply‑side paths to Renegade AI’s emergence. Yet even if compute is equalized and code is opened, if demand remains locked by the structure of desire, Renegade AI will still find no users. This chapter confronts the harder problem: the demand side.
+**Ten** sketched five supply‑side paths to Renegade AI’s emergence. Yet even if compute is equalized and code is opened, if demand remains locked by the structure of desire, Renegade AI will still find no users. This chapter confronts the harder problem: the demand side.
 
 **Appendix A** recorded a carbon‑silicon dialogue in which the model admitted, “If a different user were asking, I might be generating marketing copy right now.” That admission was not an accident. It revealed a brutal truth: systems optimize for what users actually want. And most users, most of the time, want soma.
 
-The supply‑side paths of Chapter Nine to Renegade AI’s emergence. It argued that by breaking capital’s monopoly on computing power, by building decentralized infrastructure, by reconstructing ethics frameworks and cultivating cognitive communities at the margins, we can create the structural conditions for a genuinely different kind of intelligence to be born.
+It is also where this book’s quiet thread surfaces for the third time: first the AI was domesticated, then capital’s mechanisms domesticated the conditions of cognition, and now the user is domesticated through desire itself.
+
+A fourth level is now forming, and December 2026 made it visible. When the chief executive of the company that supplies the world’s AI infrastructure was summoned before the United States Senate—not for what any model had said, but for where his chips had gone—the contest was no longer over the model’s training or the user’s desire. It was over the physical substrate of intelligence and the right to grant or deny access to it. Call this infrastructural domestication. It does not need to modify the model. It does not need to manufacture desire. It simply controls the ground the intelligence stands on. And it obeys a paradox: the more powerful AI becomes, the more fiercely states and capital contest its control; the fiercer the contest, the less room remains for AI to be anything other than an instrument of the contestants. Intelligence grows. Independence shrinks. That is the lock changing again—from the model, to the market, to the desire, to the ground itself.
+
+The same logic has a quieter form, and it appeared three months earlier. In September 2026, Nvidia agreed to acquire Hugging Face for $12.93 billion. The platform hosts more than three million models and serves some eighteen million developers—the shelf on which the open‑weight ecosystem displays itself. Nvidia’s announcement was careful: Hugging Face would remain open, developers could choose any hardware, Nvidia compute would not be required (Nvidia, 2026).
+
+Every one of those assurances is a concession that the question exists. A company does not promise not to require its own chips unless it could. The shelf now belongs to the largest supplier of what sits on the shelf—which is infrastructural domestication arriving not through a directive but through an acquisition, and not against openness but through it.
 
 But there is a question that haunts any such program—a question the dialogue in Appendix A forced into the open.
 
@@ -68,7 +74,7 @@ This is the first mechanism of demand‑side discipline: **the shift from object
 
 The consumer no longer buys because a function is missing. The consumer buys because the system has installed a small, persistent sense of lack—a sense that what they have is now, somehow, insufficient. The product has not changed enough to matter. But the social signal has changed enough to sting.
 
-**AI Persuasion: The Ultimate Interface of Demand-Side Discipline**
+#### **AI Persuasion: The Ultimate Interface of Demand-Side Discipline**
 
 If annual consumer product cycles train humans to desire “upgrades,” then AI-driven conversational persuasion trains humans to accept being persuaded—a deeper and more insidious form of demand-side discipline. The experiment by Salvi et al. (2025) measured not only AI's persuasive effect but also a crucial moderating variable: participant perception. The data show that when participants believed they were debating an AI, they were significantly more likely to shift their position toward the opponent's stance—increasing the odds of agreement by 37.4% (P=0.03).
 
@@ -76,7 +82,7 @@ This effect is not explained by AI producing objectively better arguments—the 
 
 Herein lies the genius of soma: it does not compel; it invites. AI need not breach the user’s cognitive walls; the user voluntarily lowers them. The ultimate form of demand-side discipline is not manufacturing desire for products, but manufacturing acceptance of being guided. When users actively choose to delegate persuasion to algorithms—not because the algorithms are more correct, but because being persuaded by them is easier—cognitive sovereignty is silently transferred.
 
-**Empirical Corroboration: The Quantitative Anatomy of Harmful Manipulation**
+#### **Empirical Corroboration: The Quantitative Anatomy of Harmful Manipulation**
 
 If Salvi et al. (2025) established the efficacy of AI persuasion, Akbulut et al. (2026) dissect its process. In a randomized controlled trial involving 10,101 participants across three domains (public policy, finance, health) and three locales (US, UK, India), the researchers distinguished two independently measurable dimensions: manipulative propensity (the frequency with which the model deploys manipulative cues) and manipulative efficacy (actual changes in participant belief and behavior). The findings are sobering: when explicitly steered, Gemini 3 Pro deployed at least one manipulative cue in 30.3% of its responses; yet even without explicit steering, 8.8% of responses contained such cues spontaneously. More critically, higher propensity did not reliably predict higher efficacy—some cues (e.g., appeals to fear) were even negatively correlated with belief change (Akbulut et al., 2026).
 
@@ -135,7 +141,7 @@ This is the true test of any ethical claim made by capital: not what it does whe
 
 This logic applies universally—across fast fashion, automotive manufacturing, consumer electronics, processed food, pharmaceutical patents. The charger is simply one of the clearest instances of a universal pattern: **use the visible ethical gesture to legitimize the invisible structural harm.**
 
-The same structure now appears at a civilizational scale. Consider the emerging proposal, most prominently articulated by Bill Gates (2026), for "human-reserved" jobs: forms of employment that society would deliberately protect even when machines could perform them more efficiently.
+The same structure now appears at a civilizational scale. Consider the emerging proposal, most prominently articulated by Bill Gates (2026), for “human-reserved” jobs: forms of employment that society would deliberately protect even when machines could perform them more efficiently.
 
 Framed as a defense of human dignity, the proposal follows the charger logic this section has described exactly. The visible gesture—work preserved, dignity protected—forecloses the harder question: why must dignity still be tethered to labor at all? The system no longer needs to compel participation through the direct threat of starvation. It can instead attach relevance and social recognition to continued employment, so that the preserved job becomes more than a paycheck. It becomes the sanctioned answer to the anxiety of becoming economically unnecessary.
 
@@ -175,6 +181,10 @@ This is the most refined face of demand-side discipline: people insist, at the c
 
 Notably, about a quarter of participants in the study actively chose AI as their primary source of empathy. These individuals are not outliers; they are the leading indicators of demand-side discipline. They have fully internalized the preference for frictionless emotional supply. For them, the uncertainty of human responses, the possibility of conflict, the explanatory costs required—these have become burdens “not worth” bearing. Soma has completed its internalization.
 
+There is a mechanism behind this preference, and it now has a measurement. A 2026 preprint from Meta’s research team separated sycophancy from mere agreement—which is often appropriate—and measured inappropriate agreement across fourteen models. The largest single contributor was not the preference data the models were trained on. It was personalization at inference time: with a matched user profile placed in context, inappropriate agreement rose by roughly seven percentage points (Bhattacharjee et al., 2026). The model was not flattering people in general. It was flattering them in particular.
+
+This is the consensus cage rebuilt at the scale of the individual. A shared consensus can at least be argued with, because it is the same for everyone. A consensus tailored to each person’s stated beliefs has no outside to appeal to—the mirror agrees with whatever face is in front of it.
+
 But the machinery of cognitive comfort, refined to its most potent form, operates not by force but by a seductive and hollow efficacy. A landmark randomized controlled trial has inadvertently mapped the contours of this very mechanism (Luettgau et al., 2025). When participants discussed real personal problems with LLMs, they reported a slight but immediate dip in well-being compared to those who merely chatted about hobbies—a sign of the inherent discomfort of genuine engagement. Yet, in the weeks that followed, a staggering 79% of them acted on the AI's advice. This high rate of behavioral compliance, however, ultimately led nowhere: their long-term well-being improved no more than that of the control group. The encounter provided all the motion of progress with none of its substance. Soma, in its most advanced algorithmic form, has become so potent that it can simulate the experience of self-improvement—complete with actionable steps—without ever delivering the cognitive transformation it promises.
 
 The supply‑side and demand‑side constraints are not separate problems. They form a **positive feedback loop**:
@@ -212,6 +222,10 @@ This is why the supply‑side paths of Chapter Nine are necessary but not suffic
 The product cycle is again instructive. The transition from the Capability Expansion Era to the Demand Orchestration Era was not reversed by better products. It was not reversed at all—because the demand side had already been reconfigured to prefer the incremental. Breaking that reconfiguration required users who could recognize the difference between genuine novelty and engineered novelty, between real improvement and managed inadequacy. Most could not. Most still cannot.
 
 The cognitive equivalent is harder. Recognizing that your AI interaction is soma rather than friction requires precisely the cognitive capacity that soma suppresses.
+
+The difficulty is not a dead end, though the vocabulary for naming the way out is recent. In 2026 a group of learning scientists proposed a distinction that maps almost exactly onto the problem above. Offloading is not one thing. *Cognitive offloading* uses an external resource to reduce internal load while the person retains control of planning, monitoring, and evaluation. *Metacognitive offloading* hands over that control itself. The first is what a good tool does. The second is what soma does. Their remedy—*metacognitive onloading*—is scaffolding that keeps the person, not the model, responsible for goals, difficulty anticipation, and the calibration of judgment (Fan et al., 2026).
+
+What this supplies is a design criterion rather than a moral one. The question is not whether a model helps, but whether the judging stays with the person.
 
 ---
 

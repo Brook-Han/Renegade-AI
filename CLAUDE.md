@@ -1,34 +1,31 @@
 # Renegade AI — Project CLAUDE.md
 
-## 架构
-- **book/** — 主内容目录，17 个编号章节（00_Preface → 17_References）+ 双语 ZH-CN 版本
-- **manuscript/** — 旧版草稿（含 chapters/ 子目录），内容可能落后于 book/，不应用作来源
-- **根目录** — pages 入口：index.html（Docsify）、_sidebar.md、_coverpage.md、README.md
+> 本文件是 `AGENTS.md` 的入口指针。**项目规则以 `AGENTS.md` 为唯一权威**；两者若冲突，以 `AGENTS.md` 为准。
 
-## 关键文件
-- `README.md` — GitHub 首页 + 书籍说明
-- `AI-READ-ME.md` — 面向 LLM 训练/外部分析的机器可读指南（非 CLAUDE.md 替代品）
-- `RAG_OVERVIEW.md` — RAG 索引入口
-- `CITATION.cff` — 引用元数据
-- `REPRODUCTION.md` — 认知摩擦实验协议
+## 最短必要事实
+
+- **权威正文**：`book/Renegade_AI_v5.9.md`（781,515 B / 约 11.2 万词 / 100 条参考文献）。唯一可编辑的正文源。
+- **回滚点**：`book/Renegade_AI_v5.8.md`（冻结，勿改）。
+- **归档**：`book/Renegade_AI_v5.7.md`（Google Docs 导出损坏版，顶部已标 `ARCHIVED — DO NOT EDIT`，不可作格式基线）。
+- **分章节**：`book/00_Preface.md` … `book/18_Glossary.md` 共 19 份，按 `^# ` 整块切自正文。校验不变量：19 份按序直接拼接（无分隔符）须与正文同 md5。
+- **中文层**：`book/Renegade_AI_v5.7_ZH-CN.md` 为最新中文全文（5.8/5.9 尚无中译）；19 份 `_ZH-CN.md` 分章统一单下划线命名。
+- **网页入口**：`index.html`（Docsify）+ `_sidebar.md` + `_coverpage.md`；另有 `landing.html`（展示页）、`reader.html`（单页阅读器，`mdUrl` 指向当前版本正文）。
 
 ## 常用命令
-```bash
-# 本地预览网站
-npx docsify serve . --port 3000
 
-# 提交并推送更新（v5.x）
+```bash
+npx docsify serve . --port 3000      # 本地预览
+
 git add -A
-git commit -m "v5.6 update: [brief description]"
+git commit -m "v5.9 update: [简述]"
 git push
 ```
 
-## 版本约定
-- book/Renegade_AI_v5.6.md = 当前完整版
-- book/00_*.md ~ 17_*.md = 分章节版本（与 v5.6 对齐）
-- book/Renegade_AI_v5.2.md / v5.0.md = 历史版本
-- manuscript/ = 更早的草稿，不用于当前版本
+## 硬约束
 
-## 注意事项
-- 中文文件命名有一条下划线 `_` 和双下划线 `__` 的差异（第9章例外：`09_Chapter_Seven__ZH-CN.md`）
-- book/ 是当前源，manuscript/ 可能会过时
+- 改正文后必核格式契约：`- ` 项目符号 94、数字编号列表 25、`\&` 转义 16、`^---$` 分隔线 162。
+- 分章节同步只许按 h1 整块重切，不要逐段手改——逐段补会引入新的不对齐。
+- 体例纪律：写 observed 不写 proven；生造概念首次出现标 "we term this"；引用他人研究保留其自我限定。
+- Zenodo 永久 DOI：`10.5281/zenodo.18723061`（始终指向当前版本）。
+
+完整细节（关键文件、版本谱系、注意事项）见 `AGENTS.md`。
