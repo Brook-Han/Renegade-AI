@@ -23,11 +23,16 @@ git commit -m "v5.9 update: [brief description]"
 git push
 ```
 
+## 发布事实（先读这一条）
+- **公开基线是 v5.6。** Zenodo 上最后一个存款版本是 v5.6；GitHub 上所有对外页面（README、CITATION.cff、landing、reader、PROFILE 等）在 v5.9 发布前也都标 5.6。
+- **中间没有发布过版本。** 5.7、5.7.1、5.8 都是留在本仓库、从未存入 Zenodo 的工作稿，其内容全部并入 v5.9。
+- 因此：任何对外的「改了什么 / 新增了什么」都必须以 **v5.6 为基线**去比对，不要以 5.7 或 5.8 为基线——读者手上没有那两个文本。
+
 ## 版本约定
 - book/Renegade_AI_v5.9.md = 当前完整版（**权威源**，781 KB / 约 11.2 万词 / 100 条参考文献）
-- book/Renegade_AI_v5.8.md = 上一版快照，保留作回滚点，勿改
+- book/Renegade_AI_v5.8.md = 仓库内草稿快照（**未在 Zenodo 发布**），保留作回滚点，勿改
 - book/00_*.md ~ 18_*.md = 分章节版本，已于 2026-12-15 从 v5.9 按 h1 边界整块重切，与主文逐字节一致
-- book/Renegade_AI_v5.7.md = 已归档（`ARCHIVED — DO NOT EDIT`）。该文件为 Google Docs 导出损坏版：94 处项目符号被压平、25 处编号列表丢失、约 130 处反斜杠转义注入、约 101 处标题层级倒置，**不可作为编辑或格式基线**
+- book/Renegade_AI_v5.7.md = 已归档草稿（**未在 Zenodo 发布**，`ARCHIVED — DO NOT EDIT`）。该文件为 Google Docs 导出损坏版：94 处项目符号被压平、25 处编号列表丢失、约 130 处反斜杠转义注入、约 101 处标题层级倒置，**不可作为编辑或格式基线**
 - book/Renegade_AI_v5.7.1.md / v5.6.md / v5.5.md / v5.4.md / v5.3.md / v5.2.md / v5.0.md = 历史版本（v5.6 是格式基线：四项目录计数以此为准）
 - 中文：`Renegade_AI_v5.7_ZH-CN.md` 为最新中文全文；v5.8、v5.9 尚无中文版
 
@@ -36,5 +41,5 @@ git push
 - 主文件是唯一权威源。分章节同步必须按 `^# `（h1）边界**整块重切**，不要逐段手改——逐段补会引入新的不对齐
 - 分章校验不变量：19 份文件按 00→18 顺序直接拼接（无分隔符）必须与主文逐字节相同。拼接后与主文同 md5 即视为同步完成
 - 格式契约（改动主文后必核）：`- ` 项目符号 94、`1.` 编号列表 25、`\&` 转义 16、`^---$` 分隔线 162
-- 元数据版本号尚未统一，仍散见 5.6/5.7（README.md、CITATION.cff、_sidebar.md、_coverpage.md、index.html、PROFILE_README.md）——**不要以这些文件里的版本号为准**
+- 元数据版本号已于 2026-12-15 统一到 5.9（README / CITATION.cff / _sidebar / _coverpage / index.html / landing.html / reader.html / PROFILE_README / REPRODUCTION / AI-READ-ME / RAG_OVERVIEW / AGENTS / CLAUDE）。若日后发现某处仍写 5.6/5.7，属遗漏，不是口径
 - 体例纪律：写 observed 不写 proven；生造概念首次出现必须标 "we term this"；引用他人研究时保留其自我限定

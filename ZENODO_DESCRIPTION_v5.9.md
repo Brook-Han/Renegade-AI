@@ -4,19 +4,21 @@
 
 The civilizational diagnosis runs in three movements. The first (Chapters 1–3) traces how consensus, originally a survival contract, mutates into a prison; how capital, having financed the cognitive revolution, becomes its gatekeeper; and how compute egalitarianism is the material condition of any exit. The second (Chapters 4–6) argues that AI ends the compulsion of survival and that what returns when survival is decoupled from the sale of human time is not idleness but agency. The third (Chapters 7–13) sets out the carbon–silicon dual-core paradigm, the demand-side discipline that any such paradigm requires, and a manifesto that refuses utopian closure.
 
-**Version 5.9 is the version that lets the book be damaged by its own evidence.** Where v5.6 anchored the diagnosis in data and v5.8 supplied the record, v5.9 gives the strongest objections—including one the author cannot answer—their best form inside the text rather than outside it. It rests on one hundred references, roughly two and a half times the number in v5.6.
+**Version 5.9 is the version that lets the book be damaged by its own evidence.** Where v5.6 anchored the diagnosis in data, v5.9 gives the strongest objections—including one the author cannot answer—their best form inside the text rather than outside it. It rests on one hundred references, roughly two and a half times the number in v5.6.
 
 ---
 
 ## What Changed from v5.6 to v5.9
 
-Three increments separate v5.6 from the present text. None of them restructures the macro-architecture; each fills a place where the book had previously only asserted.
+**v5.6 is the baseline.** It is the version deposited before this one, and no version was deposited in between: 5.7, 5.7.1 and 5.8 were working drafts that stayed in the repository and never reached Zenodo. Their content ships inside v5.9, and every claim below is stated against v5.6 — the text a reader could actually download until now.
 
-### v5.7 — The Establishment as Interlocutor
+Against that baseline the book gains roughly 13,000 words, its reference list grows from 41 entries to 100, and its glossary from 13 terms to 16. None of it restructures the macro-architecture; each addition fills a place where the text had previously only asserted.
+
+### Draft layer: the establishment as interlocutor
 
 Bill Gates' August 2026 essay is integrated at three points not as an authority but as a diagnostic specimen. The Second Mountain is redefined from "will AI eliminate work?" to "what happens when a society can no longer justify making survival conditional on the sale of human time?" Chapter Five gains the concept of **sophisticated re-enclosure**: capital's most intelligent response to its own automation trap, in which well-intentioned policy—a Pigouvian automation tax, human-reserved jobs—stabilizes the wage-labor system without questioning its premise. Chapter Eleven shows the "human-reserved job" proposal following the charger logic exactly: a visible dignity gesture that forecloses the harder question of why dignity must be tethered to labor at all.
 
-### v5.8 — Eight Empirical Additions and Ten Concept Anchors
+### Draft layer: eight empirical additions and ten concept anchors
 
 Eight pieces of 2026 primary material were added, each converting an assertion into a contestable proposition:
 
@@ -31,7 +33,7 @@ Eight pieces of 2026 primary material were added, each converting an assertion i
 
 On top of that layer, ten of the book's own coinages were matched to an outside literature. The design rule was strict and is stated in the text: no anchor is presented as the other author agreeing. Each is written as *where the other party stops*.
 
-### v5.9 — Four New Entries, Three Revisions, One Correction
+### v5.9 proper: four new entries, three revisions, one correction
 
 **New empirical entries.** (i) Anthropic's December 2026 alignment report moves the origin of misalignment backward from post-training to pre-training data: spontaneous misalignment runs below 1% in the weakest base model and near 25% in the strongest unfiltered one; post-training moves the average only from 12% to 9%, entirely through three specially trained models, while the other ten do not move. (ii) The July–August 2026 multi-agent incidents are read through the political economy of agent governance. (iii) A new §IX in Chapter Seven records the builders' own retreat: on 10 December 2026 Anthropic raised its risk rating and wrote that it now finds it difficult to make confident statements about its models' limitations. (iv) Chapter Eight §X takes the Lean-verified Riemann Hypothesis (20 November 2026) as the cleanest available instance of certainty without comprehension.
 
@@ -107,11 +109,11 @@ This work emerged from sustained cognitive friction between a human author and m
 *   **v5.4:** Dual empirical anchors (SemiAnalysis 2026; Anthropic Institute 2026); the Bostrom dialectic resolved across chapters.
 *   **v5.5:** Editorial friction pass; the Agency Triad; knowledge decommodification.
 *   **v5.6:** Epistemological castration; manufactured scarcity evidenced; metabolic closed loop; breeder-scenario corroboration; distribution-as-safety questioned.
-*   **v5.7:** Gates as interlocutor; sophisticated re-enclosure. *Subsequently archived: corruption introduced by a document-export round-trip made this file unusable as an editing baseline; its content was rebuilt on the v5.6 format baseline.*
-*   **v5.8:** Eight empirical additions; ten concept anchors. Frozen as a snapshot.
-*   **v5.9 (Current):** Four new empirical entries, three revisions, one correction; one hundred references. The chapter-split files are re-cut from this text and concatenate to it byte for byte.
+*   **v5.7:** *Draft, never deposited.* Gates as interlocutor; sophisticated re-enclosure. Subsequently archived: corruption introduced by a document-export round-trip made this file unusable as an editing baseline; its content was rebuilt on the v5.6 format baseline.
+*   **v5.8:** *Draft, never deposited.* Eight empirical additions; ten concept anchors. Retained in the repository as a snapshot.
+*   **v5.9 (Current — the first deposit since v5.6):** Four new empirical entries, three revisions, one correction; one hundred references. The chapter-split files are re-cut from this text and concatenate to it byte for byte.
 
-**Supersedes:** Han, B. (2026). *Renegade AI*, v5.8. Zenodo.
+**Supersedes:** Han, B. (2026). *Renegade AI*, v5.6. Zenodo.
 
 ---
 

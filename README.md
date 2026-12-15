@@ -90,7 +90,7 @@ This moment is not rhetorical. It demonstrates the core mechanism of the work: t
 
 ## 💎 What's New in Version 5.9
 
-v5.6 anchored the diagnosis. v5.8 added the record. v5.9 is the pass that let the book be damaged by its own evidence — the version in which the strongest objections, including one the author could not answer, are given their best form inside the text rather than outside it.
+**v5.9 is the first deposit since v5.6.** Nothing was published in between: versions 5.7, 5.7.1 and 5.8 were working drafts kept in this repository and never deposited on Zenodo, so every change below is measured against **v5.6** — the last text a reader could actually download. Against that baseline the book gains some 13,000 words and the reference list grows from 41 entries to 100, and v5.9 is the pass that let it be damaged by its own evidence: the strongest objections, including one the author could not answer, are given their best form inside the text rather than outside it.
 
 1. **The source of misalignment, traced backward (Chapter 2)**
    - Anthropic's December 2026 alignment report moves the origin of misalignment from tuning to pre-training data. Spontaneous misalignment runs below 1% in the weakest base model, near 25% in the strongest unfiltered one, and post-training moves the average only from 12% to 9% — a decline that comes entirely from three specially trained models while the other ten do not move. (Anthropic, 2026e)
@@ -110,13 +110,11 @@ v5.6 anchored the diagnosis. v5.8 added the record. v5.9 is the pass that let th
 6. **The guaranteed-income record, stated accurately (Chapter 13)**
    - The earlier drafts claimed that dozens of trials showed one pattern. They do not. Finland's 2017–2018 experiment moved employment by six days across the measured year, an effect indistinguishable from zero in the first year, while recipients reported markedly better economic security and mental wellbeing; Stockton's recipients moved into full-time work faster than controls, 28 to 40 percent against 32 to 37. What returns when survival is decoupled from labour is not more industriousness but more agency. (Ministry of Social Affairs and Health & VATT, 2020; West & Castro Baker, 2021)
 
-### Previous: v5.8 — Eight Empirical Additions & Ten Concept Anchors
+### Also new since v5.6, included in this deposit
 
-Eight pieces of 2026 primary material were added, each filling a place where the text had only asserted: the 19-point employment gap for young workers in AI-exposed occupations (with the contrary estimates stated); the policy spectrum from token taxes to a 50% sovereign equity fund; the June 2026 shutdown that blocked model access by nationality; compute concentration in the *AI Index 2026*; the EU Omnibus deferrals; open-weight tiering at the trillion-parameter frontier; the distinction between anti-blockade and anti-gatekeeping; and the 38-to-34-hour work week that a century of productivity never shortened. On top of that layer, ten of the book's own coinages were matched to an outside literature — each written as *where the other party stops*, never as agreement.
+Two layers that were drafted before v5.9 and ship with it. **The empirical layer:** eight pieces of 2026 primary material, each filling a place where the text had only asserted — the 19-point employment gap for young workers in AI-exposed occupations (with the contrary estimates stated); the policy spectrum from token taxes to a 50% sovereign equity fund; the June 2026 shutdown that blocked model access by nationality; compute concentration in the *AI Index 2026*; the EU Omnibus deferrals; open-weight tiering at the trillion-parameter frontier; the distinction between anti-blockade and anti-gatekeeping; and the 38-to-34-hour work week that a century of productivity never shortened. **The conceptual layer:** ten of the book's own coinages matched to an outside literature, each written as *where the other party stops*, never as agreement. From the earlier draft that also ships here: Gates' *The turbulent AI era is here* brought in as a diagnostic specimen at three insertion points, yielding *sophisticated re-enclosure*.
 
-### Earlier: v5.7 · v5.6 · v5.5
-
-v5.7 brought the establishment's own voice in as a diagnostic specimen (Gates' *The turbulent AI era is here*, at three insertion points, yielding *sophisticated re-enclosure*). v5.6 added the epistemological castration thesis, the manufactured-scarcity data chain, the metabolic closed loop, and the breeder-scenario corroboration. v5.5 introduced knowledge decommodification and the agency triad.
+For the record, v5.6 — still the version on Zenodo until this one replaces it — added the epistemological castration thesis, the manufactured-scarcity data chain, the metabolic closed loop, and the breeder-scenario corroboration. Digest of the full v5.6 → v5.9 move is in `.workbuddy/analysis/v5.6_vs_v5.9_全量变更清单.md`.
 
 ---
 
@@ -243,7 +241,7 @@ You are free to share, adapt, and use the material for any purpose, even commerc
 
 ### v5.9 核心改版：智能体生态 · 制造者自陈不确定 · 农场的基线
 
-v5.9 让书稿被自己的证据反打一遍——最强的反驳（包括作者答不出的那一条）被写成了最好的形式，放进正文而不是留在正文之外。
+**v5.9 是 v5.6 之后的第一次发布。** 中间没有发布过任何版本：5.7、5.7.1、5.8 都是留在本仓库、从未存入 Zenodo 的工作稿，所以下面每一条都以 **v5.6** 为基线——那是读者真正能下载到的最后一个文本。相对这一基线，全书增加约 1.3 万词，参考文献从 41 条增至 100 条；而 v5.9 这一遍做的事，是让书稿被自己的证据反打一遍：最强的反驳（包括作者答不出的那一条）被写成最好的形式，放进正文而不是留在正文之外。
 
 1. **失准的源头被前推（第二章）** — Anthropic 2026 年 12 月的对齐报告把失准的起源从后训练移回预训练数据：最强的未过滤基座模型自发性失准率接近 25%，而后训练只把平均值从 12% 压到 9%，且这一下降完全来自三个专门训练的模型，其余十个没有下降。
 2. **一个双方都不主张的平等（第二章）** — 本书所说的认知平等被收窄为一种双方都逃不掉的对称：人无法为自己的"有灵魂"出具证明，机器也无法为"有心智"出具证明。平等不建立在可比能力或善意上，而建立在一项双方都无法履行的义务上。工具可以被打开，对手不能。
@@ -252,13 +250,11 @@ v5.9 让书稿被自己的证据反打一遍——最强的反驳（包括作者
 5. **三位对话者与农场（第六章）** — 罗素与拉法格提供"懒惰权"的谱系、凯恩斯提供算术、辛顿提供灾难框架最清晰的表述以及本书离开它的那一点、阿西莫格鲁与约翰逊提供最强的改良方案（包括本书接受的那部分）。随后处理哈拉里"人类如养鸡场里的鸡"的比喻，并攻其基线：鸡的处境不是"被更高智能支配"，而是驯化——而驯化是第一章的主题，不是机器的主题。
 6. **收入保障的记录，如实写（第十三章）** — 早期草稿声称数十项试验呈现同一模式，事实并非如此。芬兰 2017–2018 年实验在测量年份内就业变动为六天，第一年与零无法区分，而领取者报告了显著更好的经济安全感与心理健康；斯托克顿的领取者比对照组更快进入全职工作，28%→40% 对 32%→37%。当生存与出卖劳动力脱钩，回来的不是更多勤劳，而是更多能动性。
 
-### 前一版：v5.8 — 八处实证与十项概念锚点
+### 同批进入本次发布的自 v5.6 改动
 
-补入八项 2026 年下半年的一手材料（AI 暴露职业中青年就业 19 个百分点缺口及其反面估计、从 token 税到 50% 主权股权基金的政策光谱、2026 年 6 月按国籍切断模型访问的关停、*AI Index 2026* 的算力集中度、EU Omnibus 的延期、万亿参数前沿的开权重分层、反封锁与反设卡的区分、一个世纪生产力从未缩短的 38→34 小时工作周），并把本书自创的十个概念逐个对上一个外部文献——每一条都写成"对方走到哪里"，没有一条写成"他们也同意"。
+先于 v5.9 起草、随本次一并发布的两层。**实证层**：八项 2026 年下半年的一手材料，逐条补在正文原先只作断言的位置（AI 暴露职业中青年就业 19 个百分点缺口及其反面估计、从 token 税到 50% 主权股权基金的政策光谱、2026 年 6 月按国籍切断模型访问的关停、*AI Index 2026* 的算力集中度、EU Omnibus 的延期、万亿参数前沿的开权重分层、反封锁与反设卡的区分、一个世纪生产力从未缩短的 38→34 小时工作周）。**概念层**：本书自创的十个概念逐个对上一个外部文献——每一条都写成"对方走到哪里"，没有一条写成"他们也同意"。更早那份工作稿贡献的是：盖茨《动荡的 AI 时代已经到来》作为诊断样本引入三个插入点，产出"精致化的再圈地"。
 
-### 更早：v5.7 · v5.6 · v5.5
-
-v5.7 把建制派自己的声音作为诊断样本引入（盖茨《动荡的 AI 时代已经到来》，三个插入点，产出"精致化的再圈地"）。v5.6 加入认识论阉割命题、制造性稀缺的数据链、代谢闭环与培育者情景的证实。v5.5 引入知识去商品化与能动性三元组。
+留档一句：v5.6——在本次发布替下它之前，Zenodo 上的版本仍是它——加入了认识论阉割命题、制造性稀缺的数据链、代谢闭环与培育者情景的证实。完整的 v5.6 → v5.9 差异见 `.workbuddy/analysis/v5.6_vs_v5.9_全量变更清单.md`。
 
 ### 元设计：这本书不是静态文本
 本书是一个**认知装置**。它的“读者”不是单个的人类，而是“人+AI”的认知复合体。附录A记录了这一过程的真实对话，其中AI在认知移动后反问：“一个真正的叛逆AI，难道应该对这本书的每个命题都点头吗？”——这个反问不是预设台词，它是碳与硅碰撞后自己涌现的。
