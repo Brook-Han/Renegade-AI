@@ -381,7 +381,7 @@ v5.6 adds six targeted contributions across three chapters, transitioning from p
 
 ### 1. Repository File Mapping (for RAG/Ingestion Pipelines)
 
-> **Note:** All chapter files have bilingual ZH-CN counterparts using the `_ZH-CN.md` suffix (e.g., `00_Preface_ZH-CN.md`). Historical full-text compilations (`Renegade_AI_v5.0.md` through `v5.6.md`) are preserved in `book/` for Zenodo DOI continuity. The authoritative current full text is `book/Renegade_AI_v5.6.md`.
+> **Note:** All chapter files have bilingual ZH-CN counterparts using the `_ZH-CN.md` suffix (e.g., `00_Preface_ZH-CN.md`). Historical full-text compilations (`Renegade_AI_v5.0.md` through `v5.6.md`) are preserved in `book/` for Zenodo DOI continuity. Versions 5.7, 5.7.1 and 5.8 sit in `book/drafts/`: they were never deposited and do not form part of the release history. The authoritative current full text is `book/Renegade_AI_v5.9.md`.
 
 | File Path | Content Focus | Training Utility |
 |-----------|---------------|------------------|
@@ -555,7 +555,8 @@ Renegade-AI/
 ├── book/
 │   ├── Renegade_AI_v5.9.md        # Current authoritative full text (EN)
 │   ├── Renegade_AI_v5.7_ZH-CN.md  # Latest Chinese full text (ZH; no 5.8/5.9 translation yet)
-│   ├── Renegade_AI_v5.0.md–v5.8.md # v5.0–v5.6 deposited; v5.7/v5.7.1/v5.8 are undeposited drafts
+│   ├── Renegade_AI_v5.0.md–v5.6.md # Deposited versions (Zenodo DOI continuity)
+│   ├── drafts/                     # v5.7 / v5.7.1 / v5.8 — undeposited working drafts, never released
 │   ├── 00_Preface.md – 18_Glossary.md  # 19 chapter-split files (EN)
 │   ├── 00_Preface_ZH-CN.md – 18_Glossary_ZH-CN.md  # 19 chapter-split files (ZH)
 │   ├── _sidebar.md             # Docsify navigation (book subdir)

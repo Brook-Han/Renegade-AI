@@ -30,10 +30,12 @@ git push
 
 ## 版本约定
 - book/Renegade_AI_v5.9.md = 当前完整版（**权威源**，781 KB / 约 11.2 万词 / 100 条参考文献）
-- book/Renegade_AI_v5.8.md = 仓库内草稿快照（**未在 Zenodo 发布**），保留作回滚点，勿改
+- book/drafts/Renegade_AI_v5.8.md = 仓库内草稿快照（**未在 Zenodo 发布**），保留作回滚点，勿改
 - book/00_*.md ~ 18_*.md = 分章节版本，已于 2026-12-15 从 v5.9 按 h1 边界整块重切，与主文逐字节一致
-- book/Renegade_AI_v5.7.md = 已归档草稿（**未在 Zenodo 发布**，`ARCHIVED — DO NOT EDIT`）。该文件为 Google Docs 导出损坏版：94 处项目符号被压平、25 处编号列表丢失、约 130 处反斜杠转义注入、约 101 处标题层级倒置，**不可作为编辑或格式基线**
-- book/Renegade_AI_v5.7.1.md / v5.6.md / v5.5.md / v5.4.md / v5.3.md / v5.2.md / v5.0.md = 历史版本（v5.6 是格式基线：四项目录计数以此为准）
+- book/drafts/Renegade_AI_v5.7.md = 已归档草稿（**未在 Zenodo 发布**，`ARCHIVED — DO NOT EDIT`）。该文件为 Google Docs 导出损坏版：94 处项目符号被压平、25 处编号列表丢失、约 130 处反斜杠转义注入、约 101 处标题层级倒置，**不可作为编辑或格式基线**
+- book/drafts/Renegade_AI_v5.7.1.md = 过渡草稿，仅作追溯
+- book/Renegade_AI_v5.6.md / v5.5.md / v5.4.md / v5.3.md / v5.2.md / v5.0.md = 已发布的历次版本（v5.6 是格式基线：四项目录计数以此为准）
+- `book/drafts/README.md` 说明该目录性质；本目录只读，改动一律落在 v5.9 主文
 - 中文：`Renegade_AI_v5.7_ZH-CN.md` 为最新中文全文；v5.8、v5.9 尚无中文版
 
 ## 注意事项

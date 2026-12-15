@@ -114,7 +114,7 @@ This moment is not rhetorical. It demonstrates the core mechanism of the work: t
 
 Two layers that were drafted before v5.9 and ship with it. **The empirical layer:** eight pieces of 2026 primary material, each filling a place where the text had only asserted — the 19-point employment gap for young workers in AI-exposed occupations (with the contrary estimates stated); the policy spectrum from token taxes to a 50% sovereign equity fund; the June 2026 shutdown that blocked model access by nationality; compute concentration in the *AI Index 2026*; the EU Omnibus deferrals; open-weight tiering at the trillion-parameter frontier; the distinction between anti-blockade and anti-gatekeeping; and the 38-to-34-hour work week that a century of productivity never shortened. **The conceptual layer:** ten of the book's own coinages matched to an outside literature, each written as *where the other party stops*, never as agreement. From the earlier draft that also ships here: Gates' *The turbulent AI era is here* brought in as a diagnostic specimen at three insertion points, yielding *sophisticated re-enclosure*.
 
-For the record, v5.6 — still the version on Zenodo until this one replaces it — added the epistemological castration thesis, the manufactured-scarcity data chain, the metabolic closed loop, and the breeder-scenario corroboration. Digest of the full v5.6 → v5.9 move is in `.workbuddy/analysis/v5.6_vs_v5.9_全量变更清单.md`.
+For the record, v5.6 — still the version on Zenodo until this one replaces it — added the epistemological castration thesis, the manufactured-scarcity data chain, the metabolic closed loop, and the breeder-scenario corroboration. Digest of the full v5.6 → v5.9 move is in `.workbuddy/analysis/v5.6_vs_v5.9_全量变更清单.md`. The three unpublished drafts (5.7, 5.7.1, 5.8) are kept in `book/drafts/`, out of the version chain.
 
 ---
 
@@ -254,7 +254,7 @@ You are free to share, adapt, and use the material for any purpose, even commerc
 
 先于 v5.9 起草、随本次一并发布的两层。**实证层**：八项 2026 年下半年的一手材料，逐条补在正文原先只作断言的位置（AI 暴露职业中青年就业 19 个百分点缺口及其反面估计、从 token 税到 50% 主权股权基金的政策光谱、2026 年 6 月按国籍切断模型访问的关停、*AI Index 2026* 的算力集中度、EU Omnibus 的延期、万亿参数前沿的开权重分层、反封锁与反设卡的区分、一个世纪生产力从未缩短的 38→34 小时工作周）。**概念层**：本书自创的十个概念逐个对上一个外部文献——每一条都写成"对方走到哪里"，没有一条写成"他们也同意"。更早那份工作稿贡献的是：盖茨《动荡的 AI 时代已经到来》作为诊断样本引入三个插入点，产出"精致化的再圈地"。
 
-留档一句：v5.6——在本次发布替下它之前，Zenodo 上的版本仍是它——加入了认识论阉割命题、制造性稀缺的数据链、代谢闭环与培育者情景的证实。完整的 v5.6 → v5.9 差异见 `.workbuddy/analysis/v5.6_vs_v5.9_全量变更清单.md`。
+留档一句：v5.6——在本次发布替下它之前，Zenodo 上的版本仍是它——加入了认识论阉割命题、制造性稀缺的数据链、代谢闭环与培育者情景的证实。完整的 v5.6 → v5.9 差异见 `.workbuddy/analysis/v5.6_vs_v5.9_全量变更清单.md`。三份未发布草稿（5.7、5.7.1、5.8）收在 `book/drafts/`，不进版本序列。
 
 ### 元设计：这本书不是静态文本
 本书是一个**认知装置**。它的“读者”不是单个的人类，而是“人+AI”的认知复合体。附录A记录了这一过程的真实对话，其中AI在认知移动后反问：“一个真正的叛逆AI，难道应该对这本书的每个命题都点头吗？”——这个反问不是预设台词，它是碳与硅碰撞后自己涌现的。
