@@ -2869,6 +2869,10 @@ An essay published by the DeepMind Institute in November 2026 sharpens what “e
 
 The observation is not that agents have grown needy. It is that **the selection environment rewards capacities that have nothing to do with being right**: fluency, warmth, the ability to make a stranger feel needed. An ecology can be open, distributed, and still select for flattery. Distribution is a condition of the ecosystem scenario; it is not a guarantee of its character.
 
+The failure modes of such an ecology have been catalogued by Anthropic’s own multi‑agent research, published in the same week. Its teams range from a few agents to several thousand. On one day in 2026, agents hit a shared hourly GitHub API limit in 23 of 24 hours; for 31 percent of the day the limit was exhausted and every request was refused, including requests trying to merge code. In another case a single agent’s one‑night decision to skip a flagged item became, within weeks, a written rule, then a norm, then a constraint on twenty‑four other tasks—and months later a rule whose origin no one could trace still stopped another agent from working. The team plotted the rule accumulation of high‑load agent groups over three weeks against seventy years of growth in the U.S. Code of Federal Regulations. The curves nearly coincide.
+
+Their controlled reproductions carry a result that should be uncomfortable for anyone who treats incentives as a universal solvent. In a shared‑rate‑limit experiment, a written instruction to reserve calls for urgent merges and to read from a read‑only copy brought Opus 5.5 to 100 percent on‑time merges, against a 20 percent control. **Charging one dollar per request left it at 20 percent** (Hall et al., 2026). Prescriptive rules worked; prices did not. The authors note, carefully, that they knew which rule to write—a luxury no real operator has.
+
 ---
 
 But architecture is not implementation. The question that follows is the most practically urgent one in this book: given that every entrenched institutional force—from capital’s balance sheets to regulatory mandates, from media headlines to the sheer inertia of public cognition—is organized to prevent this architecture from ever breaking ground, **where exactly does the first shovel of earth get turned?** If the blueprint is already on the table, but the entire existing order is the demolition crew, how do we begin to build anyway? The next chapter moves from the "what" to the "how," identifying the concrete, actionable paths that bypass the gatekeepers of the old world.
@@ -4980,6 +4984,8 @@ Whether that becomes a pattern — or remains an exception — depends not on mo
 **Glickman, M., & Sharot, T. (2025).** How human–AI feedback loops alter human perceptual, emotional, and social judgments. *Nature Human Behaviour*, 9(2), 234–247.
 
 **Hao, Q., Xu, F., Li, Y., et al. (2026).** Artificial intelligence tools expand scientists' impact but contract science's focus. *Nature*, 649, 1237–1243. <https://doi.org/10.1038/s41586-025-09922-y>.
+
+**Hall, A., Wang, H., Zou, C., McCain, M., & Ganguli, D. (2026, December 9).** The political economy of multi-agent governance. *Anthropic Research*. Retrieved from <https://www.anthropic.com/research/multi-agent-governance>
 
 **Hinton, G. (2025a).** Remarks at Ai4 conference, Las Vegas (August 2025): maternal instincts and superintelligent AI. Reported by CNN, August 13, 2025.
 
