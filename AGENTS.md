@@ -36,7 +36,7 @@ git push
 - book/drafts/Renegade_AI_v5.7.1.md = 过渡草稿，仅作追溯
 - book/Renegade_AI_v5.6.md / v5.5.md / v5.4.md / v5.3.md / v5.2.md / v5.0.md = 已发布的历次版本（v5.6 是格式基线：四项目录计数以此为准）
 - `book/drafts/README.md` 说明该目录性质；本目录只读，改动一律落在 v5.9 主文
-- 中文：`Renegade_AI_v5.7_ZH-CN.md` 为最新中文全文；v5.8、v5.9 尚无中文版
+- 中文：`Renegade_AI_v5.9_ZH-CN.md` 为最新中文全文（652 KB / 18.2 万汉字 / 235 页 PDF）；v5.8 无中文版
 
 ## 注意事项
 - 所有中文版分章节文件统一使用 `_ZH-CN` 后缀（如 `09_Chapter_Seven_ZH-CN.md`）
