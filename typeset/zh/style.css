@@ -1,0 +1,83 @@
+@page {
+  size: A4;
+  margin: 62.7pt 62.7pt 62.7pt 62.7pt;
+  @bottom-center {
+    content: counter(page);
+    font-family: "Noto Serif CJK SC", "Noto Serif", serif;
+    font-size: 9pt;
+    color: #000;
+    vertical-align: top;
+    padding-top: 24pt;
+  }
+}
+
+@font-face {
+  font-family: "EmojiOnly";
+  src: local("Noto Color Emoji");
+  unicode-range: U+200D, U+FE0F, U+2600-27BF, U+2B00-2BFF, U+1F000-1FAFF;
+}
+
+html { font-size: 11pt; }
+
+body {
+  font-family: "Noto Serif CJK SC", "Noto Serif", "DejaVu Serif", "EmojiOnly", serif;
+  font-size: 11pt;
+  line-height: 20.35pt;
+  color: #000;
+  text-align: left;
+  hyphens: none;
+  margin: 0;
+}
+
+p { margin: 0 0 12pt 0; }
+
+h1, h2, h3, h4 { font-weight: 700; line-height: 1.5; page-break-after: avoid; }
+
+h1 { font-size: 20pt; margin: 10pt 0 14pt 0; }
+h1.title { font-size: 26pt; text-align: center; margin: 140pt 0 26pt 0; }
+
+h2 { font-size: 15pt; margin: 26pt 0 12pt 0; }
+h3 { font-size: 12.5pt; margin: 18pt 0 9pt 0; }
+h4 { font-size: 11.5pt; margin: 12pt 0 6pt 0; }
+
+strong { font-weight: 700; }
+em { font-style: italic; }
+
+hr {
+  border: 0;
+  border-top: 0.7pt solid #000;
+  width: 235pt;
+  margin: 16pt auto;
+}
+
+blockquote {
+  margin: 10pt 20pt 10pt 20pt;
+  padding: 0;
+  font-style: normal;
+}
+blockquote p { margin-bottom: 6pt; }
+
+ul, ol { margin: 4pt 0 9.9pt 0; padding-left: 22pt; }
+li { margin-bottom: 2pt; }
+
+pre {
+  background: #f4f4f4;
+  padding: 8pt 10pt;
+  margin: 10pt 0 10pt 0;
+  font-family: "Noto Sans Mono CJK SC", "DejaVu Sans Mono", monospace;
+  font-size: 9.5pt;
+  line-height: 1.45;
+  white-space: pre-wrap;
+  page-break-inside: avoid;
+}
+pre code { font-family: inherit; font-size: inherit; background: none; padding: 0; }
+
+code {
+  font-family: "Noto Sans Mono CJK SC", monospace;
+  font-size: 9.5pt;
+}
+
+a { color: #000; text-decoration: none; }
+
+table { border-collapse: collapse; width: 100%; margin: 10pt 0; font-size: 10pt; }
+th, td { border: 0.5pt solid #999; padding: 3pt 5pt; }

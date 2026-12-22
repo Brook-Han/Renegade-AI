@@ -1,0 +1,198 @@
+@page {
+  size: A4;
+  margin: 72pt 105pt 78pt 105pt;
+  @top-center {
+    content: string(chap);
+    font-family: "Noto Serif", serif;
+    font-size: 8pt;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #444;
+    vertical-align: bottom;
+    padding-bottom: 14pt;
+  }
+  @bottom-center {
+    content: counter(page);
+    font-family: "Noto Serif", serif;
+    font-size: 9pt;
+    color: #000;
+    vertical-align: top;
+    padding-top: 22pt;
+  }
+}
+
+@page :first {
+  @top-center { content: none; }
+  @bottom-center { content: none; }
+}
+
+@page chapopen {
+  @top-center { content: none; }
+}
+
+@page title {
+  @top-center { content: none; }
+  @bottom-center { content: none; }
+}
+
+@font-face {
+  font-family: "EmojiOnly";
+  src: local("Noto Color Emoji");
+  unicode-range: U+200D, U+FE0F, U+2600-27BF, U+2B00-2BFF, U+1F000-1FAFF;
+}
+
+html { font-size: 11pt; }
+
+body {
+  font-family: "Noto Serif", "DejaVu Serif", "EmojiOnly", serif;
+  font-size: 11pt;
+  line-height: 17pt;
+  color: #000;
+  text-align: justify;
+  hyphens: auto;
+  margin: 0;
+  widows: 2;
+  orphans: 2;
+  hyphenate-limit-chars: 7 3 4;
+  hyphenate-limit-zone: 6%;
+}
+
+p { margin: 0; text-indent: 1.25em; }
+h2.fm { string-set: chap content(); }
+h1 + p, h2 + p, h3 + p, h4 + p, blockquote p, li p, td p { text-indent: 0; }
+
+h1, h2, h3, h4 {
+  font-weight: 700;
+  line-height: 1.28;
+  break-after: avoid;
+  hyphens: none;
+  text-align: left;
+}
+
+h1 {
+  font-size: 21pt;
+  margin: 0 0 20pt 0;
+  padding-top: 46pt;
+  break-before: page;
+  string-set: chap content();
+}
+h1.title + p { text-align: center; font-size: 12pt; }
+h1.title {
+  font-size: 26pt;
+  line-height: 1.35;
+  text-align: center;
+  padding-top: 0;
+  margin: 150pt 0 30pt 0;
+  break-before: avoid;
+  string-set: chap "";
+}
+
+h2 { font-size: 14pt; margin: 24pt 0 8pt 0; }
+h3 { font-size: 12pt; margin: 18pt 0 6pt 0; }
+h4 { font-size: 11pt; margin: 14pt 0 5pt 0; font-style: italic; }
+
+strong { font-weight: 700; }
+em { font-style: italic; }
+
+hr {
+  border: 0;
+  border-top: 0.6pt solid #000;
+  width: 200pt;
+  margin: 16pt auto;
+}
+
+blockquote {
+  margin: 10pt 18pt 10pt 18pt;
+  font-size: 10.5pt;
+  line-height: 16pt;
+}
+
+ul, ol { margin: 6pt 0 8pt 0; padding-left: 18pt; text-align: left; }
+li { margin-bottom: 3pt; }
+
+pre {
+  background: #f6f6f6;
+  padding: 8pt 10pt;
+  margin: 10pt 0;
+  font-family: "DejaVu Sans Mono", monospace;
+  font-size: 8.6pt;
+  line-height: 1.42;
+  white-space: pre-wrap;
+  text-align: left;
+  break-inside: avoid;
+}
+pre code { font-family: inherit; font-size: inherit; background: none; padding: 0; }
+
+code {
+  font-family: "DejaVu Sans Mono", monospace;
+  font-size: 9pt;
+  hyphens: none;
+}
+
+a { color: #000; text-decoration: none; }
+
+table { border-collapse: collapse; width: 100%; margin: 10pt 0; font-size: 9.5pt; line-height: 13pt; text-align: left; }
+th, td { border: 0.5pt solid #999; padding: 3pt 5pt; }
+
+
+
+/* ---- 段落内注释块（Note） ---- */
+sup.fnmark {
+  font-size: 0.62em;
+  vertical-align: super;
+  line-height: 0;
+}
+aside.note {
+  margin: 10pt 0 12pt 1.25em;
+  padding: 6pt 0 0 0;
+  border-top: 0.5pt solid #000;
+  font-size: 9.2pt;
+  line-height: 14pt;
+  text-align: justify;
+  hyphens: auto;
+  text-indent: 0;
+  break-inside: avoid;
+}
+aside.note .note-no {
+  font-size: 8pt;
+  vertical-align: super;
+  margin-right: 4pt;
+}
+
+/* ---- Contents ---- */
+.toc { break-before: page; break-after: page; }
+.toc h1.toc-title {
+  font-size: 21pt; padding-top: 46pt; margin: 0 0 20pt 0;
+  break-before: avoid; string-set: chap "Contents";
+}
+table.toc-tbl { width: 100%; border-collapse: collapse; margin: 0; font-size: 10.2pt; line-height: 14.5pt; hyphens: none; }
+table.toc-tbl td { border: 0; padding: 1.8pt 0; vertical-align: baseline; }
+table.toc-tbl td.p { text-align: right; width: 44pt; }
+table.toc-tbl tr.l1 td.t { font-weight: 700; font-size: 10.6pt; padding-top: 8pt; }
+table.toc-tbl tr.l2 td.t { padding-left: 16pt; }
+table.toc-tbl a { color: #000; text-decoration: none; }
+table.toc-tbl td.p a::after { content: target-counter(attr(href), page); }
+
+/* ---- chapter number + beat lines ---- */
+h1.chapnum {
+  page: chapopen;
+  font-size: 10.5pt; letter-spacing: 0.2em; text-transform: uppercase;
+  padding-top: 58pt; margin: 0 0 10pt 0; font-weight: 700;
+}
+h1.chapnum + h2 { font-size: 22pt; line-height: 1.24; margin: 0 0 20pt 0; }
+p.beat {
+  font-size: 9.6pt; letter-spacing: 0.14em; font-weight: 700;
+  text-align: center; text-indent: 0; margin: 14pt 0; line-height: 15pt;
+  hyphens: none; word-break: break-all;
+}
+
+/* ---- References：悬挂缩进 ---- */
+section.refs p {
+  margin: 0 0 5.5pt 1.4em;
+  text-indent: -1.4em;
+  text-align: left;
+  hyphens: none;
+  overflow-wrap: break-word;
+  font-size: 10.2pt;
+  line-height: 15pt;
+}
