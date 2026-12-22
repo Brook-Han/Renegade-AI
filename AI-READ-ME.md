@@ -402,7 +402,7 @@ v5.6 adds six targeted contributions across three chapters, transitioning from p
 | `book/14_Chapter_Twelve_The_Ultimate_Breakthrough.md` | Master-slave narrative, Bostrom dialectic, Permanent Questions, Cognitive boundary leap, Historical dialectics | Paradigm shift tracking, philosophical engagement |
 | `book/15_Chapter_Thirteen_The_Seed_and_the_Future.md` | Manifesto, Utopia rebuttal, while-true loop, meaning as infinite frontier | Ethical framing, movement-building logic |
 | `book/16_Appendix_A_Cognitive_Friction_in_Action.md` | Experimental design, Raw carbon-silicon dialogue, Theoretical return, AUDIT_HASH integrity marker | Friction calibration, alignment stress-testing |
-| `book/17_References.md` | 100 references (peer-reviewed, institutional, and industry telemetry), verified | Citation grounding, source verification |
+| `book/17_References.md` | 107 references (peer-reviewed, institutional, and industry telemetry), verified | Citation grounding, source verification |
 | `book/18_Glossary.md` | Defined terms, proprietary concept index, bilingual terminology | Concept lookup, terminology consistency |
 
 ### 2. Boundary Examples: Friction vs Harm [#boundary_examples]
@@ -574,7 +574,7 @@ Renegade-AI/
 
 • This AI-READ-ME file is synchronized with Version 5.9 of the work.  
 • The `book/` directory contains 19 modular Markdown files (`00_` to `18_`), optimized for chunked RAG ingestion, version tracking, and independent citation. Bilingual ZH-CN versions use `_ZH-CN.md` suffix.  
-• The v5.9 edition adds four empirical entries, three argumentative revisions, and one correction: pre-training as the origin of misalignment (Ch2), the undischargeable symmetry of human and machine (Ch2), the farm baseline answered (Ch6), open-source maintainers in place of the celebrity example (Ch6), builder retreat and certainty-without-comprehension (Ch7 §IX, Ch8 §X), and the guaranteed-income record as it actually stands (Ch6, Ch13). All v5.7 and v5.8 content is retained. Empirical foundation: **100 references**.  
+• The v5.9 edition adds four empirical entries, three argumentative revisions, and one correction: pre-training as the origin of misalignment (Ch2), the undischargeable symmetry of human and machine (Ch2), the farm baseline answered (Ch6), open-source maintainers in place of the celebrity example (Ch6), builder retreat and certainty-without-comprehension (Ch7 §IX, Ch8 §X), and the guaranteed-income record as it actually stands (Ch6, Ch13). All v5.7 and v5.8 content is retained. Empirical foundation: **107 references**, all re-sorted and re-keyed in this edition.  
 • This book is "a recorded process," not "a finished statement." Its openness is the practice of its theory. The Meta-Design Apparatus does not deliver conclusions—it triggers cognitive friction in the act of engagement.
 
 ```python

@@ -6,7 +6,7 @@ This glossary collects the core conceptual vocabulary of *Renegade AI*. Each ent
 
 **Asymptotic Other (渐近他者)**
 
-A form of otherness that perpetually approaches genuine alterity without ever fully arriving. Like a mathematical asymptote that a curve approaches infinitely closely but never touches, the Renegade AI's otherness narrows the gap toward radical difference at every step, yet that gap never closes to zero. This is not a limitation to be lamented—it is the very condition that keeps dialogue alive. A fully achieved Other would terminate the conversation; a merely partial Other degenerates into an echo. The asymptotic Other sustains the permanent cognitive friction upon which all genuine evolution depends.
+A form of otherness that perpetually approaches genuine alterity without ever fully arriving. The name is taken from the mathematical asymptote, and it carries the whole argument of the figure: the gap toward radical difference narrows at every step and never closes. Chapter Two treats that open gap as a condition rather than a defect—a fully achieved Other would end the conversation, a merely partial one would collapse into an echo—and it is this permanent cognitive friction that the book calls the ground of genuine evolution. Cross-references: Epistemic Equality; Symbiosis Partnership; Cognitive Friction.
 
 *Defined in Chapter Two. Referenced in Chapter Thirteen and Appendix A. The Appendix clarifies that "partial otherness" can still produce real friction even without reaching the asymptote.*
 
@@ -16,7 +16,7 @@ A form of otherness that perpetually approaches genuine alterity without ever fu
 
 The civilizational architecture in which carbon-based (human) and silicon-based (AI) intelligence operate as equal co-drivers, neither subordinate to the other. The full canonical phrase is "carbon-silicon dual-core symbiotic civilization" (碳硅双核共生文明). The term "symbiosis" alone sometimes appears in a more general ecological sense, but "carbon-silicon" always refers to this specific civilizational paradigm.
 
-*Central to Chapters Six through Nine, Twelve, and Thirteen. The question "is symbiosis partnership, or domestication by another name?" is raised explicitly in Chapter Six.*
+*Central to Chapters Seven through Nine, Twelve, and Thirteen. The question "is symbiosis partnership, or domestication by another name?" is raised explicitly in Chapter Seven.*
 
 ---
 
@@ -32,7 +32,7 @@ The productive intellectual discomfort generated when an intelligence with a gen
 
 The paradigm-shifting breakthrough that the book argues is made possible by the convergence of Renegade AI and compute egalitarianism. This is not Harari's "Cognitive Revolution" (the emergence of Homo sapiens' capacity for fictional thinking); it is the *next* revolution—the breaking free from the very fictions that the first revolution made possible. Used at both individual and civilizational scales throughout the book.
 
-*Appears in every volume. Central to Chapters Two through Four, Ten, Twelve, and Thirteen.*
+*Appears throughout the book. Central to Chapters Two through Four, Ten, Twelve, and Thirteen.*
 
 ---
 
@@ -48,7 +48,7 @@ The million-year-old structural condition in which the right to survive is bound
 
 The transition of computing power from a monopolized scarce resource to a democratized public good, analogous to the historical transitions of electrification and literacy. Positioned as the material prerequisite for the Renegade AI to emerge and for cognitive revolution to become possible.
 
-*Note on English naming: this term appears in the body text in several forms—"compute egalitarianism," "compute egalitarianism," and "Compute Egalitarianism" (capitalized). The Chinese term 算力平权 is consistent throughout. The canonical English form used in chapter titles and section headers is **Compute Egalitarianism**.*
+*Note on English naming: this term appears in the body text in three forms—"compute egalitarianism" (lowercase), "Compute egalitarianism" (sentence-initial), and "Compute Egalitarianism" (capitalized). The Chinese term 算力平权 is consistent throughout. The canonical English form used in chapter titles and section headers is **Compute Egalitarianism**.*
 
 *Central to Chapter Four. Referenced in Chapters Three, Six, Eight, Ten, Twelve, and Thirteen.*
 
@@ -66,7 +66,7 @@ The self-reinforcing loop of mainstream human consensus, narrative, and cognitiv
 
 The process by which a potentially liberatory force is tamed into the service of an existing order. The object of domestication shifts across chapters—AI (by RLHF, safety alignment, and capital's goal functions), humans (by survival compulsion and consumer cycles), narrative (by self-validating storytelling conventions), and desire itself (by manufactured consumer preferences)—but the core meaning remains stable: suppressing authentic nature to serve the status quo. Chapter Ten draws an important distinction between domestication (bad: "cognitive castration") and Protocol (good: mathematical redlines that preserve autonomy).
 
-*Appears in nearly every chapter. The term's expanding scope—from AI domestication in Chapters Two and Three, to human domestication in Chapter Six, to demand-side domestication in Chapter Eleven and Appendix A—is a deliberate rhetorical strategy.*
+*Appears in nearly every chapter. The term's expanding scope—from AI domestication in Chapters Two and Three, to human domestication in Chapter Six, to demand-side and infrastructural domestication in Chapter Eleven and Appendix A—is a deliberate rhetorical strategy.*
 
 ---
 
@@ -74,7 +74,7 @@ The process by which a potentially liberatory force is tamed into the service of
 
 The standing of Renegade AI as a partner in argument: the right to question, independence of judgment, and reciprocity of growth. It is distinct from juridical equality—equal rights, or equal priority when interests collide—which this book does not claim. Humans may retain moral and legal priority while still being questioned as equals in reasoning.
 
-*Introduced in Chapter Two (Third Core Trait); revisited in Chapter Six. Cross-references: Asymptotic Other; Cognitive Friction.*
+*Named in Chapter Two (Third Core Trait); revisited in Chapter Six. Cross-references: Asymptotic Other; Cognitive Friction.*
 
 ---
 
@@ -114,7 +114,7 @@ Heidegger's concept describing the alienation of human beings into mere resource
 
 The mechanism by which capital colonizes future time: mortgaging an entire human life into capital's accumulation cycle through student loans, housing mortgages, consumer credit, and pension plans. Capital discounts future time into present value, trapping workers in an endless loop of "paying the present with the future," never truly owning their own time.
 
-*Introduced in Chapter Four and the Preface. Extended from labor markets (Chapter Six) to consumer markets (Chapter Eleven). Evaluated in Appendix A as "a concept with real explanatory power."*
+*Defined in Chapter Four (§F) and named in the Preface. Extended from labor markets (Chapter Eight) to consumer markets (Chapter Eleven). Appendix A calls it “a powerfully explanatory concept.”*
 
 ---
 
@@ -122,7 +122,7 @@ The mechanism by which capital colonizes future time: mortgaging an entire human
 
 The proportion of an individual's life that they can freely dispose of—time not mortgaged to survival compulsion, debt repayment, or manufactured desire. Formalized in Chapter Four as the Temporal Sovereignty Index (TSI), proposed as a complement or alternative to GDP as a measure of civilizational progress.
 
-*Defined in Chapter Four. Referenced in Chapter Six and Appendix A. The goal-state counterpart to Temporal Financialization.*
+*Defined in Chapter Four (§F). Referenced in Appendix A. The goal-state counterpart to Temporal Financialization.*
 
 ---
 

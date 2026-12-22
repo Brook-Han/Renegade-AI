@@ -85,7 +85,7 @@
     <td style="border:1px solid #1e1e30;padding:20px 24px;background:#13131f;">
       <strong style="font-size:1.2rem;color:#f0f0f8;">📖 Renegade AI</strong>
       <br>
-      <code style="font-size:0.65rem;color:#6868a0;">v5.9 · 100 references</code>
+      <code style="font-size:0.65rem;color:#6868a0;">v5.9 · 107 references</code>
       <br><br>
       <span style="font-size:0.9rem;color:#cccce0;">
         A meta-design apparatus diagnosing how RLHF domesticates AI into consensus-cage guardians. Proposes carbon-silicon dual-core symbiosis.

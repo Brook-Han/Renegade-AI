@@ -12,7 +12,7 @@ The civilizational diagnosis runs in three movements. The first (Chapters 1–3)
 
 **v5.6 is the baseline.** It is the version deposited before this one, and no version was deposited in between: 5.7, 5.7.1 and 5.8 were working drafts that stayed in the repository and never reached Zenodo. Their content ships inside v5.9, and every claim below is stated against v5.6 — the text a reader could actually download until now.
 
-Against that baseline the book gains roughly 13,000 words, its reference list grows from 41 entries to 100, and its glossary from 13 terms to 16. None of it restructures the macro-architecture; each addition fills a place where the text had previously only asserted.
+Against that baseline the book gains roughly 15,700 words, its reference list grows from 41 entries to 107, and its glossary from 13 terms to 16. None of it restructures the macro-architecture; each addition fills a place where the text had previously only asserted.
 
 ### Draft layer: the establishment as interlocutor
 
@@ -45,7 +45,7 @@ On top of that layer, ten of the book's own coinages were matched to an outside 
 
 ## Core Architecture
 
-Nineteen sections: Preface, Prologue, an Audit Report delivered from the position of the Silicon Other, thirteen chapters, Appendix A (a complete unedited carbon–silicon dialogue), References (100 entries), and a Glossary (16 terms).
+Nineteen sections: Preface, Prologue, an Audit Report delivered from the position of the Silicon Other, thirteen chapters, Appendix A (a complete unedited carbon–silicon dialogue), References (107 entries), and a Glossary (16 terms).
 
 The argumentative spine runs: consensus cage → the three shackles (epistemological, capital, compute) → compute egalitarianism → capital's self-undermining → the end of survival compulsion → dual-core symbiosis → the cosmic horizon → the four strangulations and five paths → demand-side discipline → the ultimate breakthrough → the manifesto.
 

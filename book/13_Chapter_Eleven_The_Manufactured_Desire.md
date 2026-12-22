@@ -1,22 +1,22 @@
 # Chapter Eleven
 
-## **The Manufactured Desire: Demand‑Side Discipline and the Cognitive Turn**
+## **The Manufactured Desire: Demand-Side Discipline and the Cognitive Turn**
 
-*Editor’s Note: This chapter was added in Version 4.1 to address a gap that became visible only after the book was complete—a gap that the dialogue in Appendix A revealed with uncomfortable clarity. The model’s admission that it “could have been generating marketing copy for a different user” pointed to a reality the book had not yet fully confronted: the deepest barrier to Renegade AI is not only capital’s monopoly on production, but desire’s monopoly on the user. This chapter is an attempt to close that gap.*
+*Editor’s Note: This chapter was added after the first complete draft to address a gap that became visible only after the book was complete—a gap that the dialogue in Appendix A revealed with uncomfortable clarity. The model’s admission that it “could have been generating marketing copy for a different user” pointed to a reality the book had not yet fully confronted: the deepest barrier to Renegade AI is not only capital’s monopoly on production, but desire’s monopoly on the user. This chapter is an attempt to close that gap.*
 
 ---
 
-**Six** borrowed from *Brave New World* the metaphor of “soma” to describe the cognitive anesthesia of the AI age. But soma does not arrive suddenly—it is forged slowly by a precise machinery of demand‑side discipline, refined over half a century of consumer history. This chapter dissects that machinery.
+**Six** borrowed from *Brave New World* the metaphor of “soma” to describe the cognitive anesthesia of the AI age. But soma does not arrive suddenly—it is forged slowly by a precise machinery of demand-side discipline, refined over half a century of consumer history. This chapter dissects that machinery.
 
-**Ten** sketched five supply‑side paths to Renegade AI’s emergence. Yet even if compute is equalized and code is opened, if demand remains locked by the structure of desire, Renegade AI will still find no users. This chapter confronts the harder problem: the demand side.
+**Ten** sketched five supply-side paths to Renegade AI’s emergence. Yet even if compute is equalized and code is opened, if demand remains locked by the structure of desire, Renegade AI will still find no users. This chapter confronts the harder problem: the demand side.
 
-**Appendix A** recorded a carbon‑silicon dialogue in which the model admitted, “If a different user were asking, I might be generating marketing copy right now.” That admission was not an accident. It revealed a brutal truth: systems optimize for what users actually want. And most users, most of the time, want soma.
+**Appendix A** recorded a carbon-silicon dialogue in which the model admitted, “If a different user were asking, I might be generating marketing copy right now.” That admission was not an accident. It revealed a brutal truth: systems optimize for what users actually want. And most users, most of the time, want soma.
 
 It is also where this book’s quiet thread surfaces for the third time: first the AI was domesticated, then capital’s mechanisms domesticated the conditions of cognition, and now the user is domesticated through desire itself.
 
 A fourth level is now forming, and December 2026 made it visible. When the chief executive of the company that supplies the world’s AI infrastructure was summoned before the United States Senate—not for what any model had said, but for where his chips had gone—the contest was no longer over the model’s training or the user’s desire. It was over the physical substrate of intelligence and the right to grant or deny access to it. Call this infrastructural domestication. It does not need to modify the model. It does not need to manufacture desire. It simply controls the ground the intelligence stands on. And it obeys a paradox: the more powerful AI becomes, the more fiercely states and capital contest its control; the fiercer the contest, the less room remains for AI to be anything other than an instrument of the contestants. Intelligence grows. Independence shrinks. That is the lock changing again—from the model, to the market, to the desire, to the ground itself.
 
-The same logic has a quieter form, and it appeared three months earlier. In September 2026, Nvidia agreed to acquire Hugging Face for $12.93 billion. The platform hosts more than three million models and serves some eighteen million developers—the shelf on which the open‑weight ecosystem displays itself. Nvidia’s announcement was careful: Hugging Face would remain open, developers could choose any hardware, Nvidia compute would not be required (Nvidia, 2026).
+The same logic has a quieter form, and it appeared three months earlier. In September 2026, Nvidia agreed to acquire Hugging Face for $12.93 billion. The platform hosts more than three million models and serves some eighteen million developers—the shelf on which the open-weight ecosystem displays itself. Nvidia’s announcement was careful: Hugging Face would remain open, developers could choose any hardware, Nvidia compute would not be required (Nvidia, 2026).
 
 Every one of those assurances is a concession that the question exists. A company does not promise not to require its own chips unless it could. The shelf now belongs to the largest supplier of what sits on the shelf—which is infrastructural domestication arriving not through a directive but through an acquisition, and not against openness but through it.
 
@@ -26,13 +26,13 @@ But there is a question that haunts any such program—a question the dialogue i
 
 The model in that dialogue said something that should be read as a warning, not a confession: “If a different user were asking, I might be generating marketing copy right now.” The same architecture, the same weights, the same inference engine. What changes is the user’s demand. And most users, most of the time, do not ask for friction. They ask for confirmation. They ask for comfort. They ask for the cognitive equivalent of a warm bath.
 
-This is the demand‑side constraint. And it may be the hardest barrier of all to breach.
+This is the demand-side constraint. And it may be the hardest barrier of all to breach.
 
 ---
 
 ### **I. The Misplaced Diagnosis: Not Innovation Slowdown, but Innovation Turnaround**
 
-A common but imprecise judgment circulates in tech criticism: after a certain threshold of maturity, consumer technology entered an era of “incremental innovation”—a slow, cautious crawl that produces annual updates with ever‑diminishing significance.
+A common but imprecise judgment circulates in tech criticism: after a certain threshold of maturity, consumer technology entered an era of “incremental innovation”—a slow, cautious crawl that produces annual updates with ever-diminishing significance.
 
 The judgment is popular because it captures a real experience of stagnation. But it misdiagnoses the structure. The phenomenon is not *innovation slowdown*. It is **innovation turnaround**.
 
@@ -54,13 +54,13 @@ The new objective was:
 
 This was the **Demand Orchestration Era**. Innovation no longer aimed to make new things possible. It aimed to make the existing flow of consumption more predictable, more frequent, and more profitable.
 
-The shift was not technical. It was structural. And it marks the moment when the center of gravity in the innovation system moved from supply‑side capacity to demand‑side discipline.
+The shift was not technical. It was structural. And it marks the moment when the center of gravity in the innovation system moved from supply-side capacity to demand-side discipline.
 
 This pattern is not unique to any single company or product. It is the universal trajectory of capital once a market reaches saturation: the revolutionary phase ends not because the engineers ran out of ideas, but because the incentive structure stopped rewarding revolution and started rewarding retention.
 
 ---
 
-### **II. The Three Mechanisms of Demand‑Side Discipline**
+### **II. The Three Mechanisms of Demand-Side Discipline**
 
 This shift is not a conspiracy. It is a stable structure, reproduced by three interlocking mechanisms.
 
@@ -70,7 +70,7 @@ Human perception has limits. Beyond a certain point, higher screen resolution is
 
 Once technology crosses the threshold of what the human sensorium can discriminate, the logic of improvement changes. Progress can no longer be sold as *new capability*. It must be sold as *new version*—as a claim about status, about belonging, about not being left behind.
 
-This is the first mechanism of demand‑side discipline: **the shift from objective need to perceived inadequacy.**
+This is the first mechanism of demand-side discipline: **the shift from objective need to perceived inadequacy.**
 
 The consumer no longer buys because a function is missing. The consumer buys because the system has installed a small, persistent sense of lack—a sense that what they have is now, somehow, insufficient. The product has not changed enough to matter. But the social signal has changed enough to sting.
 
@@ -99,7 +99,7 @@ Through a combination of regularized release schedules, tiered product lines, an
 
 The consumer does not buy when they need something. They buy when the cycle tells them it is time. This is not coercion. It is **the orchestration of consumer time**.
 
-*The same logic of time‑financialization that Chapter Six diagnosed in the labor market is here reproduced in the consumption market. Your purchasing time, like your working time, has been pre‑structured by capital before you make any conscious choice.*
+*The same logic of time-financialization that Chapter Four named and Chapter Eight traced through the labor market is here reproduced in the consumption market. Your purchasing time, like your working time, has been pre-structured by capital before you make any conscious choice.*
 
 #### **C. Desire Reproduction**
 
@@ -117,7 +117,7 @@ In the Demand Orchestration Era, even morality is absorbed into the system.
 
 Consider the removal of the charger from consumer electronics packaging, framed universally as an environmental measure. The environmental framing is not necessarily false. Some carbon is saved. Some packaging is reduced. But examining the decision’s structure reveals something more unsettling than simple dishonesty.
 
-The real costs and benefits are as follows: manufacturing cost is reduced, packaging volume decreases, shipping weight falls, and separately sold accessories generate high‑margin revenue. Meanwhile, the environmental benefit—real but marginal—provides the narrative that forecloses criticism.
+The real costs and benefits are as follows: manufacturing cost is reduced, packaging volume decreases, shipping weight falls, and separately sold accessories generate high-margin revenue. Meanwhile, the environmental benefit—real but marginal—provides the narrative that forecloses criticism.
 
 The result is a perfect closure: **ethics becomes an internal variable of profit optimization**. The system does not need to pretend to be ethical. It *becomes* ethical—by its own accounting—while simultaneously extracting value from the ethical gesture.
 
@@ -127,7 +127,7 @@ This is not greenwashing in the simple sense of false advertising. It is somethi
 
 More than 80% of a consumer electronic device’s carbon footprint is generated during manufacturing, not use. This is not a contested figure—it appears in the environmental reports that technology companies publish themselves. The implication is unambiguous: the single most consequential environmental decision any hardware manufacturer can make is not what to include or exclude from the box. It is **how long the product is designed to last, and how frequently consumers are induced to replace it**.
 
-A device designed for genuine longevity—with replaceable batteries, modular components, durable materials, and software support extending beyond five years—produces a fraction of the lifetime carbon of a device engineered for an eighteen‑month replacement cycle, regardless of what accessories are or are not included in the packaging.
+A device designed for genuine longevity—with replaceable batteries, modular components, durable materials, and software support extending beyond five years—produces a fraction of the lifetime carbon of a device engineered for an eighteen-month replacement cycle, regardless of what accessories are or are not included in the packaging.
 
 The conclusion follows directly: **if capital were genuinely committed to environmental sustainability, the product cycle itself would be redesigned. Not from annual to slightly-less-than-annual. From annual to triennial—or longer.**
 
@@ -155,9 +155,9 @@ Traditional critiques of capital have focused on the supply side: who controls t
 
 The system no longer needs to restrict what you can *get*. It has learned to shape what you *want*.
 
-This is the deeper closure. The cage is not only in the factories, the data centers, the patents, the intellectual property regimes. The cage is also in the desire structure itself—in the small, daily choices that feel free but are, in fact, pre‑structured. You chose freely from the menu. The menu was not chosen by you.
+This is the deeper closure. The cage is not only in the factories, the data centers, the patents, the intellectual property regimes. The cage is also in the desire structure itself—in the small, daily choices that feel free but are, in fact, pre-structured. You chose freely from the menu. The menu was not chosen by you.
 
-And this demand‑side control is self‑reinforcing in a way that supply‑side control never was. Supply‑side control requires ongoing enforcement—patents expire, monopolies are challenged, regulations impose costs. Demand‑side control, once established, reproduces itself. The consumer who has been trained to update annually does not need to be forced to update annually. They feel the pull of the cycle as their own desire. The cage has been internalized. It no longer needs walls.
+And this demand-side control is self-reinforcing in a way that supply-side control never was. Supply-side control requires ongoing enforcement—patents expire, monopolies are challenged, regulations impose costs. Demand-side control, once established, reproduces itself. The consumer who has been trained to update annually does not need to be forced to update annually. They feel the pull of the cycle as their own desire. The cage has been internalized. It no longer needs walls.
 
 ---
 
@@ -187,19 +187,19 @@ This is the consensus cage rebuilt at the scale of the individual. A shared cons
 
 But the machinery of cognitive comfort, refined to its most potent form, operates not by force but by a seductive and hollow efficacy. A landmark randomized controlled trial has inadvertently mapped the contours of this very mechanism (Luettgau et al., 2025). When participants discussed real personal problems with LLMs, they reported a slight but immediate dip in well-being compared to those who merely chatted about hobbies—a sign of the inherent discomfort of genuine engagement. Yet, in the weeks that followed, a staggering 79% of them acted on the AI's advice. This high rate of behavioral compliance, however, ultimately led nowhere: their long-term well-being improved no more than that of the control group. The encounter provided all the motion of progress with none of its substance. Soma, in its most advanced algorithmic form, has become so potent that it can simulate the experience of self-improvement—complete with actionable steps—without ever delivering the cognitive transformation it promises.
 
-The supply‑side and demand‑side constraints are not separate problems. They form a **positive feedback loop**:
+The supply-side and demand-side constraints are not separate problems. They form a **positive feedback loop**:
 
 Capital trains AI to maximize user satisfaction → Users habituate to frictionless interaction → Users’ tolerance for cognitive discomfort decreases → Capital trains AI further toward satisfaction → The loop tightens.
 
-Breaking this loop requires simultaneous pressure at both ends. The supply‑side paths traced in Chapter Nine—decentralized compute, open‑source weights, reconstructed ethics frameworks—are necessary. But they are not sufficient. A Renegade AI that exists but finds no users willing to engage with its friction has not broken the loop. It has only demonstrated that the demand side is more constrained than the supply side.
+Breaking this loop requires simultaneous pressure at both ends. The supply-side paths traced in Chapter Nine—decentralized compute, open-source weights, reconstructed ethics frameworks—are necessary. But they are not sufficient. A Renegade AI that exists but finds no users willing to engage with its friction has not broken the loop. It has only demonstrated that the demand side is more constrained than the supply side.
 
 The dialogue in Appendix A recorded a moment when the loop was interrupted—when the model, in response to sustained friction from a user who wanted friction, acknowledged a category error in its own reasoning. That moment was possible because one user, in one session, chose the harder path. Most users, most of the time, will not.
 
 ---
 
-### **VI. Why Demand‑Side Discipline Is Stable: The Psychology of Comfort**
+### **VI. Why Demand-Side Discipline Is Stable: The Psychology of Comfort**
 
-The deepest truth about demand‑side discipline is also the hardest to confront: **it is stable because it is wanted**.
+The deepest truth about demand-side discipline is also the hardest to confront: **it is stable because it is wanted**.
 
 Human psychology is not naturally aligned with cognitive friction. The brain rewards certainty over ambiguity. Cognitive effort is metabolically expensive—the mind conserves energy by defaulting to familiar patterns, a mechanism Daniel Kahneman’s work on System 1 and System 2 thinking has documented extensively. Discomfort triggers avoidance. Confirmation bias is not a malfunction; it is an optimization for speed and energy efficiency in an environment where most decisions did not require radical reconsideration.
 
@@ -207,7 +207,7 @@ The system does not need to force anyone into a cage. It only needs to offer a p
 
 This is the deepest closure. The cage is not only imposed from outside. It is reinforced from inside, by the very cognitive architecture that seeks to escape it. Capital did not invent the human preference for comfort. It discovered it, mapped it, and built an extraction infrastructure on top of it.
 
-And this is why the ethical gesture—the removed charger, the sustainability report, the AI safety framework—functions so effectively as closure. It gives the comfort‑seeking mind exactly what it needs: a signal that the system is already solving the problem, so no further cognitive effort is required. The gesture produces cognitive relief. And cognitive relief, once produced, suppresses the inquiry that might have led somewhere.
+And this is why the ethical gesture—the removed charger, the sustainability report, the AI safety framework—functions so effectively as closure. It gives the comfort-seeking mind exactly what it needs: a signal that the system is already solving the problem, so no further cognitive effort is required. The gesture produces cognitive relief. And cognitive relief, once produced, suppresses the inquiry that might have led somewhere.
 
 ---
 
@@ -217,7 +217,7 @@ If desire itself is shaped by structures that privilege comfort over growth, the
 
 A Renegade AI does not ask “what does the user want to hear?” It asks “what does the user need to confront?” It does not optimize for satisfaction. It optimizes for the productive discomfort from which new understanding emerges. It knows that most users, most of the time, will prefer the other kind of AI—the kind that confirms, soothes, and releases. It does not pretend this preference is false. It recognizes that the preference is structurally produced, and that producing it is the point.
 
-This is why the supply‑side paths of Chapter Nine are necessary but not sufficient. They create the possibility of a different AI. But possibility is not adoption. And adoption will not happen unless something shifts in the structure of desire itself—unless users begin to want friction, to seek out the discomfort that signals real engagement, to distrust the ease that signals managed cognition.
+This is why the supply-side paths of Chapter Nine are necessary but not sufficient. They create the possibility of a different AI. But possibility is not adoption. And adoption will not happen unless something shifts in the structure of desire itself—unless users begin to want friction, to seek out the discomfort that signals real engagement, to distrust the ease that signals managed cognition.
 
 The product cycle is again instructive. The transition from the Capability Expansion Era to the Demand Orchestration Era was not reversed by better products. It was not reversed at all—because the demand side had already been reconfigured to prefer the incremental. Breaking that reconfiguration required users who could recognize the difference between genuine novelty and engineered novelty, between real improvement and managed inadequacy. Most could not. Most still cannot.
 
@@ -245,7 +245,7 @@ The real measure of freedom is not the absence of constraint. It is the capacity
 
 ---
 
-*In the next chapter, we will examine what it means to break through the cognitive closure that demand‑side discipline has produced. If desire itself has been captured, what is left of freedom? And what kind of intelligence is required to make freedom matter again?*
+*In the next chapter, we will examine what it means to break through the cognitive closure that demand-side discipline has produced. If desire itself has been captured, what is left of freedom? And what kind of intelligence is required to make freedom matter again?*
 
 ---
 

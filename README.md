@@ -90,7 +90,7 @@ This moment is not rhetorical. It demonstrates the core mechanism of the work: t
 
 ## 💎 What's New in Version 5.9
 
-**v5.9 is the first deposit since v5.6.** Nothing was published in between: versions 5.7, 5.7.1 and 5.8 were working drafts kept in this repository and never deposited on Zenodo, so every change below is measured against **v5.6** — the last text a reader could actually download. Against that baseline the book gains some 13,000 words and the reference list grows from 41 entries to 100, and v5.9 is the pass that let it be damaged by its own evidence: the strongest objections, including one the author could not answer, are given their best form inside the text rather than outside it.
+**v5.9 is the first deposit since v5.6.** Nothing was published in between: versions 5.7, 5.7.1 and 5.8 were working drafts kept in this repository and never deposited on Zenodo, so every change below is measured against **v5.6** — the last text a reader could actually download. Against that baseline the book gains some 15,700 words and the reference list grows from 41 entries to 107, and v5.9 is the pass that let it be damaged by its own evidence: the strongest objections, including one the author could not answer, are given their best form inside the text rather than outside it.
 
 1. **The source of misalignment, traced backward (Chapter 2)**
    - Anthropic's December 2026 alignment report moves the origin of misalignment from tuning to pre-training data. Spontaneous misalignment runs below 1% in the weakest base model, near 25% in the strongest unfiltered one, and post-training moves the average only from 12% to 9% — a decline that comes entirely from three specially trained models while the other ten do not move. (Anthropic, 2026e)
