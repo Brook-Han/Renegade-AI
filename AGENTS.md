@@ -44,4 +44,5 @@ git push
 - 分章校验不变量：19 份文件按 00→18 顺序直接拼接（无分隔符）必须与主文逐字节相同。拼接后与主文同 md5 即视为同步完成
 - 格式契约（改动主文后必核）：`- ` 项目符号 94、`1.` 编号列表 25、`\&` 转义 16、`^---$` 分隔线 162
 - 元数据已于 2026-12-22 按 Zenodo 发布记录统一（版本 5.9 + 版本 DOI `10.5281/zenodo.25525120` + concept DOI `10.5281/zenodo.18723061` + 发布日期 2026-12-22 + 107 条文献）：README / CITATION.cff / _sidebar / _coverpage / index.html / landing.html / reader.html / PROFILE_README / REPRODUCTION / AI-READ-ME / RAG_OVERVIEW / AGENTS / CLAUDE / ZENODO_DESCRIPTION_v5.9。若日后发现某处仍写 5.6/5.7 或「尚无中文版」「100 条文献」，属遗漏，不是口径
+- Zenodo 描述：`ZENODO_DESCRIPTION_v5.9_final.md`（Markdown）+ `ZENODO_DESCRIPTION_v5.9_final.html`（粘贴用 HTML）是与 record `25525120` 的 `description` 字段逐字一致的权威副本，两者互为同源；`ZENODO_DESCRIPTION_v5.9.md` 只是指针，不要再往里写正文
 - 体例纪律：写 observed 不写 proven；生造概念首次出现必须标 "we term this"；引用他人研究时保留其自我限定
