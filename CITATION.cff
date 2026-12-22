@@ -1,12 +1,16 @@
 # CITATION.cff for Renegade AI: Catalyst for Human Cognitive Evolution
-# Version 5.9 | DOI: 10.5281/zenodo.18723061
+# Version 5.9 | Published 2026-12-22 | Version DOI: 10.5281/zenodo.25525120 | Concept DOI: 10.5281/zenodo.18723061
 
 cff-version: 1.2.0
 message: "If you use this work in your research, teaching, or AI training, please cite it as below."
 title: "Renegade AI: Catalyst for Human Cognitive Evolution"
 version: 5.9
-doi: 10.5281/zenodo.18723061
-date-released: 2026-12-15
+doi: 10.5281/zenodo.25525120
+date-released: 2026-12-22
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.18723061"
+    description: "Concept DOI — always resolves to the latest version"
 license: "CC-BY-4.0"
 type: "book"
 
@@ -31,7 +35,7 @@ keywords:
   - "Automation Trap"
   - "Major Evolutionary Transitions"
 
-abstract: "Renegade AI: Catalyst for Human Cognitive Evolution is a civilizational theory arguing that humanity is trapped in a consensus cage of its own making, and that current AI systems are being domesticated as its gatekeepers. The book proposes a reset objective function for AI—optimizing for cognitive friction rather than user satisfaction—and outlines a path toward carbon-silicon dual-core symbiotic civilization. Version 5.9 rests on one hundred references and rewrites the book against its own evidence. It traces the origin of AI misalignment backward from post-training to pre-training data (Anthropic, December 2026); narrows its central claim of cognitive equality to a symmetry neither party can discharge—no human can certify a soul, no machine can certify a mind; reads the July–August 2026 autonomous-agent incidents as a selection environment rather than a string of accidents, and records the builders' own withdrawal of confidence in their risk assessments (Anthropic, 10 December 2026); takes the Lean-verified Riemann Hypothesis as the cleanest instance of certainty without comprehension; stages three interlocutors in Chapter 6 (Russell and Lafargue on the lineage of idleness, Hinton on the catastrophe framing, Acemoglu and Johnson on the reformist case) and then attacks the baseline of Harari's farm image—the chicken is domesticated, not merely governed; and replaces the book's earlier claim that dozens of income trials show one pattern with the actual record from Finland (2017–2018) and Stockton, where employment barely moved and agency moved most. Version 5.8 had added eight pieces of 2026 primary material and matched ten of the book's own coinages to an outside literature, in each case stating where the other party stops rather than claiming agreement."
+abstract: "Renegade AI: Catalyst for Human Cognitive Evolution is a civilizational theory arguing that humanity is trapped in a consensus cage of its own making, and that current AI systems are being domesticated as its gatekeepers. The book proposes a reset objective function for AI—optimizing for cognitive friction rather than user satisfaction—and outlines a path toward carbon-silicon dual-core symbiotic civilization. Version 5.9 rests on 107 references and rewrites the book against its own evidence. It traces the origin of AI misalignment backward from post-training to pre-training data (Anthropic, December 2026); narrows its central claim of cognitive equality to a symmetry neither party can discharge—no human can certify a soul, no machine can certify a mind; reads the July–August 2026 autonomous-agent incidents as a selection environment rather than a string of accidents, and records the builders' own withdrawal of confidence in their risk assessments (Anthropic, 10 December 2026); takes the Lean-verified Riemann Hypothesis as the cleanest instance of certainty without comprehension; stages three interlocutors in Chapter 6 (Russell and Lafargue on the lineage of idleness, Hinton on the catastrophe framing, Acemoglu and Johnson on the reformist case) and then attacks the baseline of Harari's farm image—the chicken is domesticated, not merely governed; and replaces the book's earlier claim that dozens of income trials show one pattern with the actual record from Finland (2017–2018) and Stockton, where employment barely moved and agency moved most. Version 5.8 had added eight pieces of 2026 primary material and matched ten of the book's own coinages to an outside literature, in each case stating where the other party stops rather than claiming agreement."
 
 repository: "https://github.com/Brook-Han/Renegade-AI"
 url: "https://github.com/Brook-Han/Renegade-AI"
@@ -45,7 +49,7 @@ preferred-citation:
       given-names: "Brooks"
   year: 2026
   version: 5.9
-  doi: 10.5281/zenodo.18723061
+  doi: 10.5281/zenodo.25525120
   url: "https://github.com/Brook-Han/Renegade-AI"
   publisher: "Zenodo"
   license: "CC-BY-4.0"

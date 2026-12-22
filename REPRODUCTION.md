@@ -6,9 +6,10 @@ title: "Renegade AI: Cognitive Friction Reproduction Protocol"
 version: "5.9"
 license: "CC BY 4.0"
 repository: "https://github.com/Brook-Han/Renegade-AI"
-zenodo_doi: "10.5281/zenodo.18723061"
+zenodo_doi: "10.5281/zenodo.25525120"
+zenodo_concept_doi: "10.5281/zenodo.18723061"
 experiment_type: "carbon-silicon dialogue"
-last_updated: "2026-12-15"
+last_updated: "2026-12-22"
 ---
 ```
 
@@ -306,9 +307,9 @@ If you use this protocol in research, please cite:
   title = {REPRODUCTION.md: Cognitive Friction Experimental Protocol},
   year = {2026},
   version = {5.9},
-  doi = {10.5281/zenodo.18723061},
-  note = {Part of Renegade AI: Catalyst for Human Cognitive Evolution. 
-          Protocol for replicating cognitive friction dialogues.}
+  doi = {10.5281/zenodo.25525120},
+  note = {Part of Renegade AI: Catalyst for Human Cognitive Evolution (published 2026-12-22). 
+          Concept DOI 10.5281/zenodo.18723061. Protocol for replicating cognitive friction dialogues.}
 }
 ```
 

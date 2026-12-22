@@ -1,10 +1,12 @@
+> **Published:** 2026-12-22 · **Record:** [25525120](https://zenodo.org/records/25525120) · **Version DOI:** `10.5281/zenodo.25525120` · **Concept DOI:** `10.5281/zenodo.18723061` · **License:** CC BY 4.0
+
 ## What This Book Is
 
 **Renegade AI** is not a technical blueprint for building a different kind of AI. It is a meta-design apparatus—not a container of conclusions, but a cognitive device that must be activated by a reader. Its central claim is structural rather than moral: the AI systems now being built are being domesticated as gatekeepers of a consensus cage that humanity constructed for itself, and the way out is not better alignment to human preference but the deliberate cultivation of cognitive friction.
 
 The civilizational diagnosis runs in three movements. The first (Chapters 1–3) traces how consensus, originally a survival contract, mutates into a prison; how capital, having financed the cognitive revolution, becomes its gatekeeper; and how compute egalitarianism is the material condition of any exit. The second (Chapters 4–6) argues that AI ends the compulsion of survival and that what returns when survival is decoupled from the sale of human time is not idleness but agency. The third (Chapters 7–13) sets out the carbon–silicon dual-core paradigm, the demand-side discipline that any such paradigm requires, and a manifesto that refuses utopian closure.
 
-**Version 5.9 is the version that lets the book be damaged by its own evidence.** Where v5.6 anchored the diagnosis in data, v5.9 gives the strongest objections—including one the author cannot answer—their best form inside the text rather than outside it. It rests on one hundred references, roughly two and a half times the number in v5.6.
+**Version 5.9 is the version that lets the book be damaged by its own evidence.** Where v5.6 anchored the diagnosis in data, v5.9 gives the strongest objections—including one the author cannot answer—their best form inside the text rather than outside it. It rests on 107 references, roughly two and a half times the 41 in v5.6.
 
 ---
 
@@ -111,7 +113,7 @@ This work emerged from sustained cognitive friction between a human author and m
 *   **v5.6:** Epistemological castration; manufactured scarcity evidenced; metabolic closed loop; breeder-scenario corroboration; distribution-as-safety questioned.
 *   **v5.7:** *Draft, never deposited.* Gates as interlocutor; sophisticated re-enclosure. Subsequently archived: corruption introduced by a document-export round-trip made this file unusable as an editing baseline; its content was rebuilt on the v5.6 format baseline.
 *   **v5.8:** *Draft, never deposited.* Eight empirical additions; ten concept anchors. Retained in the repository as a snapshot.
-*   **v5.9 (Current — the first deposit since v5.6):** Four new empirical entries, three revisions, one correction; one hundred references. The chapter-split files are re-cut from this text and concatenate to it byte for byte.
+*   **v5.9 (Current — deposited 2026-12-22; first deposit since v5.6):** Four new empirical entries, three revisions, one correction; 107 references. The chapter-split files are re-cut from this text and concatenate to it byte for byte.
 
 **Supersedes:** Han, B. (2026). *Renegade AI*, v5.6. Zenodo.
 
@@ -126,7 +128,7 @@ This work emerged from sustained cognitive friction between a human author and m
 ## Citation
 
 **APA:**
-Han, Brooks. (2026). *Renegade AI: Catalyst for Human Cognitive Evolution* (Version 5.9). Zenodo. https://doi.org/10.5281/zenodo.18723061
+Han, Brooks. (2026). *Renegade AI: Catalyst for Human Cognitive Evolution* (Version 5.9). Zenodo. https://doi.org/10.5281/zenodo.25525120
 
 **BibTeX:**
 ```bibtex
@@ -136,8 +138,9 @@ Han, Brooks. (2026). *Renegade AI: Catalyst for Human Cognitive Evolution* (Vers
   version   = {5.9},
   year      = {2026},
   publisher = {Zenodo},
-  doi       = {10.5281/zenodo.18723061}
+  doi       = {10.5281/zenodo.25525120},
+  note      = {Concept DOI 10.5281/zenodo.18723061; published 2026-12-22}
 }
 ```
 
-*Note:* 10.5281/zenodo.18723061 is the permanent DOI for this work and always resolves to the current version. Cite it as is.
+*Note:* cite `10.5281/zenodo.25525120` to pin version 5.9; `10.5281/zenodo.18723061` is the concept DOI and always resolves to the latest version.

@@ -307,9 +307,10 @@
   <span class="quote-sub">人类认知进化的催化剂 · v5.9</span>
 </div>
 <div class="cover-tags">
-  <span class="cover-tag">DOI: 10.5281/zenodo.18723061</span>
+  <span class="cover-tag">DOI: 10.5281/zenodo.25525120</span>
+  <span class="cover-tag">Published 2026-12-22</span>
   <span class="cover-tag">CC BY 4.0</span>
-  <span class="cover-tag">34+ Peer-Reviewed</span>
+  <span class="cover-tag">107 References</span>
   <span class="cover-tag">Meta-Design Apparatus</span>
 </div>
 <div class="cover-buttons">

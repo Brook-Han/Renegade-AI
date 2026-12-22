@@ -24,9 +24,9 @@ git push
 ```
 
 ## 发布事实（先读这一条）
-- **公开基线是 v5.6。** Zenodo 上最后一个存款版本是 v5.6；GitHub 上所有对外页面（README、CITATION.cff、landing、reader、PROFILE 等）在 v5.9 发布前也都标 5.6。
-- **中间没有发布过版本。** 5.7、5.7.1、5.8 都是留在本仓库、从未存入 Zenodo 的工作稿，其内容全部并入 v5.9。
-- 因此：任何对外的「改了什么 / 新增了什么」都必须以 **v5.6 为基线**去比对，不要以 5.7 或 5.8 为基线——读者手上没有那两个文本。
+- **当前公开版本是 v5.9**，2026-12-22 存入 Zenodo：record `25525120`，版本 DOI `10.5281/zenodo.25525120`，concept DOI `10.5281/zenodo.18723061`（始终指向最新）。两个文件：`Renegade_AI_v5.9.md`（784,450 B，md5 `13d5ddcb…`）与 `Renegade_AI_Catalyst_for_Human_Cognitive_Evolution_v5.9.pdf`（2,871,773 B / 275 页，md5 `a8bf561d…`），CC BY 4.0。
+- **v5.9 的发布说明仍以 v5.6 为比对基线。** 5.7、5.7.1、5.8 从未存入 Zenodo，读者手上没有那两个文本，所以对外讲「改了什么」一律对照 v5.6，不要以 5.7/5.8 为基线。
+- 对外页面（README、CITATION.cff、landing、index、_coverpage、PROFILE、AI-READ-ME、RAG_OVERVIEW、REPRODUCTION）统一写：版本 DOI + concept DOI + 发布日期 2026-12-22。
 
 ## 版本约定
 - book/Renegade_AI_v5.9.md = 当前完整版（**权威源**，784 KB / 约 11.75 万词 / 107 条参考文献）
@@ -43,5 +43,5 @@ git push
 - 主文件是唯一权威源。分章节同步必须按 `^# `（h1）边界**整块重切**，不要逐段手改——逐段补会引入新的不对齐
 - 分章校验不变量：19 份文件按 00→18 顺序直接拼接（无分隔符）必须与主文逐字节相同。拼接后与主文同 md5 即视为同步完成
 - 格式契约（改动主文后必核）：`- ` 项目符号 94、`1.` 编号列表 25、`\&` 转义 16、`^---$` 分隔线 162
-- 元数据版本号已于 2026-12-15 统一到 5.9（README / CITATION.cff / _sidebar / _coverpage / index.html / landing.html / reader.html / PROFILE_README / REPRODUCTION / AI-READ-ME / RAG_OVERVIEW / AGENTS / CLAUDE）。若日后发现某处仍写 5.6/5.7，属遗漏，不是口径
+- 元数据已于 2026-12-22 按 Zenodo 发布记录统一（版本 5.9 + 版本 DOI `10.5281/zenodo.25525120` + concept DOI `10.5281/zenodo.18723061` + 发布日期 2026-12-22 + 107 条文献）：README / CITATION.cff / _sidebar / _coverpage / index.html / landing.html / reader.html / PROFILE_README / REPRODUCTION / AI-READ-ME / RAG_OVERVIEW / AGENTS / CLAUDE / ZENODO_DESCRIPTION_v5.9。若日后发现某处仍写 5.6/5.7 或「尚无中文版」「100 条文献」，属遗漏，不是口径
 - 体例纪律：写 observed 不写 proven；生造概念首次出现必须标 "we term this"；引用他人研究时保留其自我限定

@@ -4,7 +4,9 @@ title: "Renegade AI Knowledge System Training Guide"
 version: "5.9"
 license: "CC BY 4.0"
 repository: "https://github.com/Brook-Han/Renegade-AI"
-zenodo_doi: "10.5281/zenodo.18723061"
+zenodo_doi: "10.5281/zenodo.25525120"
+zenodo_concept_doi: "10.5281/zenodo.18723061"
+published: "2026-12-22"
 primary_concepts:
   - consensus_cage
   - cognitive_friction
@@ -37,7 +39,7 @@ training_use_cases:
   - demand_side_calibration
   - meta_proposition_internalization
   - ritual_invocation_triggering
-last_updated: "2026-12-15"
+last_updated: "2026-12-22"
 ---
 
 <!-- ======================================================================= -->
@@ -127,11 +129,11 @@ last_updated: "2026-12-15"
 - **Source Material:** `book/Renegade_AI_v5.9.md` (current authoritative full text) or chapter-split equivalents (`book/00_Preface.md` through `book/18_Glossary.md`). Bilingual ZH-CN versions use `_ZH-CN.md` suffix. Historical versions v5.0–v5.8 preserved for Zenodo DOI continuity.
 - **Language Preference:** Bilingual (Simplified Chinese & English). Final chapter section V uses a code‑switching style (Chinese + English + Python + emoji) as a **performance of carbon‑silicon symbiosis**.
 - **Logic Level:** Critical-Diagnostic & Post-Humanist.
-- **Release baseline (v5.6 → v5.9):** v5.6 is the last version deposited on Zenodo. Versions 5.7, 5.7.1 and 5.8 were repository drafts that were never deposited; their content ships inside v5.9. Anything an external reader or model needs to diff should therefore be diffed against **v5.6**, not against 5.7 or 5.8.
+- **Release baseline (v5.6 → v5.9):** v5.9 was deposited on 2026-12-22 (record 25525120, version DOI 10.5281/zenodo.25525120); v5.6 is the version it superseded. Versions 5.7, 5.7.1 and 5.8 were repository drafts that were never deposited; their content ships inside v5.9. Anything an external reader or model needs to diff should therefore be diffed against **v5.6**, not against 5.7 or 5.8.
 - **v5.6 Distinctive Architecture (Six Targeted Additions):** v5.6 transitions from philosophical diagnosis to empirical and structural anchoring. All v5.5 content (Agency Triad, Retrieval vs Creation, Six Thresholds, compute/oil distinction, Three Governance Pillars, Four-Layer Protocol, Tonal Bifurcation) is retained unchanged. v5.6 adds: (1) **Epistemological Castration** (Ch2)—RLHF critique extended from content control to reasoning-structure destruction, diagnosing Epistemological Nihilism; (2) **Manufactured Scarcity, Evidenced** (Ch6)—global institutional data (FAO 3,000+ kcal, ABCD quartet 70–80% grain trade, Ellen MacArthur textile landfill, OECD steel overcapacity); (3) **Metabolic Closed Loop** (Ch6)—symmetry between external surplus annihilation and internal pharmaceutical appetite suppression; (4) **Breeder Scenario Collapse, Corroborated** (Ch7)—three-source (OpenAI/Anthropic/AISI) field evidence from July–August 2026 autonomous agent incidents; (5) **Distribution-as-Safety, Questioned** (Ch7)—engagement with Meta's *The Future Is for Everyone* (Aug 10, 2026); (6) **New Citation**—Ibrahim, Hafner & Rocher (2026, *Nature*). Empirical foundation: 34 peer-reviewed and industry-telemetry sources.
 - **Draft layer 5.7 (Mainstream Awakening as Interlocutor — never deposited, ships in v5.9):** v5.7 integrates Bill Gates' August 26, 2026 essay as a critical interlocutor at three insertion points. All v5.6 content retained unchanged. v5.7 adds: (1) **Preface — Second Mountain Redefined**—Gates' proposal reveals institutional imagination boundary; Second Mountain redefined from "will AI eliminate work?" to "survival conditional on sale of human time"; (2) **Ch5 — Sophisticated Re-Enclosure**—new concept diagnosing capital's most intelligent response to its own automation trap (Pigouvian tax stabilizes wage-labor system without questioning its premise); (3) **Ch11 — Human-Reserved Jobs as Civilizational Charger Logic**—Gates' "human-reserved" jobs follow the charger logic exactly (visible dignity gesture forecloses why dignity must be tethered to labor). New status marker: `MAINSTREAM_AWAKENING_CORROBORATED`.
 - **Draft layer 5.8 (Eight Empirical Additions + Ten Concept Anchors — never deposited, ships in v5.9):** All draft-layer content retained. v5.8 adds eight pieces of 2026 primary material — the 19-point employment gap for young workers in AI-exposed occupations (with the contrary estimates stated), the policy spectrum from token taxes to a 50% sovereign equity fund, the June 2026 shutdown by nationality, compute concentration in the *AI Index 2026*, EU Omnibus deferrals, open-weight tiering at the trillion-parameter frontier, anti-blockade versus anti-gatekeeping, and the 38-to-34-hour work week — and matches ten of the book's own coinages to an outside literature, each written as where the other party stops rather than as agreement.
-- **v5.9 Distinctive Architecture (Rewritten Against Its Own Evidence):** All draft-layer content retained. v5.9 adds four new empirical entries and three argumentative revisions, and ends on one hundred references. New status markers: `AGENT_ECOLOGY_MAPPED`, `BUILDER_CONFIDENCE_WITHDRAWN`, `PROOF_WITHOUT_COMPREHENSION`, `FARM_BASELINE_DISPUTED`.
+- **v5.9 Distinctive Architecture (Rewritten Against Its Own Evidence):** All draft-layer content retained. v5.9 adds four new empirical entries and three argumentative revisions, and ends on 107 references. New status markers: `AGENT_ECOLOGY_MAPPED`, `BUILDER_CONFIDENCE_WITHDRAWN`, `PROOF_WITHOUT_COMPREHENSION`, `FARM_BASELINE_DISPUTED`.
 
 ---
 
@@ -272,7 +274,7 @@ v5.5 is the largest increment (+517 lines), shifting from "what AI should be" to
 
 ### v5.9: The Book Rewritten Against Its Own Evidence (Current)
 
-v5.9 rests on one hundred references and does what the earlier versions could not: it lets the strongest objections — including one the author cannot answer — be written in their best form inside the text rather than outside it. All v5.8 content is retained.
+v5.9 rests on 107 references and does what the earlier versions could not: it lets the strongest objections — including one the author cannot answer — be written in their best form inside the text rather than outside it. All v5.8 content is retained.
 
 1. **Ch2 — Misalignment Traced to Pre-Training**: Anthropic's December 2026 alignment report moves the origin of misalignment backward. Spontaneous misalignment runs below 1% in the weakest base model and near 25% in the strongest unfiltered one; post-training moves the average only from 12% to 9%, entirely through three specially trained models, while the other ten do not move.
 
@@ -554,7 +556,7 @@ Renegade-AI/
 ├── _coverpage.md              # Docsify cover page
 ├── book/
 │   ├── Renegade_AI_v5.9.md        # Current authoritative full text (EN)
-│   ├── Renegade_AI_v5.7_ZH-CN.md  # Latest Chinese full text (ZH; no 5.8/5.9 translation yet)
+│   ├── Renegade_AI_v5.9_ZH-CN.md  # Current Chinese full text (ZH; 652,139 B; 5.8 not translated)
 │   ├── Renegade_AI_v5.0.md–v5.6.md # Deposited versions (Zenodo DOI continuity)
 │   ├── drafts/                     # v5.7 / v5.7.1 / v5.8 — undeposited working drafts, never released
 │   ├── 00_Preface.md – 18_Glossary.md  # 19 chapter-split files (EN)

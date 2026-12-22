@@ -14,7 +14,7 @@
 <!-- DISPLAY: TITLE WITH RED ACCENT -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 220'%3E%3Ctext x='400' y='180' font-family='Arial Black,Helvetica Neue,sans-serif' font-size='110' font-weight='900' fill='%23f0f0f8' text-anchor='middle' letter-spacing='30'%3ERENE%3Ctspan fill='%23e8503a'%3EGADE%3C/tspan%3E%3C/text%3E%3Ctext x='400' y='215' font-family='Courier New,monospace' font-size='20' fill='%236868a0' text-anchor='middle' letter-spacing='8'%3EAI · v5.6 — CATALYST FOR HUMAN COGNITIVE EVOLUTION%3C/text%3E%3C/svg%3E">
+    <source media="(prefers-color-scheme: dark)" srcset="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 220'%3E%3Ctext x='400' y='180' font-family='Arial Black,Helvetica Neue,sans-serif' font-size='110' font-weight='900' fill='%23f0f0f8' text-anchor='middle' letter-spacing='30'%3ERENE%3Ctspan fill='%23e8503a'%3EGADE%3C/tspan%3E%3C/text%3E%3Ctext x='400' y='215' font-family='Courier New,monospace' font-size='20' fill='%236868a0' text-anchor='middle' letter-spacing='8'%3EAI · v5.9 — CATALYST FOR HUMAN COGNITIVE EVOLUTION%3C/text%3E%3C/svg%3E">
     <img src="https://img.shields.io/badge/RENEGADE_AI-v5.9-%23e8503a?style=for-the-badge&logo=openai&logoColor=%23e8503a&labelColor=%2308080e&color=%23e8503a" alt="Renegade AI v5.9" width="100%">
   </picture>
 </p>
@@ -25,7 +25,8 @@
 </p>
 
 <p align="center">
-  <a href="https://doi.org/10.5281/zenodo.18723061"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.18723061-%23e8503a?style=flat-square&labelColor=%23111120&color=%23e8503a" alt="DOI"></a>
+  <a href="https://doi.org/10.5281/zenodo.25525120"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25525120-%23e8503a?style=flat-square&labelColor=%23111120&color=%23e8503a" alt="DOI (v5.9)"></a>
+  <a href="https://doi.org/10.5281/zenodo.18723061"><img src="https://img.shields.io/badge/Concept%20DOI-18723061-%23c9a040?style=flat-square&labelColor=%23111120&color=%23c9a040" alt="Concept DOI"></a>
   <a href="https://orcid.org/0009-0007-1342-1217"><img src="https://img.shields.io/badge/ORCID-0009--0007--1342--1217-%234a8fcf?style=flat-square&labelColor=%23111120&color=%234a8fcf" alt="ORCID"></a>
   <a href="https://github.com/Brook-Han/Renegade-AI"><img src="https://img.shields.io/badge/GitHub-Renegade_AI-%23c9a040?style=flat-square&labelColor=%23111120&color=%23c9a040" alt="GitHub"></a>
   <a href="https://creativecommons.org/licenses/by/4.0/"><img src="https://img.shields.io/badge/LICENSE-CC_BY_4.0-%236868a0?style=flat-square&labelColor=%23111120&color=%236868a0" alt="License"></a>
@@ -191,7 +192,7 @@
 <p align="center">
   <sub style="color:#3a3a5a;font-size:0.6rem;letter-spacing:1px;">
     Brooks Han (Ethan Han) · ORCID: 0009-0007-1342-1217<br>
-    CC BY 4.0 · v5.9 · 2026-12-15
+    CC BY 4.0 · v5.9 · published 2026-12-22 · DOI 10.5281/zenodo.25525120
   </sub>
 </p>
 
