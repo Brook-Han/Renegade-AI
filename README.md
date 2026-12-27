@@ -31,6 +31,7 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25525120.svg)](https://doi.org/10.5281/zenodo.25525120)
 [![Concept DOI](https://img.shields.io/badge/Concept%20DOI-10.5281%2Fzenodo.18723061-lightgrey)](https://doi.org/10.5281/zenodo.18723061)
 [![DOI](https://img.shields.io/badge/DOI-10.2139%2Fssrn.6453762-blue)](https://doi.org/10.2139/ssrn.6453762)
+[![DOI](https://img.shields.io/badge/MediArXiv-10.33767%2Fosf.io%2Fw68nt-orange)](https://doi.org/10.33767/osf.io/w68nt)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 ---
