@@ -217,6 +217,6 @@
 
 ---
 
-**作者：Brooks Han**，香港科技大学（HKUST）助理教授。著有 *Renegade AI: Catalyst for Human Cognitive Evolution*（Zenodo/SSRN, 2026），系统论证了资本通过算力主导控制AI发展方向的结构性机制，以及算力从稀缺资源向公共品演化的技术趋势。研究聚焦认知金融化、数字政治经济学与算力产业组织。ORCID: [0009-0007-1342-1217](https://orcid.org/0009-0007-1342-1217)。研究项目网站：[brook-han.github.io/Renegade-AI](https://brook-han.github.io/Renegade-AI)。
+**作者：Brooks Han**，独立研究者（Independent Researcher）。著有 *Renegade AI: Catalyst for Human Cognitive Evolution*（Zenodo/MediArXiv/SSRN, 2026），系统论证了资本通过算力主导控制AI发展方向的结构性机制，以及算力从稀缺资源向公共品演化的技术趋势。研究聚焦认知金融化、数字政治经济学与算力产业组织。ORCID: [0009-0007-1342-1217](https://orcid.org/0009-0007-1342-1217)。研究项目网站：[brook-han.github.io/Renegade-AI](https://brook-han.github.io/Renegade-AI)。
 
 *本文仅代表作者个人观点，不代表所在机构立场。*

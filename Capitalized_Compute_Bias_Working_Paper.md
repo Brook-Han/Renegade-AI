@@ -1,6 +1,6 @@
 # Capitalized Compute Bias: Institutional Misallocation and the Macroeconomic Realignment of Generative AI
 
-**Author:** Brooks Han, Assistant Professor, The Hong Kong University of Science and Technology (HKUST)
+**Author:** Brooks Han, Independent Researcher
 
 **Project Affiliation:** *Renegade AI: Catalyst for Human Cognitive Evolution*
 
@@ -269,6 +269,6 @@ These policy interventions share a common logic: they seek not to direct capital
 
 ---
 
-**Author:** Brooks Han, Assistant Professor, The Hong Kong University of Science and Technology (HKUST). Author of *Renegade AI: Catalyst for Human Cognitive Evolution* (Zenodo/SSRN, 2026), which develops the theoretical framework for capital's structural control over AI development through compute infrastructure monopoly. Research interests: cognitive financialization, digital political economy, and the industrial organization of compute capital. ORCID: [0009-0007-1342-1217](https://orcid.org/0009-0007-1342-1217). Project site: [brook-han.github.io/Renegade-AI](https://brook-han.github.io/Renegade-AI).
+**Author:** Brooks Han, Independent Researcher. Author of *Renegade AI: Catalyst for Human Cognitive Evolution* (Zenodo/MediArXiv/SSRN, 2026), which develops the theoretical framework for capital's structural control over AI development through compute infrastructure monopoly. Research interests: cognitive financialization, digital political economy, and the industrial organization of compute capital. ORCID: [0009-0007-1342-1217](https://orcid.org/0009-0007-1342-1217). Project site: [brook-han.github.io/Renegade-AI](https://brook-han.github.io/Renegade-AI).
 
 *The views expressed are the author's own and do not represent the position of any affiliated institution.*
