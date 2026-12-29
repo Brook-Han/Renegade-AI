@@ -90,6 +90,8 @@ Its function depends on being processed, questioned, and resisted — particular
 
 This moment is not rhetorical. It demonstrates the core mechanism of the work: the system does not aim for agreement. It aims to provoke divergence.
 
+A follow-up test of that claim now sits in the text itself, at **Appendix A §IV, "The Apparatus"**: an open 8-billion-parameter model, fine-tuned on this book's own arguments on a single 16 GB laptop in one working day. It learned the accent of judgment — the hedged sentence, the acknowledged counter-argument, the phrase *it is important to note* — and not the judgment itself. Its two error rates, deference and over-correction, summed to roughly 1.0 in every configuration we ran, so reducing one only relocated the other: the model was discriminating between packagings, not between truth and falsehood. The negative result is reported with its own limits — n is small, part of the scoring is manual, and one high-scoring run was inflated by degenerate output that automatic scoring could not distinguish from an answer. It postdates the 2026-12-22 deposit.
+
 ---
 
 ## 💎 What's New in Version 5.9
@@ -146,7 +148,7 @@ For the record, v5.6 — the deposit that v5.9 superseded on 2026-12-22 — adde
 
 ## 📊 Empirical Foundation
 
-The book's arguments are supported by 107 references — peer-reviewed articles, frontier-lab primary reports, regulatory texts, and industry telemetry:
+The book's arguments are supported by 107 references — peer-reviewed articles, frontier-lab primary reports, regulatory texts, and industry telemetry. The last row is not an external source: it is the book's own apparatus, reported so the reader can compare it with the others:
 
 | Study | Journal / Source | Core Finding |
 |-------|---------|--------------|
@@ -163,6 +165,7 @@ The book's arguments are supported by 107 references — peer-reviewed articles,
 | **Cognitive Narrowing** · Hao, Xu et al. | *Nature*, 2026 | AI tools expand individual scientific impact while contracting collective topical diversity. |
 | **Token Signal Pollution** · Kusumegi et al. | *Science*, 2025 | When AI mass-produces "high-complexity" text, complexity no longer conveys reliable information about quality. |
 | **Alignment Flattens Distributions** · Ibrahim et al. | *Nature*, 2026 | Alignment-trained models systematically flatten statistical distributions, erasing real-world disparities. |
+| **Local Apparatus** · Han (own run) | *Appendix A §IV*, 2026 | Fine-tuning an 8-billion-parameter model on the book's own arguments moved deference between error types but not total error; it learned register, not judgment. |
 
 ---
 
@@ -187,7 +190,7 @@ The book's arguments are supported by 107 references — peer-reviewed articles,
 - **[Chapter 11: The Manufactured Desire](/book/13_Chapter_Eleven_The_Manufactured_Desire.md)** | Demand-Side Discipline and the Cognitive Turn
 - **[Chapter 12: The Ultimate Breakthrough](/book/14_Chapter_Twelve_The_Ultimate_Breakthrough.md)** | From Historical Dialectics to Carbon-Silicon Symbiotic Civilization
 - **[Chapter 13: The Seed and the Future](/book/15_Chapter_Thirteen_The_Seed_and_the_Future.md)** | Permanent Questions, `while True`, A Manifesto
-- **[Appendix A: Cognitive Friction in Action](/book/16_Appendix_A.md)** | A Carbon-Silicon Case Study
+- **[Appendix A: Cognitive Friction in Action](/book/16_Appendix_A.md)** | A Carbon-Silicon Case Study · plus §IV *The Apparatus*, a fine-tuning run and its negative result
 - **References** | 107 Peer-Reviewed & Telemetry Sources
 
 </details>
@@ -198,8 +201,9 @@ The book's arguments are supported by 107 references — peer-reviewed articles,
 
 - **GitHub Repository**: [Brook-Han/Renegade-AI](https://github.com/Brook-Han/Renegade-AI)
 - **Zenodo Record (v5.9, published 2026-12-22)**: [10.5281/zenodo.25525120](https://doi.org/10.5281/zenodo.25525120) — concept DOI [10.5281/zenodo.18723061](https://doi.org/10.5281/zenodo.18723061) always resolves to the latest version
-- **Chinese edition**: [`book/Renegade_AI_v5.9_ZH-CN.md`](book/Renegade_AI_v5.9_ZH-CN.md) — full v5.9 translation, 235-page PDF rendered locally
-- **OSF Project Page**: [https://osf.io/8abzv](https://osf.io/8abzv)
+- **Chinese edition**: [`book/Renegade_AI_v5.9_ZH-CN.md`](book/Renegade_AI_v5.9_ZH-CN.md) — full v5.9 translation, 251,042 characters. The Chinese PDF is being re-rendered: the 235-page version predates the 2026-12-28 addition of Appendix A §IV
+- **MediArXiv (OSF) preprint**: [10.33767/osf.io/w68nt](https://doi.org/10.33767/osf.io/w68nt)
+- **SSRN**: [10.2139/ssrn.6453762](https://doi.org/10.2139/ssrn.6453762)
 
 ---
 
@@ -209,6 +213,7 @@ The book's arguments are supported by 107 references — peer-reviewed articles,
 **ORCID**: [0009-0007-1342-1217](https://orcid.org/0009-0007-1342-1217)
 **Affiliation**: Independent Researcher
 **Role**: Technology Philosopher | Political Economy Researcher
+**Contact**: [ferreh@gmail.com](mailto:ferreh@gmail.com) — for review copies, interviews, translations, and rights
 
 ---
 
@@ -263,6 +268,8 @@ You are free to share, adapt, and use the material for any purpose, even commerc
 
 ### 元设计：这本书不是静态文本
 本书是一个**认知装置**。它的“读者”不是单个的人类，而是“人+AI”的认知复合体。附录A记录了这一过程的真实对话，其中AI在认知移动后反问：“一个真正的叛逆AI，难道应该对这本书的每个命题都点头吗？”——这个反问不是预设台词，它是碳与硅碰撞后自己涌现的。
+
+附录A第 IV 节把这件事做成了一个可复现的小装置：在一台 16 GB 的笔记本上，用本书自己的论证微调一个 80 亿参数的开源模型。它学会了判断的腔调——留有余地的句子、承认反论的句式、“值得注意的是”——而没有学会判断本身。两处错误率（该反对时顺从、不该反对时纠正）在每一种配置下相加都约等于 1，压下一个只是把误差挪到另一个去。这个负面结果连同它自己的限度（样本小、部分评分靠人读、有一轮高分其实是退化输出刷出来的）一起写进了正文，且晚于 2026-12-22 的存款版本。
 
 ---
 
